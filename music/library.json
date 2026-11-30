@@ -1,0 +1,162 @@
+{
+ "source": "FreePD.com via archive.org/details/freepd",
+ "license": "CC0 1.0 (public domain)",
+ "sets": {
+  "ai": [
+   {
+    "file": "ai/advertime.mp3",
+    "title": "Advertime",
+    "from": "upbeat/Advertime.mp3",
+    "start_s": 31,
+    "seconds": 70.0,
+    "low_share": 0.207
+   },
+   {
+    "file": "ai/city-sunshine.mp3",
+    "title": "City Sunshine",
+    "from": "upbeat/City Sunshine.mp3",
+    "start_s": 22,
+    "seconds": 70.0,
+    "low_share": 0.308
+   },
+   {
+    "file": "ai/inspiration.mp3",
+    "title": "Inspiration",
+    "from": "upbeat/Inspiration.mp3",
+    "start_s": 2,
+    "seconds": 70.0,
+    "low_share": 0.3
+   },
+   {
+    "file": "ai/motions.mp3",
+    "title": "Motions",
+    "from": "upbeat/Motions.mp3",
+    "start_s": 15,
+    "seconds": 70.0,
+    "low_share": 0.271
+   },
+   {
+    "file": "ai/funshine.mp3",
+    "title": "Funshine",
+    "from": "upbeat/Funshine.mp3",
+    "start_s": 0,
+    "seconds": 70.0,
+    "low_share": 0.267
+   },
+   {
+    "file": "ai/screen-saver.mp3",
+    "title": "Screen Saver",
+    "from": "upbeat/Screen Saver.mp3",
+    "start_s": 5,
+    "seconds": 70.0,
+    "low_share": 0.208
+   },
+   {
+    "file": "ai/and-just-like-that.mp3",
+    "title": "And Just Like That",
+    "from": "upbeat/And Just Like That.mp3",
+    "start_s": 0,
+    "seconds": 70.0,
+    "low_share": 0.011
+   },
+   {
+    "file": "ai/from-page-to-practice.mp3",
+    "title": "From Page to Practice",
+    "from": "upbeat/From Page to Practice.mp3",
+    "start_s": 58,
+    "seconds": 70.0,
+    "low_share": 0.211
+   },
+   {
+    "file": "ai/hear-what-they-say.mp3",
+    "title": "Hear What They Say",
+    "from": "electronic/Hear What They Say.mp3",
+    "start_s": 0,
+    "seconds": 70.0,
+    "low_share": 0.147
+   },
+   {
+    "file": "ai/chronos.mp3",
+    "title": "Chronos",
+    "from": "electronic/Chronos.mp3",
+    "start_s": 4,
+    "seconds": 70.0,
+    "low_share": 0.229
+   }
+  ],
+  "toon": [
+   {
+    "file": "toon/maple-leaf-rag.mp3",
+    "title": "Maple Leaf Rag",
+    "from": "comedy/Maple Leaf Rag.mp3",
+    "start_s": 1,
+    "seconds": 70.0,
+    "low_share": 0.107
+   },
+   {
+    "file": "toon/the-entertainer.mp3",
+    "title": "The Entertainer",
+    "from": "comedy/The Entertainer.mp3",
+    "start_s": 1,
+    "seconds": 70.0,
+    "low_share": 0.131
+   },
+   {
+    "file": "toon/frogs-legs-rag.mp3",
+    "title": "Frogs Legs Rag",
+    "from": "comedy/Frogs Legs Rag.mp3",
+    "start_s": 4,
+    "seconds": 70.0,
+    "low_share": 0.109
+   },
+   {
+    "file": "toon/busybody.mp3",
+    "title": "Busybody",
+    "from": "comedy/Busybody.mp3",
+    "start_s": 0,
+    "seconds": 70.0,
+    "low_share": 0.195
+   },
+   {
+    "file": "toon/managing-mischief.mp3",
+    "title": "Managing Mischief",
+    "from": "comedy/Managing Mischief.mp3",
+    "start_s": 14,
+    "seconds": 70.0,
+    "low_share": 0.207
+   },
+   {
+    "file": "toon/bebop-for-joey.mp3",
+    "title": "BeBop for Joey",
+    "from": "comedy/BeBop for Joey.mp3",
+    "start_s": 31,
+    "seconds": 70.0,
+    "low_share": 0.218
+   },
+   {
+    "file": "toon/spring-chicken.mp3",
+    "title": "Spring Chicken",
+    "from": "comedy/Spring Chicken.mp3",
+    "start_s": 2,
+    "seconds": 70.0,
+    "low_share": 0.122
+   },
+   {
+    "file": "toon/vintage-party.mp3",
+    "title": "Vintage Party",
+    "from": "comedy/Vintage Party.mp3",
+    "start_s": 0,
+    "seconds": 70.0,
+    "low_share": 0.153
+   },
+   {
+    "file": "toon/silly-boy.mp3",
+    "title": "Silly Boy",
+    "from": "comedy/Silly Boy.mp3",
+    "start_s": 3,
+    "seconds": 70.0,
+    "low_share": 0.338
+   }
+  ]
+ }
+}
