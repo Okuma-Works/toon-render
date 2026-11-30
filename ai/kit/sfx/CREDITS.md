@@ -6,6 +6,10 @@ Audio packs, taken unchanged (renamed only) from the copies in
 [krisyangdev/motionboard](https://github.com/krisyangdev/motionboard) at commit
 `e21ccad14e1ab24a3d2d9de6e816191cd5020bc2`, `skills/motionboard/film/sfx/`, whose `CREDITS.md` records them as CC0.
 
+Levels: `sfx.json` (shared by `ai/build.py` and `toon/sfx.py`) sets each sound's gain so its loudest 400 ms sits at
+-34 LUFS, about 12 LU under the voice. Toon defaults: `swoosh` on a location whip, `whoosh` as the CTA card arrives,
+`thud` on the keyword (`toon/sfx.py`).
+
 | Here | motionboard file | Length | Default use in `ai/build.py` |
 |---|---|---|---|
 | `click.ogg` | `click-1.ogg` | 0.01 s | a tap (call: `tap`) |

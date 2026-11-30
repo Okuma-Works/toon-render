@@ -20,6 +20,7 @@ from PIL import Image, ImageFilter
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import brand  # noqa: E402
+import sfx  # noqa: E402
 import test_wrigley as W  # noqa: E402  (the Wrigley cast, street set and palette from the approved style test)
 from cta import CTACard  # noqa: E402
 from kit import Part, ellipse, hexrgb  # noqa: E402
@@ -665,9 +666,8 @@ def main(mode="stills"):
     (parts_dir / "list.txt").write_text("".join(f"file 'p{i:02d}.mp4'" + "\n" for i in range(workers)), encoding="utf-8")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(parts_dir / "list.txt"),
                     "-c", "copy", str(REEL / "silent.mp4")], check=True)
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(REEL / "silent.mp4"), "-i", str(REEL / "vo.mp3"),
-                    "-filter_complex", "[1:a]apad,aformat=channel_layouts=stereo,volume=1.0[a]", "-map", "0:v", "-map", "[a]",
-                    "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", str(REEL / "out.mp4")], check=True)
+    # the voice plus sound effects on the natural hits (whips, the CTA card, the keyword; overrides in render.json)
+    sfx.mux(REEL, [(s[0], s[1], s[5]) for s in shots(None)], cta_start=CTA_START, cta_hit=CTA_HIT)
     print("wrote", REEL / "out.mp4")
 
 

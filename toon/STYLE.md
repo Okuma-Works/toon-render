@@ -33,6 +33,10 @@ The style is fixed. Only the story, cast, sets and palette change per video.
   of frames. The camera never sits still; location changes use a 4–6 frame zoom/blur whip.
 - Captions (brand: see below), lower middle, 1–3 words, timed to the voice; each chunk arrives dim for 3 frames.
   Keep them off faces and hands.
+- Sound: the video step muxes with `sfx.mux` (`toon/sfx.py`): the shared CC0 Kenney set in `ai/kit/sfx`, about
+  12 LU under the voice, on the natural hits (a swoosh on every location whip, a whoosh as the CTA card arrives, a
+  thud on the keyword). Story-specific hits (a box dropping, a door, a coin) go in `render.json` `sfx_cues`; keep them
+  sparse. The relay adds the music bed afterwards (`music/mix.py`).
 
 ## Okuma brand layer (Matteo, 2026-11-30): `brand.py`
 
