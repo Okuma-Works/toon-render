@@ -1,0 +1,55 @@
+{
+ "_about": "Shared by ai/build.py and toon/sfx.py. volume = gain that puts the sound's loudest 400 ms (EBU R128 momentary) at -34 LUFS, 12 LU under the voice-over (ElevenLabs voices measure about -22 LUFS integrated). momentary_lufs is the file's own measurement at gain 1.",
+ "target_lufs": -34.0,
+ "voice_lufs": -22.0,
+ "sounds": {
+  "click": {
+   "file": "click.ogg",
+   "seconds": 0.01,
+   "momentary_lufs": -29.6,
+   "volume": 0.6
+  },
+  "tick": {
+   "file": "tick.ogg",
+   "seconds": 0.05,
+   "momentary_lufs": -25.2,
+   "volume": 0.36
+  },
+  "pop": {
+   "file": "pop.ogg",
+   "seconds": 0.18,
+   "momentary_lufs": -18.4,
+   "volume": 0.17
+  },
+  "drop": {
+   "file": "drop.ogg",
+   "seconds": 0.19,
+   "momentary_lufs": -20.6,
+   "volume": 0.21
+  },
+  "whoosh": {
+   "file": "whoosh.ogg",
+   "seconds": 0.6,
+   "momentary_lufs": -23.0,
+   "volume": 0.28
+  },
+  "swoosh": {
+   "file": "swoosh.ogg",
+   "seconds": 0.3,
+   "momentary_lufs": -24.2,
+   "volume": 0.32
+  },
+  "thud": {
+   "file": "thud.ogg",
+   "seconds": 0.54,
+   "momentary_lufs": -15.9,
+   "volume": 0.12
+  },
+  "ding": {
+   "file": "ding.ogg",
+   "seconds": 1.48,
+   "momentary_lufs": -18.8,
+   "volume": 0.17
+  }
+ }
+}

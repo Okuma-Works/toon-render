@@ -25,7 +25,7 @@ A cue is {"line": i} (the line's first word), {"line": i, "word": "w"} (the firs
 Scene types (kit/scenes/<type>.html): pile, night, call, clock, stack, zero, cta. Each scene's comment says its cues.
 
 Sound effects (kit/sfx/, CC0, see CREDITS.md): click, tick, pop, drop, whoosh, swoosh, thud, ding. Each one plays as
-an <audio> clip at its cue time, quietly under the voice. The natural hits get one by default (SFX_DEFAULTS below: a
+an <audio> clip at its cue time, about 12 LU under the voice (volumes in kit/sfx/sfx.json). The natural hits get one by default (SFX_DEFAULTS below: a
 pile or stack item landing, a stamp, the tap and pick-up of the call, a message arriving, the clock marks, the $0
 plate, the CTA keyword). Any cue (scene cues, an item's or the punch's "cue", "sweep") may carry "sfx": a name to
 change it, or "none" to silence it, e.g. {"line": 3, "word": "talk", "sfx": "click"}. "sfx": false on a scene turns
@@ -45,11 +45,8 @@ GSAP = "https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"
 MAX_WORDS = 4
 ARTICLES = {"a", "an", "the", "our", "your", "my", "his", "her", "their", "to", "of"}
 CAPTION_TOP = 1236                                   # caption band just under the stage floor (y ~1160): marked as meant
-SFX = {                                              # name: (file in kit/sfx, seconds, volume under the voice)
-    "click": ("click.ogg", 0.01, 0.30), "tick": ("tick.ogg", 0.05, 0.25), "pop": ("pop.ogg", 0.18, 0.22),
-    "drop": ("drop.ogg", 0.19, 0.28), "whoosh": ("whoosh.ogg", 0.60, 0.45), "swoosh": ("swoosh.ogg", 0.30, 0.40),
-    "thud": ("thud.ogg", 0.54, 0.25), "ding": ("ding.ogg", 1.48, 0.28),
-}
+SFX = {n: (s["file"], s["seconds"], s["volume"])           # name: (file, seconds, volume ~12 LU under the voice)
+       for n, s in json.loads((KIT / "sfx" / "sfx.json").read_text(encoding="utf-8"))["sounds"].items()}
 SFX_DEFAULTS = {                                     # scene type -> cue name -> sfx; "item:<kind>" for items
     "pile": {"item:doc": "drop", "item:invoice": "drop", "item:note": "drop", "item:site": "drop",
              "item:phone": "pop", "item:stamp": "thud", "punch": "whoosh", "sweep": "whoosh"},
