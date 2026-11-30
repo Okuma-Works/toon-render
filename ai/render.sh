@@ -3,6 +3,7 @@
 #   bash ai/render.sh <reel-id> [quality]      (quality: draft | standard | high; default standard)
 # Writes reels/<id>/out.mp4 and reels/<id>/contact.jpg. HF overrides the CLI command (default: the pinned npx).
 set -euo pipefail
+export DO_NOT_TRACK=1 HYPERFRAMES_NO_TELEMETRY=1        # HyperFrames telemetry off on every render
 reel="$1"; q="${2:-standard}"
 cd "$(dirname "$0")/.."
 python -P ai/build.py "reels/$reel"
