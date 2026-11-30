@@ -11,7 +11,7 @@
    (frame-to-frame change under 1.5) is reported too. Needs `scenedetect` and `opencv-python-headless`; without
    them the pace gate is skipped and the report says so.
 
-Writes reels/<id>/gates.md (also the release notes) and reels/<id>/gates.json. Always exits 0.
+Writes reels/<id>/gates.md (added to the release notes) and reels/<id>/gates.json. Always exits 0.
 """
 import json, pathlib, re, subprocess, sys
 
@@ -85,7 +85,7 @@ def pace(reel, rep):
 def report(reel, rep):
     L, P = rep.get("loudness", {}), rep.get("pace", {})
     flag = lambda ok: "pass" if ok else ("skipped" if ok is None else "FLAG")
-    lines = [f"Rendered by the relay. Quality gates (they flag, they never block):", ""]
+    lines = ["Quality gates (they flag, they never block publishing):", ""]
     if "after_lufs" in L:
         lines.append(f"- Loudness: {flag(L['ok'])}. {L['before_lufs']:.1f} LUFS / {L['before_tp']:.1f} dBTP in, "
                      f"{L['after_lufs']:.1f} LUFS / {L['after_tp']:.1f} dBTP in post.mp4 (target {LUFS:.0f} / {TP:.0f}).")
