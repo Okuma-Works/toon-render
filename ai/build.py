@@ -23,6 +23,18 @@ A cue is {"line": i} (the line's first word), {"line": i, "word": "w"} (the firs
 "w", "n": 2 for the second), {"line": i, "end": true} (the line's last word ends); "offset" adds seconds.
 
 Scene types (kit/scenes/<type>.html): pile, night, call, clock, stack, zero, cta. Each scene's comment says its cues.
+
+Sound effects (kit/sfx/, CC0, see CREDITS.md): click, tick, pop, drop, whoosh, swoosh, thud, ding. Each one plays as
+an <audio> clip at its cue time, quietly under the voice. The natural hits get one by default (SFX_DEFAULTS below: a
+pile or stack item landing, a stamp, the tap and pick-up of the call, a message arriving, the clock marks, the $0
+plate, the CTA keyword). Any cue (scene cues, an item's or the punch's "cue", "sweep") may carry "sfx": a name to
+change it, or "none" to silence it, e.g. {"line": 3, "word": "talk", "sfx": "click"}. "sfx": false on a scene turns
+its defaults off (named cue sfx still play); at the top level it turns every default off. "sfx_volume" (top level,
+default 1) scales them all. Two hits closer than 0.08 s play once.
+
+Captions sit just under the stage floor (top y 1236, kept above the y 1330 limit). That is below HyperFrames' common
+9:16 safe line (y 1248) but clear of the Reels caption and handle, so each group carries data-layout-allow-safe-zone
+and `hyperframes check --strict --safe-zone reels` judges everything else.
 """
 import html, json, pathlib, re, shutil, sys
 
@@ -30,6 +42,22 @@ KIT = pathlib.Path(__file__).resolve().parent / "kit"
 GSAP = "https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"
 MAX_WORDS = 4
 ARTICLES = {"a", "an", "the", "our", "your", "my", "his", "her", "their", "to", "of"}
+CAPTION_TOP = 1236                                   # caption band just under the stage floor (y ~1160): marked as meant
+SFX = {                                              # name: (file in kit/sfx, seconds, volume under the voice)
+    "click": ("click.ogg", 0.01, 0.30), "tick": ("tick.ogg", 0.05, 0.25), "pop": ("pop.ogg", 0.18, 0.22),
+    "drop": ("drop.ogg", 0.19, 0.28), "whoosh": ("whoosh.ogg", 0.60, 0.45), "swoosh": ("swoosh.ogg", 0.30, 0.40),
+    "thud": ("thud.ogg", 0.54, 0.25), "ding": ("ding.ogg", 1.48, 0.28),
+}
+SFX_DEFAULTS = {                                     # scene type -> cue name -> sfx; "item:<kind>" for items
+    "pile": {"item:doc": "drop", "item:invoice": "drop", "item:note": "drop", "item:site": "drop",
+             "item:phone": "pop", "item:stamp": "thud", "punch": "whoosh", "sweep": "whoosh"},
+    "call": {"tap": "click", "pick": "pop"},
+    "night": {"ping": "ding", "tomorrow": "swoosh"},
+    "clock": {"plan": "drop", "h24": "tick", "h48": "tick", "work": "pop"},
+    "stack": {"item": "drop"},
+    "zero": {"nothing": "thud", "until": "swoosh"},
+    "cta": {"hit": "thud"},
+}
 clean = lambda w: re.sub(r"[^\w'-]", "", w).lower()
 
 
@@ -89,7 +117,7 @@ def caption_groups(words):
     return merged
 
 
-def captions_html(words, accent, until, top=1236):
+def captions_html(words, accent, until, top=CAPTION_TOP):
     words = [w for w in words if w["s"] < until]
     gs = caption_groups(words)
     clips, tw = [], []
@@ -105,8 +133,11 @@ def captions_html(words, accent, until, top=1236):
             spans.append(f'<span id="cap-{gi}-{wi}" class="w{cls}">{html.escape(w["w"].replace(chr(34), ""))}</span>')
             tw.append(f'tl.set("#cap-{gi}-{wi}", {{ opacity: 1 }}, 0);' if w["s"] < 0.05 else
                       f'tl.to("#cap-{gi}-{wi}", {{ opacity: 1, duration: 0.08, ease: "none" }}, {w["s"]:.3f});')
-        clips.append(f'    <div id="cap-{gi}" class="clip grp" data-start="{start:.3f}" data-duration="{end - start:.3f}" '
-                     f'data-track-index="0"><div class="inner" id="cap-in-{gi}">{" ".join(spans)}</div></div>')
+        # each group is shown and hidden by the timeline, not a timed clip of its own (a file with 20+ timed
+        # elements fails `check --strict` with timeline_track_too_dense)
+        clips.append(f'    <div id="cap-{gi}" class="grp" data-layout-allow-safe-zone><div class="inner" id="cap-in-{gi}">{" ".join(spans)}</div></div>')
+        tw.append(f'tl.set("#cap-{gi}", {{ visibility: "visible" }}, {start:.3f});')
+        tw.append(f'tl.set("#cap-{gi}", {{ visibility: "hidden" }}, {end:.3f});')
         if start > 0.05:
             tw.append(f'tl.fromTo("#cap-in-{gi}", {{ opacity: 0, filter: "blur(8px)" }}, {{ opacity: 1, filter: "blur(0px)", duration: 0.15, ease: "power4.out" }}, {start:.3f});')
         tw.append(f'tl.to("#cap-in-{gi}", {{ opacity: 0, duration: 0.08, ease: "power2.in" }}, {end - 0.08:.3f});')
@@ -116,7 +147,7 @@ def captions_html(words, accent, until, top=1236):
   <style>
     @font-face {{ font-family: "Host Grotesk"; src: url("assets/fonts/host-grotesk.woff2") format("woff2"); font-weight: 400 700; }}
     #root {{ position: absolute; inset: 0; pointer-events: none; }}
-    .grp {{ position: absolute; left: 60px; width: 960px; top: {top}px; text-align: center; overflow: visible; }}
+    .grp {{ position: absolute; left: 60px; width: 960px; top: {top}px; text-align: center; overflow: visible; visibility: hidden; }}
     .inner {{ font-family: "Host Grotesk", sans-serif; font-weight: 500; font-size: 66px; line-height: 1.12; letter-spacing: -0.04em; color: #F1EFEA; }}
     .w {{ opacity: 0.38; }}
     .w.acc {{ color: #7C90FF; }}
@@ -158,6 +189,19 @@ def main():
     shutil.copy(KIT / "fonts" / "host-grotesk.woff2", out / "assets" / "fonts" / "host-grotesk.woff2")
     shutil.copy(reel / "vo.mp3", out / "assets" / "vo.mp3")
 
+    hits, sfx_on = [], spec.get("sfx", True) is not False
+
+    def hit(c, default, scene_on):
+        """Queue the cue's sound: its own "sfx", else the scene default (when defaults are on)."""
+        if c is None:
+            return
+        name = c.get("sfx") if isinstance(c, dict) and "sfx" in c else (default if scene_on else None)
+        if not name or name == "none":
+            return
+        if name not in SFX:
+            sys.exit(f"cue {c}: unknown sfx {name!r} (have: {', '.join(SFX)})")
+        hits.append((W.cue(c), name))
+
     hosts, seen, cta_start = [], {}, None
     for i, s in enumerate(scenes):
         typ = s["type"]
@@ -176,6 +220,15 @@ def main():
             props["punch"] = {**{k: v for k, v in s["punch"].items() if k != "cue"}, "at": loc(s["punch"]["cue"])}
         if s.get("sweep"):
             props["sweep"] = loc(s["sweep"])
+        dflt, on = SFX_DEFAULTS.get(typ, {}), sfx_on and s.get("sfx", True) is not False
+        for k, v in s.get("cues", {}).items():
+            hit(v, dflt.get(k), on)
+        for it in s.get("items", []):
+            hit(it.get("cue"), dflt.get(f"item:{it.get('kind')}", dflt.get("item")), on)
+        if s.get("punch"):
+            hit(s["punch"].get("cue"), dflt.get("punch"), on)
+        if s.get("sweep"):
+            hit(s["sweep"], dflt.get("sweep"), on)
         tpl = (KIT / "scenes" / f"{typ}.html").read_text(encoding="utf-8")
         if typ == "cta":
             tpl = tpl.replace("__CTA_HTML__", cta_html(s.get("text", {})))
@@ -193,6 +246,20 @@ def main():
     hosts.append(f'      <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" class="clip"\n'
                  f'        data-start="0" data-duration="{until}" data-track-index="2" data-track-kind="captions" data-width="1080" '
                  f'data-height="1920" style="z-index:5"></div>')
+    sfx_html, lanes, last, gain = [], [], -1.0, float(spec.get("sfx_volume", 1))
+    for t, name in sorted(hits):
+        if t - last < 0.08 or t >= total:
+            continue
+        last = t
+        f, d, vol = SFX[name]
+        d = round(min(d, total - t), 3)
+        lane = next((j for j, free in enumerate(lanes) if free <= t), len(lanes))   # lowest sfx lane free at t
+        lanes[lane:lane + 1] = [t + d]
+        (out / "assets" / "sfx").mkdir(exist_ok=True)
+        shutil.copy(KIT / "sfx" / f, out / "assets" / "sfx" / f)
+        sfx_html.append(f'      <audio id="sfx-{len(sfx_html)}" class="clip" src="assets/sfx/{f}" data-start="{t:.3f}" '
+                        f'data-duration="{d}" data-track-index="{6 + lane}" data-volume="{round(vol * gain, 3)}"></audio>')
+    sfx_block = "".join("\n" + h for h in sfx_html)
     hosts_html = "\n".join(hosts)
     (out / "index.html").write_text(f"""<!doctype html>
 <html lang="en">
@@ -212,7 +279,7 @@ def main():
     <!-- built by toon-render/ai/build.py from render.json; edit render.json or the kit, not this file -->
     <div id="root" data-composition-id="main" data-start="0" data-duration="{total}" data-width="1080" data-height="1920">
 {hosts_html}
-      <audio id="vo" class="clip" src="assets/vo.mp3" data-start="0" data-track-index="5" data-volume="1"></audio>
+      <audio id="vo" class="clip" src="assets/vo.mp3" data-start="0" data-track-index="5" data-volume="1"></audio>{sfx_block}
     </div>
     <script>
       window.__timelines["main"] = gsap.timeline({{ paused: true }});
@@ -222,7 +289,7 @@ def main():
 """, encoding="utf-8")
     (out / "hyperframes.json").write_text(json.dumps({"$schema": "https://hyperframes.heygen.com/schema/hyperframes.json",
         "paths": {"blocks": "compositions", "components": "compositions/components", "assets": "assets"}}, indent=2), encoding="utf-8")
-    print(f"{reel.name}: {len(scenes)} scenes, {n} caption groups, {total} s -> {out}")
+    print(f"{reel.name}: {len(scenes)} scenes, {n} caption groups, {len(sfx_html)} sfx, {total} s -> {out}")
 
 
 main()
