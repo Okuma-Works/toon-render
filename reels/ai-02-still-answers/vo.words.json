@@ -1,0 +1,525 @@
+{
+"duration": 26.28,
+"lines": [
+{
+"voice": "narrator",
+"text": "It's eleven at night. Someone finds your business, and they have a question.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Most businesses answer tomorrow.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "On our site, you tap \"Talk to us now\", and our AI assistant picks up.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "It asks about your business, and reads it back to you.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Within forty-eight hours, you see a first version, made for your business.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "And you pay nothing until you've seen it.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Comment FIRST, and we'll make yours.",
+"beat": false
+}
+],
+"words": [
+{
+"w": "It's",
+"s": 0.0,
+"e": 0.2,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "eleven",
+"s": 0.24,
+"e": 0.56,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "at",
+"s": 0.64,
+"e": 0.72,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "night.",
+"s": 0.8,
+"e": 1.44,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "Someone",
+"s": 1.68,
+"e": 2.0,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "finds",
+"s": 2.08,
+"e": 2.373,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "your",
+"s": 2.427,
+"e": 2.48,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "business,",
+"s": 2.76,
+"e": 3.12,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 3.28,
+"e": 3.44,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "they",
+"s": 3.6,
+"e": 3.68,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "have",
+"s": 3.76,
+"e": 3.84,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 3.893,
+"e": 3.947,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "question.",
+"s": 4.0,
+"e": 4.72,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "Most",
+"s": 4.82,
+"e": 5.14,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "businesses",
+"s": 5.22,
+"e": 5.94,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "answer",
+"s": 6.02,
+"e": 6.34,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "tomorrow.",
+"s": 6.42,
+"e": 7.3,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "On",
+"s": 7.4,
+"e": 7.56,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "our",
+"s": 7.68,
+"e": 7.8,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "site,",
+"s": 8.0,
+"e": 8.36,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "you",
+"s": 8.44,
+"e": 8.52,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "tap",
+"s": 8.6,
+"e": 9.0,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "\"Talk",
+"s": 9.08,
+"e": 9.32,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "to",
+"s": 9.4,
+"e": 9.48,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "us",
+"s": 9.56,
+"e": 9.64,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "now\",",
+"s": 9.72,
+"e": 10.307,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 10.333,
+"e": 10.36,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "our",
+"s": 10.44,
+"e": 10.6,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "AI",
+"s": 10.76,
+"e": 10.96,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "assistant",
+"s": 11.0,
+"e": 11.56,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "picks",
+"s": 11.6,
+"e": 11.8,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "up.",
+"s": 11.88,
+"e": 12.36,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "It",
+"s": 12.46,
+"e": 12.54,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "asks",
+"s": 12.7,
+"e": 13.02,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "about",
+"s": 13.1,
+"e": 13.26,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "your",
+"s": 13.34,
+"e": 13.42,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "business,",
+"s": 13.5,
+"e": 14.22,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 14.34,
+"e": 14.46,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "reads",
+"s": 14.54,
+"e": 14.7,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "it",
+"s": 14.78,
+"e": 14.86,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "back",
+"s": 14.94,
+"e": 15.1,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "to",
+"s": 15.18,
+"e": 15.26,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "you.",
+"s": 15.38,
+"e": 15.74,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "Within",
+"s": 15.84,
+"e": 16.08,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "forty-eight",
+"s": 16.24,
+"e": 16.72,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "hours,",
+"s": 16.88,
+"e": 17.44,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "you",
+"s": 17.52,
+"e": 17.68,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "see",
+"s": 17.76,
+"e": 17.84,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 17.92,
+"e": 18.0,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "first",
+"s": 18.08,
+"e": 18.32,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "version,",
+"s": 18.4,
+"e": 19.12,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "made",
+"s": 19.2,
+"e": 19.44,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "for",
+"s": 19.52,
+"e": 19.6,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "your",
+"s": 19.68,
+"e": 19.84,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "business.",
+"s": 19.92,
+"e": 20.8,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "And",
+"s": 20.9,
+"e": 21.06,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "you",
+"s": 21.14,
+"e": 21.22,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "pay",
+"s": 21.38,
+"e": 21.54,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "nothing",
+"s": 21.62,
+"e": 22.1,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "until",
+"s": 22.26,
+"e": 22.58,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "you've",
+"s": 22.66,
+"e": 22.82,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "seen",
+"s": 22.9,
+"e": 23.06,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "it.",
+"s": 23.14,
+"e": 23.62,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "Comment",
+"s": 23.72,
+"e": 24.04,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "FIRST,",
+"s": 24.2,
+"e": 24.84,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 24.92,
+"e": 25.0,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "we'll",
+"s": 25.08,
+"e": 25.32,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 25.44,
+"e": 25.56,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "yours.",
+"s": 25.64,
+"e": 26.36,
+"line": 6,
+"voice": "narrator"
+}
+]
+}

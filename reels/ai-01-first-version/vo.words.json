@@ -1,0 +1,575 @@
+{
+"duration": 32.26,
+"lines": [
+{
+"voice": "narrator",
+"text": "Most agencies send you a proposal.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Then a call. Then an invoice.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "We send you a first version.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Tap \"Talk to us now\" on our site, and our AI assistant picks up in seconds.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "First, you get the plan.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "At twenty-four hours, the first frames.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "At forty-eight, real work, made for your business.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "A homepage. A reel. A campaign plan.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "And you pay nothing until you've seen it.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Comment FIRST, and we'll make yours.",
+"beat": false
+}
+],
+"words": [
+{
+"w": "Most",
+"s": 0.0,
+"e": 0.32,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "agencies",
+"s": 0.4,
+"e": 1.04,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "send",
+"s": 1.12,
+"e": 1.36,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "you",
+"s": 1.4,
+"e": 1.44,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 1.52,
+"e": 1.56,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "proposal.",
+"s": 1.6,
+"e": 2.56,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "Then",
+"s": 2.66,
+"e": 2.98,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 3.02,
+"e": 3.06,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "call.",
+"s": 3.22,
+"e": 4.02,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Then",
+"s": 4.1,
+"e": 4.42,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "an",
+"s": 4.58,
+"e": 4.66,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "invoice.",
+"s": 4.74,
+"e": 5.62,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "We",
+"s": 5.72,
+"e": 5.96,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "send",
+"s": 6.08,
+"e": 6.2,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "you",
+"s": 6.28,
+"e": 6.36,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 6.44,
+"e": 6.52,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "first",
+"s": 6.6,
+"e": 6.84,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "version.",
+"s": 6.92,
+"e": 7.72,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "Tap",
+"s": 7.82,
+"e": 8.14,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "\"Talk",
+"s": 8.38,
+"e": 8.62,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "to",
+"s": 8.7,
+"e": 8.78,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "us",
+"s": 8.86,
+"e": 8.94,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "now\"",
+"s": 9.02,
+"e": 9.38,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "on",
+"s": 9.42,
+"e": 9.5,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "our",
+"s": 9.58,
+"e": 9.74,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "site,",
+"s": 9.94,
+"e": 10.38,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 10.42,
+"e": 10.46,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "our",
+"s": 10.54,
+"e": 10.7,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "AI",
+"s": 10.78,
+"e": 11.02,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "assistant",
+"s": 11.1,
+"e": 11.66,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "picks",
+"s": 11.74,
+"e": 11.98,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "up",
+"s": 12.06,
+"e": 12.3,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "in",
+"s": 12.38,
+"e": 12.62,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "seconds.",
+"s": 12.9,
+"e": 13.66,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "First,",
+"s": 13.76,
+"e": 14.48,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "you",
+"s": 14.56,
+"e": 14.64,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "get",
+"s": 14.72,
+"e": 14.8,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 14.88,
+"e": 14.96,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "plan.",
+"s": 15.04,
+"e": 15.76,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "At",
+"s": 15.86,
+"e": 16.02,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "twenty-four",
+"s": 16.1,
+"e": 16.58,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "hours,",
+"s": 16.66,
+"e": 17.3,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 17.38,
+"e": 17.46,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "first",
+"s": 17.54,
+"e": 17.86,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "frames.",
+"s": 17.94,
+"e": 18.82,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "At",
+"s": 18.92,
+"e": 19.16,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "forty-eight,",
+"s": 19.28,
+"e": 20.2,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "real",
+"s": 20.28,
+"e": 20.6,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "work,",
+"s": 20.68,
+"e": 21.36,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "made",
+"s": 21.4,
+"e": 21.64,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "for",
+"s": 21.72,
+"e": 21.88,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "your",
+"s": 21.96,
+"e": 22.12,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "business.",
+"s": 22.2,
+"e": 23.16,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "A",
+"s": 23.26,
+"e": 23.34,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "homepage.",
+"s": 23.42,
+"e": 24.46,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "A",
+"s": 24.54,
+"e": 24.62,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "reel.",
+"s": 24.7,
+"e": 25.46,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "A",
+"s": 25.5,
+"e": 25.54,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "campaign",
+"s": 25.58,
+"e": 26.14,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "plan.",
+"s": 26.22,
+"e": 26.86,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "And",
+"s": 26.96,
+"e": 27.12,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "you",
+"s": 27.2,
+"e": 27.28,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "pay",
+"s": 27.44,
+"e": 27.6,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "nothing",
+"s": 27.68,
+"e": 28.16,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "until",
+"s": 28.36,
+"e": 28.56,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "you've",
+"s": 28.64,
+"e": 28.8,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "seen",
+"s": 28.88,
+"e": 29.04,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "it.",
+"s": 29.12,
+"e": 29.6,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "Comment",
+"s": 29.7,
+"e": 30.1,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "FIRST,",
+"s": 30.18,
+"e": 30.82,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 30.9,
+"e": 30.98,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "we'll",
+"s": 31.06,
+"e": 31.3,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 31.42,
+"e": 31.54,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "yours.",
+"s": 31.62,
+"e": 32.34,
+"line": 9,
+"voice": "narrator"
+}
+]
+}

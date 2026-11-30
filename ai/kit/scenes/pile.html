@@ -1,0 +1,160 @@
+<template>
+  <!-- pile-up: things land on the owner one by one (each on its spoken word), the last "bury" item buries him,
+       then a first version punches out of the heap (or the heap is swept away) and the card zooms into the next scene.
+       items: [{kind: doc|invoice|phone|note|site|stamp, title, tab, lines, fan, bury, at}], punch: {at, tag, head, url}, sweep -->
+  <style>
+    @font-face { font-family: "Host Grotesk"; src: url("assets/fonts/host-grotesk.woff2") format("woff2"); font-weight: 400 700; }
+    #root { position: absolute; inset: 0; background: #0B0C0F; overflow: hidden; }
+    #__ID__-svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  </style>
+  <div id="root" data-composition-id="__ID__" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <svg id="__ID__-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg" data-layout-ignore></svg>
+  </div>
+  <script>
+    (function () {
+      const P = __PROPS__;
+      const I = window.Ink, DUR = P.dur, svg = document.getElementById("__ID__-svg");
+      const items = P.items || [], punch = P.punch || null;
+      const firstAt = items.length ? items[0].at : 0.4;
+      const bury = items.find((it) => it.bury) || null;
+      const endAt = punch ? punch.at : P.sweep != null ? P.sweep : null;
+      const zoomAt = punch && P.next ? DUR - 0.52 : null;
+
+      // where each kind lands
+      let noteN = 0, phoneN = 0;
+      items.forEach((it, i) => {
+        if (it.kind === "doc") Object.assign(it, { lx: 540, ly: 1120, lr: 2, w: 360, h: 470 });
+        else if (it.kind === "invoice") Object.assign(it, { lx: 560, ly: 930, lr: 5, w: 380, h: 480 });
+        else if (it.kind === "note") { const s = [[300, 860, -8], [800, 840, 7], [420, 700, 4]][noteN++ % 3]; Object.assign(it, { lx: s[0], ly: s[1], lr: s[2] }); }
+        else if (it.kind === "site") Object.assign(it, { lx: 520, ly: 340, lr: -4 });   // above his head, big enough to read
+        else if (it.kind === "stamp") Object.assign(it, { lx: 540, ly: 640, lr: -6 });
+        else if (it.kind === "phone") Object.assign(it, { lx: phoneN++ % 2 ? 230 : 850, ly: 470, lr: 0 });
+        it.next = items[i + 1] ? items[i + 1].at : endAt != null ? endAt : DUR;
+      });
+
+      const moods = [[0, "neutral"]];
+      if (items.length) moods.push([firstAt + 0.04, "stressed"]);
+      if (bury) moods.push([bury.at + 0.04, "buried"]);
+      if (endAt != null) moods.push([endAt + 0.12, "relieved"]);
+      const pose = [[Math.max(0, firstAt - 0.7), { lookY: -1.2, tilt: -3 }, 0.5, "inout"]];
+      if (items.length) pose.push([firstAt, { lookY: 0.4, tilt: 0, aL1: 38, aR1: 30, aL2: 40, aR2: 50 }, 0.2, "expo"]);
+      items.forEach((it) => {
+        if (it.kind === "phone") pose.push([it.at, { lookX: it.lx > 540 ? 1 : -1, lookY: -0.2, tilt: it.lx > 540 ? 9 : -9 }, 0.3, "expo"]);
+        if (it.kind === "note" || it.kind === "site") pose.push([it.at, { lookX: it.lx > 540 ? 0.8 : -0.8, lookY: -0.4, tilt: it.lx > 540 ? 5 : -5 }, 0.3, "expo"]);
+      });
+      if (bury) pose.push([bury.at, { y: 1370, lookX: 0, lookY: -0.6, tilt: -2, aL1: 158, aL2: 24, aR1: 146, aR2: -18 }, 0.28, "expo"],
+        [bury.at + 0.66, { aL1: 150, aR1: 160, aL2: 34, aR2: -30 }, 0.5, "inout"]);
+      if (endAt != null) pose.push([endAt + 0.07, { y: 1250, lookX: 0, lookY: -1.1, tilt: -5, aL1: 14, aL2: 18, aR1: 12, aR2: 22 }, 0.45, "back"]);
+      const owner = I.owner({ seed: 3, blinkSeed: 11, base: { x: 540, y: 1200, s: 1.45, lookY: -1, aL1: 12, aL2: 18, aR1: 10, aR2: 20 }, moods, pose });
+
+      // loose sheets: a fan from each doc, a burst under the bury item
+      const R = I.rng(42), sheets = [];
+      let level = 0;
+      items.forEach((it) => {
+        const n = it.kind === "doc" ? (it.fan ?? 14) : it.bury ? 10 : 0;
+        for (let j = 0; j < n; j++, level++) sheets.push({
+          tx: 540 + (R() - 0.5) * (it.bury ? 520 : 420), ty: 1195 - level * 7.5 - (it.bury ? 20 : 0), rot: (R() - 0.5) * 34,
+          t0: it.bury ? it.at + 0.02 + j * 0.035 : it.at + 0.08 + j * 0.05, fx: 540 + (R() - 0.5) * 80, fy: it.bury ? 930 : 1120,
+          arc: 200 + R() * 220, blow: (R() < 0.5 ? -1 : 1) * (700 + R() * 500), spin: (R() - 0.5) * 300,
+          bt: endAt != null ? endAt - 0.03 + R() * 0.12 : 1e9,
+        });
+      });
+
+      function paperItem(t, it) {
+        if (it.kind === "doc") {
+          let o = I.paper(t, 5, it.w, it.h, { head: true, lines: 10 });
+          o += I.text(-it.w / 2 + 30, -it.h / 2 + 57, it.title || "PROPOSAL", 58, I.BLACK);
+          if (it.tab) o += `<g transform="translate(118 -262)"><path d="${I.poly(I.jitter(I.rect(-80, -26, 160, 52, 2), I.tick(t) * 9 + 1, 1.2), true)}" fill="#0B0C0F" stroke="#F1EFEA" stroke-width="4"/>` + I.text(0, 12, it.tab, 34, I.INK, "middle") + `</g>`;
+          return o;
+        }
+        if (it.kind === "invoice") {
+          let o = I.paper(t, 9, it.w, it.h, { head: true, lines: 7 });
+          o += I.text(-160, -183, it.title || "INVOICE", 62, I.BLACK);
+          o += `<path d="${I.poly(I.jitter(I.line(-160, 150, 160, 150, 4), I.tick(t) * 3 + 2, 1), false)}" stroke="#0B0C0F" stroke-width="5"/>`;
+          const tab = it.tab || "Due now";
+          o += I.text(-160, 205, tab, 40, I.BLACK) + (tab.length <= 8 ? `<rect x="40" y="172" width="120" height="42" fill="#0B0C0F"/>` : "");
+          return o;
+        }
+        if (it.kind === "note") {
+          let o = `<path d="${I.poly(I.jitter(I.rect(-140, -140, 280, 280, 3), I.tick(t) * 5 + it.lx, 1.6), true)}" fill="#F1EFEA"/>`;
+          o += `<rect x="-140" y="-140" width="280" height="40" fill="#A7ABB3"/>`;
+          if (it.tab) o += I.text(-115, -110 + 40, it.tab, 34, I.BLACK);
+          (it.lines || [it.title || ""]).forEach((l, i) => { o += I.text(-115, -20 + i * 50, l, 44, I.BLACK); });
+          return o;
+        }
+        return "";
+      }
+      function itemPos(t, it, i) {
+        // the first item hovers over him from frame 0 (the hook), lifts, then slams on its word
+        if (i === 0 && it.kind !== "phone") {
+          if (t < it.at - 0.3) { const u = I.eases.inout(I.clamp01(t / Math.max(0.3, it.at - 0.3))); return [540, 410 - 40 * u, -7 + 3 * u, 1]; }
+          if (t < it.at) { const u = I.eases.in((t - it.at + 0.3) / 0.3); return [540 + (it.lx - 540) * u, 370 + (it.ly - 370) * u, -4 + (it.lr + 4) * u, 1]; }
+        } else if (t < it.at) {
+          if (t < it.at - 0.34) return null;
+          const u = I.eases.in((t - it.at + 0.34) / 0.34);
+          return [it.lx, -340 + (it.ly + 340) * u, it.lr - 12 * (1 - u), 1];
+        }
+        return [it.lx, it.ly, it.lr, t - it.at < 0.25 ? 1 - 0.08 * Math.exp(-(t - it.at) * 12) : 1];
+      }
+
+      function draw(t) {
+        const o = [];
+        let cx = 0, cy = 0;
+        items.forEach((it) => { if (it.kind !== "phone") { const k = I.shake(t, it.at, it.bury ? 22 : 11, it.bury ? 8 : 9); cx += k[0]; cy += k[1]; } });
+        if (endAt != null) { const k = I.shake(t, endAt, 8); cx += k[0]; cy += k[1]; }
+        const z = zoomAt != null ? I.clamp01((t - zoomAt) / 0.52) : 0, zi = I.eases.in(z);
+        o.push(`<g transform="translate(${cx.toFixed(1)} ${cy.toFixed(1)})" opacity="${(1 - zi).toFixed(3)}" ${zi > 0.01 ? `filter="blur(${(zi * 14).toFixed(1)}px)"` : ""}>`);
+        o.push(owner(t));
+        for (const sh of sheets) {
+          const d = t - sh.t0;
+          if (d < 0) continue;
+          const u = Math.min(1, d / 0.34), e = I.eases.out(u);
+          let x = sh.fx + (sh.tx - sh.fx) * e, y = sh.fy + (sh.ty - sh.fy) * e - sh.arc * Math.sin(Math.PI * u), r = sh.rot * e;
+          const b = t - sh.bt;
+          if (b > 0.45) continue;
+          if (b > 0) { const bu = I.eases.in(b / 0.45); x += sh.blow * bu; y -= 300 * bu; r += sh.spin * bu; }
+          o.push(`<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${r.toFixed(1)})">${I.paper(t, sheets.indexOf(sh) + 20, 250, 320, { lines: 7 })}</g>`);
+        }
+        // paper items (behind the desk edge), then the desk, then phones and sites in front
+        const front = [];
+        items.forEach((it, i) => {
+          if (it.kind === "phone") {                      // springs in from the side, buzzes until the next hit knocks it off
+            if (t < it.at - 0.17) return;
+            const sIn = I.spring(t - it.at + 0.17, 1.5, 6), x0 = it.lx > 540 ? 1300 : -220, side = it.lx > 540 ? 1 : -1;
+            let x = x0 + (it.lx - x0) * sIn, y = it.ly, r = 12 * side * (1 - sIn);
+            const on = t > it.at && t < it.next - 0.04 && ((t - it.at) % 0.62) < 0.42;
+            if (on) { x += 9 * Math.sin(t * 22 * 6.283); r += 2.5 * Math.sin(t * 19 * 6.283); }
+            if (t > it.next + 0.02) { const u = I.eases.in(I.clamp01((t - it.next - 0.02) / 0.45)); if (u >= 1) return; x += 300 * side * u; y += 1400 * u; r += 80 * side * u; }
+            front.push(I.phone(t, x, y, r, on ? 1 : 0, it.lines || ["Incoming", "call"]));
+            return;
+          }
+          const p = itemPos(t, it, i);
+          if (!p) return;
+          let [x, y, r, sq] = p;
+          if (endAt != null && t > endAt - 0.05) {
+            const bu = I.eases.in(I.clamp01((t - endAt + 0.05) / 0.42));
+            if (bu >= 1) return;
+            x += (x < 540 ? -900 : 900) * bu; y -= 400 * bu; r += 70 * bu;
+          }
+          if (it.kind === "stamp") {                      // a word stamped onto the heap, on an ultramarine plate
+            const w = 90 + (it.title || "").length * 44;
+            front.push(`<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${r.toFixed(2)}) scale(${sq.toFixed(3)})"><rect x="${-w / 2}" y="-70" width="${w}" height="140" rx="16" fill="#2236B8" transform="translate(0 14)"/><rect x="${-w / 2}" y="-70" width="${w}" height="140" rx="16" fill="#3B5BFF"/>` + I.text(0, 30, it.title || "", 84, I.INK, "middle") + `</g>`);
+          } else if (it.kind === "site") front.push(I.browser(t, x, y, 0.6 * sq, it.tag || "", 240, { dated: true, url: it.url, head: it.head }));
+          else o.push(`<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${r.toFixed(2)}) scale(${sq.toFixed(3)})">${paperItem(t, it)}</g>`);
+        });
+        o.push(I.desk(t));
+        o.push(front.join(""));
+        o.push(`</g>`);
+        if (punch && t > punch.at - 0.15) {
+          const sp = I.spring(t - punch.at + 0.15, 1.4, 5.5);
+          let y = 1060 + (420 - 1060) * sp, s = 0.25 + 0.55 * sp;
+          if (z > 0) { y = 420 + (1000 - 420) * zi; s = 0.8 + 2.8 * zi; }
+          o.push(`<g transform="translate(${(cx * 0.5).toFixed(1)} 0)">` + I.browser(t, 540, y, s, punch.tag || "First version", punch.tagW || 300, { head: punch.head, url: punch.url }) + `</g>`);
+        }
+        o.push(I.grain(t, "__ID__-grain"));
+        svg.innerHTML = o.join("");
+      }
+      I.scene("__ID__", DUR, draw);
+    })();
+  </script>
+</template>

@@ -1,0 +1,59 @@
+<template>
+  <!-- $0: the invoice drops in, its total becomes a $0 plate on "nothing", "Due now" is struck out, the real terms appear. -->
+  <style>
+    @font-face { font-family: "Host Grotesk"; src: url("assets/fonts/host-grotesk.woff2") format("woff2"); font-weight: 400 700; }
+    #root { position: absolute; inset: 0; background: #0B0C0F; overflow: hidden; }
+    #__ID__-svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  </style>
+  <div id="root" data-composition-id="__ID__" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <svg id="__ID__-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg" data-layout-ignore></svg>
+  </div>
+  <script>
+    (function () {
+      const P = __PROPS__, T = P.text || {}, C = P.cues;
+      const I = window.Ink, DUR = P.dur, svg = document.getElementById("__ID__-svg");
+      // cues: nothing (the $0 plate slams), until (the old terms are struck out), seen (the real terms appear)
+      const NOTHING = C.nothing, LAND = Math.min(0.4, NOTHING - 0.3), UNTIL = C.until ?? NOTHING + 0.7, SEEN = C.seen ?? UNTIL + 0.5;
+      const owner = I.owner({
+        seed: 12, blinkSeed: 9,
+        base: { x: 540, y: 1235, s: 1.0, lookY: -1, tilt: 4, aL1: 12, aL2: 18, aR1: 10, aR2: 20 },
+        moods: [[0, "curious"], [NOTHING + 0.06, "delighted"]],
+        pose: [
+          [NOTHING, { aL1: 155, aL2: 22, aR1: 162, aR2: -20, tilt: -3, lookY: -0.8 }, 0.18, "back"],
+          [SEEN, { aL1: 148, aR1: 168, tilt: 3 }, 0.5, "inout"],
+        ],
+      });
+      function draw(t) {
+        const k = I.tick(t) * 7 + 2, o = [];
+        const sh = I.shake(t, LAND, 9), sh2 = I.shake(t, NOTHING, 18, 8);
+        o.push(`<g transform="translate(${(sh[0] + sh2[0]).toFixed(1)} ${(sh[1] + sh2[1]).toFixed(1)})">`);
+        o.push(owner(t));
+        o.push(I.desk(t, 1210));
+        // the invoice drops in and lands over him
+        let y = 500, rot = -4;
+        if (t < LAND) { const u = I.eases.in(Math.max(0, t) / LAND); y = -330 + (500 + 330) * u; rot = 8 - 12 * u; }
+        let iv = I.paper(t, 9, 470, 560, { head: true, lines: 6 });
+        iv += I.text(-195, -190, T.title || "INVOICE", 74, I.BLACK);
+        iv += `<path d="${I.poly(I.jitter(I.line(-195, 110, 195, 110, 4), k, 1), false)}" stroke="#0B0C0F" stroke-width="5"/>`;
+        iv += I.text(-195, 180, T.due || "Due now", 46, I.BLACK);
+        // "until": "Due now" is struck out; "seen": the real terms appear
+        const st = I.prog(t, UNTIL, 0.2, "out");
+        if (st > 0) iv += `<path d="M-200,166 L${(-200 + 190 * st).toFixed(1)},${(166 - 4 * st).toFixed(1)}" stroke="#3B5BFF" stroke-width="10" stroke-linecap="round"/>`;
+        const sn = I.prog(t, SEEN, 0.16, "out");
+        if (sn > 0) iv += `<g opacity="${sn.toFixed(3)}">` + I.text(-195, 238, T.terms || "after you've seen it", 40, I.BLACK) + `</g>`;
+        // the total: a black box, then the $0 plate slams down on "nothing"
+        if (t < NOTHING) iv += `<rect x="60" y="140" width="135" height="52" fill="#0B0C0F"/>`;
+        else {
+          const s = 1 + 1.4 * Math.pow(1 - I.prog(t, NOTHING, 0.2, "expo"), 2);
+          const r = -6 * Math.exp(-(t - NOTHING) * 8) * Math.cos((t - NOTHING) * 30);
+          iv += `<g transform="translate(80 20) rotate(${(r - 5).toFixed(2)}) scale(${s.toFixed(3)})"><rect x="-120" y="-80" width="240" height="160" rx="12" fill="#2236B8" transform="translate(0 12)"/><rect x="-120" y="-80" width="240" height="160" rx="12" fill="#3B5BFF"/>` + I.text(0, 44, T.amount || "$0", 132, I.INK, "middle") + `</g>`;
+        }
+        o.push(`<g transform="translate(540 ${y.toFixed(1)}) rotate(${rot.toFixed(2)})">${iv}</g>`);
+        o.push(`</g>`);
+        o.push(I.grain(t, "__ID__-grain"));
+        svg.innerHTML = o.join("");
+      }
+      I.scene("__ID__", DUR, draw);
+    })();
+  </script>
+</template>

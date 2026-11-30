@@ -5,3 +5,9 @@ reels/*/out.mp4
 reels/*/preview*.mp4
 reels/*/parts/
 reels/*/*.raw
+# AI reels: the built HyperFrames project and renders are outputs
+reels/ai-*/hf/
+reels/ai-*/out.mp4
+reels/ai-*/preview*.mp4
+reels/ai-*/check.json
+reels/ai-*/.preview.hf-transaction-*/

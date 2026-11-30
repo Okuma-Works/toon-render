@@ -1,0 +1,121 @@
+<template>
+  <!-- the 48-hour dial: 01:00 on "plan" (a plan sheet), 24:00 (first frames), 48:00 (Done), then the finished homepage. -->
+  <style>
+    @font-face { font-family: "Host Grotesk"; src: url("assets/fonts/host-grotesk.woff2") format("woff2"); font-weight: 400 700; }
+    #root { position: absolute; inset: 0; background: #0B0C0F; overflow: hidden; }
+    #__ID__-svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  </style>
+  <div id="root" data-composition-id="__ID__" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <svg id="__ID__-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg" data-layout-ignore></svg>
+  </div>
+  <script>
+    (function () {
+      const P = __PROPS__, T = P.text || {}, C = P.cues;
+      const I = window.Ink, DUR = P.dur, svg = document.getElementById("__ID__-svg");
+      const CX = 450, CY = 520, R = 240;
+      // cues (scene seconds; plan, h24, frames and biz may be null): h48 = the sweep to 48:00 starts, work = the
+      // finished homepage rises. The stage drops away at the end when the next scene drops in from above.
+      const PLAN = C.plan ?? null, H24 = C.h24 ?? null, FRAMES = C.frames ?? null, H48 = C.h48, WORK = C.work ?? H48 + 1.0, BIZ = C.biz ?? null;
+      const WHIP = P.next === "stack" ? DUR - 0.32 : null, FROM_CALL = P.prev === "call";
+      const NEVER = 1e9;
+      const owner = I.owner({
+        seed: 8, blinkSeed: 21,
+        base: { x: 830, y: 1215, s: 0.85, lookX: -1, lookY: -1, tilt: -6, aL1: 14, aL2: 18, aR1: 12, aR2: 20 },
+        moods: [[0, "relieved"], ...(H24 != null ? [[H24, "curious"]] : []), ...(FRAMES != null ? [[FRAMES + 0.1, "relieved"]] : []), [WORK + 0.15, "delighted"]],
+        pose: [
+          ...(PLAN != null ? [[PLAN, { lookX: -1, lookY: 0.3, tilt: -10 }, 0.3, "expo"]] : []),
+          ...(H24 != null ? [[H24, { lookX: -0.8, lookY: -1, tilt: -4 }, 0.3, "expo"]] : []),
+          ...(FRAMES != null ? [[FRAMES, { lookX: 0.4, lookY: -1, tilt: 6 }, 0.3, "expo"]] : []),
+          [WORK, { lookX: -1, lookY: -0.6, tilt: -8, aL1: 40, aL2: 60 }, 0.3, "back"],
+          ...(BIZ != null ? [[BIZ - 0.12, { squash: -0.06 }, 0.1, "out"],
+            [BIZ, { squash: 0.05, aL1: 158, aL2: 20, aR1: 150, aR2: -24, tilt: 0, lookX: 0, lookY: -0.4 }, 0.16, "out"],
+            [BIZ + 0.18, { squash: 0 }, 0.35, "out"]] : []),
+        ],
+      });
+      // hours on the dial: 00 -> 01 on "plan", -> 24, -> 48
+      const hoursAt = (t) => I.keyed([...(PLAN != null ? [[0.05, { h: 1 }, Math.max(0.4, PLAN - 0.2), "out"]] : []),
+        ...(H24 != null ? [[H24, { h: 24 }, 0.85, "inout"]] : []), [H48, { h: 48 }, 0.9, "inout"]], t, { h: 0 }).h;
+
+      function dial(t, k) {
+        const h = hoursAt(t), p = h / 48;
+        let o = `<path d="${I.smooth(I.jitter(I.ellipse(0, 0, R, R, 24), k + 9, 1.6), true)}" fill="#0B0C0F" stroke="#F1EFEA" stroke-width="10"/>`;
+        const shown = I.prog(t, 0, 0.45, "out");                 // ticks deal round the face as it lands
+        for (let i = 0; i < 48; i++) {
+          if (i / 48 > shown) break;
+          const a = -Math.PI / 2 + (i / 48) * Math.PI * 2, long = i % 6 === 0, r0 = R - (long ? 52 : 30), r1 = R - 14;
+          o += `<line x1="${(Math.cos(a) * r0).toFixed(1)}" y1="${(Math.sin(a) * r0).toFixed(1)}" x2="${(Math.cos(a) * r1).toFixed(1)}" y2="${(Math.sin(a) * r1).toFixed(1)}" stroke="${long ? "#F1EFEA" : "#A7ABB3"}" stroke-width="${long ? 6 : 4}" stroke-linecap="round"/>`;
+        }
+        if (p > 0.002) {
+          const a1 = -Math.PI / 2 + p * Math.PI * 2 * 0.9999, rr = R + 34;
+          const large = p > 0.5 ? 1 : 0;
+          o += `<path d="M0,${-rr} A${rr},${rr} 0 ${large} 1 ${(Math.cos(a1) * rr).toFixed(1)},${(Math.sin(a1) * rr).toFixed(1)}" fill="none" stroke="#3B5BFF" stroke-width="26" stroke-linecap="round"/>`;
+          o += `<circle cx="${(Math.cos(a1) * rr).toFixed(1)}" cy="${(Math.sin(a1) * rr).toFixed(1)}" r="20" fill="#F1EFEA"/>`;
+        }
+        const hh = String(Math.min(48, Math.floor(h + 0.001))).padStart(2, "0");
+        o += I.text(0, 40, `${hh}:00`, 124, I.INK, "middle");
+        o += I.text(0, 104, T.unit || "hours", 40, I.STEEL, "middle");
+        // the arc closes on 48: the plate stamps
+        if (t > H48 + 0.9) {
+          const s = I.spring(t - H48 - 0.9, 1.6, 6);
+          o += `<g transform="translate(0 -110) scale(${(0.3 + 0.7 * s).toFixed(3)})"><rect x="-110" y="-38" width="220" height="76" rx="10" fill="#3B5BFF"/>` + I.text(0, 14, T.done || "Done", 40, I.INK, "middle") + `</g>`;
+        }
+        return o;
+      }
+      function planSheet(t) {
+        let o = I.paper(t, 31, 290, 370, { head: true, lines: 8 });
+        o += I.text(-115, -110, T.plan || "The plan", 50, I.BLACK);
+        return o;
+      }
+      function frame(t, i) {
+        const k = I.tick(t) * 9 + i * 41;
+        let o = `<path d="${I.poly(I.jitter(I.rect(-120, -80, 240, 160, 3), k, 1.4), true)}" fill="#0B0C0F" stroke="#F1EFEA" stroke-width="6"/>`;
+        if (i === 0) o += `<rect x="-92" y="-52" width="110" height="104" fill="#3B5BFF"/><path d="${I.poly(I.jitter(I.line(34, -30, 94, -30, 2), k + 1, 1), false)}" stroke="#F1EFEA" stroke-width="8" stroke-linecap="round"/><path d="${I.poly(I.jitter(I.line(34, 0, 80, 0, 2), k + 2, 1), false)}" stroke="#A7ABB3" stroke-width="8" stroke-linecap="round"/>`;
+        if (i === 1) o += `<path d="${I.smooth(I.jitter([[-96, 60], [-40, -10], [0, 30], [40, -30], [96, 60]], k + 3, 1.5), false)}" fill="none" stroke="#F1EFEA" stroke-width="6"/><circle cx="62" cy="-42" r="18" fill="#F1EFEA"/>`;
+        if (i === 2) o += `<path d="M-22,-40 L36,0 L-22,40 Z" fill="#F1EFEA"/>`;
+        return o;
+      }
+
+      function draw(t) {
+        const k = I.tick(t) * 7 + 5, o = [];
+        const wh = WHIP != null ? I.prog(t, WHIP, 0.32, "in") : 0;                     // the whole stage drops away for the plates
+        o.push(`<g transform="translate(0 ${(wh * 1900).toFixed(1)})" ${wh > 0.01 ? `filter="blur(${(wh * 16).toFixed(1)}px)"` : ""}>`);
+        // owner rises from behind the desk as the dial lands
+        const rise = I.prog(t, 0.05, 0.5, "back");
+        const land = FROM_CALL ? 1 : I.spring(t, 1.4, 6);          // without the call's ring handoff, the dial drops in
+        o.push(`<g transform="translate(0 ${((1 - rise) * 520).toFixed(1)})">${owner(t)}</g>`);
+        // the plan: slides out of the dial on "plan"
+        const workOut = I.prog(t, WORK - 0.2, 0.35, "in");
+        if (PLAN != null && t > PLAN) {
+          const s = I.spring(t - PLAN, 1.3, 6);
+          const x = CX + (215 - CX) * s - 600 * workOut, y = CY + (965 - CY) * s, sc = 0.3 + 0.7 * Math.min(1, s);
+          o.push(`<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${(-7 * s).toFixed(2)}) scale(${sc.toFixed(3)})">${planSheet(t)}</g>`);
+        }
+        // the first frames deal out on "frames"
+        if (FRAMES != null && t > FRAMES) {
+          const spots = [[900, 300, 7], [915, 520, -5], [890, 740, 4]];
+          spots.forEach(([fx, fy, fr], i) => {
+            const d = t - FRAMES - i * 0.12;
+            if (d < 0) return;
+            const s = I.spring(d, 1.5, 6.5);
+            const x = 1250 + (fx - 1250) * s + 600 * workOut, y = fy - 80 * (1 - Math.min(1, s));
+            o.push(`<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${(fr + 20 * (1 - s)).toFixed(2)})">${frame(t, i)}</g>`);
+          });
+        }
+        // the dial, which shrinks up and out of the way when the real work arrives
+        const dm = I.prog(t, WORK - 0.15, 0.55, "inout");
+        const dx = CX + (230 - CX) * dm, dy = CY + (300 - CY) * dm, ds = 1 - 0.5 * dm;
+        o.push(`<g transform="translate(${dx.toFixed(1)} ${(dy - (1 - land) * 900).toFixed(1)}) scale(${ds.toFixed(3)})">${dial(t, k)}</g>`);
+        // the finished homepage rises out of the desk
+        if (t > WORK) {
+          const s = I.spring(t - WORK, 1.2, 5.5);
+          o.push(I.browser(t, 445, 1500 + (760 - 1500) * s, 0.8, T.tag || "Made for you", T.tagW || 330, { head: T.head, url: T.url }));
+        }
+        o.push(I.desk(t));
+        o.push(`</g>`);
+        o.push(I.grain(t, "__ID__-grain"));
+        svg.innerHTML = o.join("");
+      }
+      I.scene("__ID__", DUR, draw);
+    })();
+  </script>
+</template>

@@ -1,0 +1,72 @@
+<template>
+  <!-- night: a customer's question arrives late (cue question; the phone starts buzzing at cue ping) while the owner sleeps at the desk; next morning
+       (cue tomorrow) the clock flips, he wakes groggy and answers, far too late.
+       text: time1 "23:00", time2 "09:14", question [lines], reply [lines], phone [lines], seen "Seen 09:14" -->
+  <style>
+    @font-face { font-family: "Host Grotesk"; src: url("assets/fonts/host-grotesk.woff2") format("woff2"); font-weight: 400 700; }
+    #root { position: absolute; inset: 0; background: #0B0C0F; overflow: hidden; }
+    #__ID__-svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  </style>
+  <div id="root" data-composition-id="__ID__" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <svg id="__ID__-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg" data-layout-ignore></svg>
+  </div>
+  <script>
+    (function () {
+      const P = __PROPS__, T = P.text || {}, C = P.cues;
+      const I = window.Ink, DUR = P.dur, svg = document.getElementById("__ID__-svg");
+      const Q = C.question, PING = C.ping ?? Q, TM = C.tomorrow, REPLY = C.reply ?? TM + 0.7;
+      const owner = I.owner({
+        seed: 14, blinkSeed: 5,
+        base: { x: 540, y: 1290, s: 1.2, tilt: 16, lean: 3, lookY: 0.6, aL1: 40, aL2: 70, aR1: 36, aR2: 74 },
+        moods: [[0, "asleep"], [TM + 0.05, "groggy"]],
+        pose: [
+          [PING + 0.2, { tilt: 19 }, 0.4, "inout"],                     // he stirs at the buzz, and sleeps on
+          [PING + 0.8, { tilt: 15 }, 0.6, "inout"],
+          [TM, { tilt: -2, lean: 0, y: 1280, lookX: 1, lookY: 0.5, aR1: 60, aR2: 80 }, 0.3, "back"],
+        ],
+      });
+      function clock(t) {
+        const flip = t > TM - 0.06 && t < TM + 0.08 ? Math.abs(Math.cos(((t - TM + 0.06) / 0.14) * Math.PI)) : 1;
+        const k = I.tick(t) * 3 + 2;
+        let o = `<path d="${I.smooth(I.jitter(I.rect(80, 190, 420, 170, 4), k, 1.4), true)}" fill="#0B0C0F" stroke="#F1EFEA" stroke-width="7" stroke-linejoin="round"/>`;
+        o += `<g transform="translate(290 300) scale(1 ${flip.toFixed(3)})">` + I.text(0, 42, t < TM ? (T.time1 || "23:00") : (T.time2 || "09:14"), 124, I.INK, "middle") + `</g>`;
+        if (t < TM) o += `<circle cx="640" cy="275" r="62" fill="#F1EFEA"/><circle cx="668" cy="258" r="56" fill="#0B0C0F"/>`;
+        else {
+          const s = I.spring(t - TM, 1.6, 6);
+          o += `<g transform="translate(640 275) scale(${s.toFixed(3)})"><circle r="42" fill="#F1EFEA"/>`;
+          for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4; o += `<line x1="${(Math.cos(a) * 58).toFixed(1)}" y1="${(Math.sin(a) * 58).toFixed(1)}" x2="${(Math.cos(a) * 80).toFixed(1)}" y2="${(Math.sin(a) * 80).toFixed(1)}" stroke="#F1EFEA" stroke-width="8" stroke-linecap="round"/>`; }
+          o += `</g>`;
+        }
+        return o;
+      }
+      function draw(t) {
+        const o = [clock(t)];
+        o.push(owner(t));
+        // z's rise from him while he sleeps (his breath, not decoration)
+        if (t < TM) for (let j = 0; j < 3; j++) {
+          const ph = ((t / 1.8) + j / 3) % 1;
+          o.push(`<g opacity="${(Math.sin(ph * Math.PI) * 0.9).toFixed(3)}">` + I.text(700 + ph * 60 + j * 14, 760 - ph * 150, "z", 40 + j * 12, I.STEEL) + `</g>`);
+        }
+        o.push(I.desk(t));
+        // the phone on the desk lights up at the question and keeps buzzing, unanswered
+        const on = t > PING && t < TM && ((t - PING) % 1.4) < 0.42;
+        const bx = on ? 6 * Math.sin(t * 22 * 6.283) : 0;
+        o.push(`<g transform="translate(${(880 + bx).toFixed(1)} 1050) scale(0.55)">` + I.phone(t, 0, 0, on ? 2 * Math.sin(t * 19 * 6.283) : 0, on ? 1 : 0, T.phone || ["1 new", "message"]) + `</g>`);
+        // the question
+        if (t > Q - 0.05) {
+          const s = I.spring(t - Q + 0.05, 1.5, 6);
+          o.push(`<g transform="translate(80 ${(440 + (1 - s) * 60).toFixed(1)}) scale(${Math.min(1, 0.6 + 0.4 * s).toFixed(3)})">` + I.bubble(t, T.question || ["Hi! Are you free", "next week?"], false, 3, 640) + `</g>`);
+        }
+        // the answer, next morning
+        if (t > REPLY - 0.05) {
+          const s = I.spring(t - REPLY + 0.05, 1.5, 6), lines = T.reply || ["Sorry, just saw this!"];
+          o.push(`<g transform="translate(${(1000 - 600).toFixed(1)} ${(600 + (1 - s) * 60).toFixed(1)}) scale(${Math.min(1, 0.6 + 0.4 * s).toFixed(3)})">` + I.bubble(t, lines, true, 5, 600, "#3A3C42") + `</g>`);
+          if (T.seen) o.push(`<g opacity="${I.prog(t, REPLY + 0.3, 0.2).toFixed(3)}">` + I.text(1000, 600 + 34 + lines.length * 52 + 70, T.seen, 34, I.STEEL, "end") + `</g>`);
+        }
+        o.push(I.grain(t, "__ID__-grain"));
+        svg.innerHTML = o.join("");
+      }
+      I.scene("__ID__", DUR, draw);
+    })();
+  </script>
+</template>

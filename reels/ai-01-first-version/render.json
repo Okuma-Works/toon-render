@@ -1,0 +1,29 @@
+{
+  "format": "ai",
+  "accent": ["proposal", "invoice", "first", "plan", "frames", "forty-eight", "nothing"],
+  "hold": 3.3,
+  "scenes": [
+    {"type": "pile", "start": {"line": 0},
+     "items": [
+       {"kind": "doc", "title": "PROPOSAL", "tab": "14 pages", "cue": {"line": 0, "word": "proposal"}},
+       {"kind": "phone", "lines": ["Incoming", "call"], "cue": {"line": 1, "word": "call"}},
+       {"kind": "invoice", "title": "INVOICE", "tab": "Due now", "bury": true, "cue": {"line": 1, "word": "invoice"}}
+     ],
+     "punch": {"cue": {"line": 2, "word": "first"}, "tag": "First version"}},
+    {"type": "call", "start": {"line": 3},
+     "cues": {"tap": {"line": 3, "word": "talk", "offset": 0.06}, "pick": {"line": 3, "word": "picks"}}},
+    {"type": "clock", "start": {"line": 4},
+     "cues": {"plan": {"line": 4, "word": "plan"}, "h24": {"line": 5, "word": "twenty"}, "frames": {"line": 5, "word": "frames"},
+              "h48": {"line": 6, "word": "forty"}, "work": {"line": 6, "word": "real"}, "biz": {"line": 6, "word": "business"}}},
+    {"type": "stack", "start": {"line": 7},
+     "items": [
+       {"label": "Homepage", "glyph": "browser", "cue": {"line": 7, "word": "homepage", "offset": 0.04}},
+       {"label": "Reel", "glyph": "reel", "cue": {"line": 7, "word": "reel"}},
+       {"label": "Campaign plan", "glyph": "calendar", "cue": {"line": 7, "word": "campaign"}}
+     ]},
+    {"type": "zero", "start": {"line": 8},
+     "cues": {"nothing": {"line": 8, "word": "nothing"}, "until": {"line": 8, "word": "until"}, "seen": {"line": 8, "word": "seen"}}},
+    {"type": "cta", "start": {"line": 9}, "cues": {"hit": {"line": 9, "word": "first"}},
+     "text": {"keyword": "FIRST", "head": "Comment", "sub": ["We'll make the first version", "of your homepage. Free, in 48 hours."]}}
+  ]
+}

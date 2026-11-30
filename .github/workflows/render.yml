@@ -8,7 +8,7 @@ name: render
 on:
   push:
     branches: [main]
-    paths: ["reels/*/render.json"]
+    paths: ["reels/toon-*/render.json"]          # AI reels (reels/ai-*) render in render-ai.yml
   workflow_dispatch:
     inputs:
       reel:
@@ -38,9 +38,9 @@ jobs:
             echo "reels=${{ github.event.inputs.reel }}" >> "$GITHUB_OUTPUT"
           else
             if git rev-parse -q --verify HEAD~1 >/dev/null; then
-              r=$(git diff --name-only HEAD~1 HEAD -- 'reels/*/render.json' | cut -d/ -f2 | sort -u | tr '\n' ' ')
+              r=$(git diff --name-only HEAD~1 HEAD -- 'reels/toon-*/render.json' | cut -d/ -f2 | sort -u | tr '\n' ' ')
             else                                    # first commit: every story with a render.json
-              r=$(ls reels/*/render.json | cut -d/ -f2 | sort -u | tr '\n' ' ')
+              r=$(ls reels/toon-*/render.json | cut -d/ -f2 | sort -u | tr '\n' ' ')
             fi
             echo "reels=$r" >> "$GITHUB_OUTPUT"
           fi

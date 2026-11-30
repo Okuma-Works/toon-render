@@ -1,0 +1,133 @@
+<template>
+  <!-- the call: the site on a phone, a finger taps the button (cue tap), the call screen rings, the AI assistant picks
+       up (cue pick). prev "pile": pulls back from the zoomed card; next "clock": the avatar ring becomes the dial. -->
+  <style>
+    @font-face { font-family: "Host Grotesk"; src: url("assets/fonts/host-grotesk.woff2") format("woff2"); font-weight: 400 700; }
+    #root { position: absolute; inset: 0; background: #0B0C0F; overflow: hidden; }
+    #__ID__-svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  </style>
+  <div id="root" data-composition-id="__ID__" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <svg id="__ID__-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg" data-layout-ignore></svg>
+  </div>
+  <script>
+    (function () {
+      const P = __PROPS__, T = P.text || {};
+      const I = window.Ink, DUR = P.dur, svg = document.getElementById("__ID__-svg");
+      const PX = 400, PY = 640, PW = 440, PH = 860;           // the phone
+      // cues: tap (the finger presses the button), pick (the assistant picks up)
+      const TAP = P.cues.tap, CALL = TAP + 0.33, PICK = Math.max(TAP + 1.3, P.cues.pick), OUT = DUR - 0.52;
+      const PULL = P.prev === "pile" && P.prev_punch;     // only when the pile ended on a first-version card
+      const READ = P.cues.readback ?? null;              // optional: a checklist of what it heard, ticked one by one                    // the zoomed first-version card becomes this phone
+      const DIAL = P.next === "clock";                   // the avatar ring carries over and becomes the 48 h dial
+      const owner = I.owner({
+        seed: 5, blinkSeed: 4,
+        base: { x: 870, y: 1215, s: 0.95, lookX: -1, lookY: 0.4, tilt: -7, aL1: 14, aL2: 20, aR1: 12, aR2: 18 },
+        moods: [[0, "curious"], [PICK + 0.04, "delighted"]],
+        pose: [
+          [0.5, { tilt: -10, lookY: 0.7 }, 0.3, "inout"],
+          [PICK, { tilt: 4, lookX: -0.6, lookY: -0.2, aR1: 160, aR2: 28, aL1: 30, aL2: 40 }, 0.3, "back"],
+          [PICK + 1.0, { aR1: 150, aR2: 40 }, 0.6, "inout"],
+        ],
+      });
+
+      function site(t, k) {
+        let o = I.mark(-185, -390, 0.9);
+        o += I.text(-90, -330, T.url || "okumaworks.com", 26, I.STEEL);
+        (T.site || ["First version", "in 48 hours."]).forEach((l, i) => { o += I.text(-180, -205 + i * 62, l, 56); });
+        for (const [i, w] of [[0, 330], [1, 300], [2, 220]])
+          o += `<path d="${I.poly(I.jitter(I.line(-180, -60 + i * 34, -180 + w, -60 + i * 34, 3), k + i, 0.8), false)}" stroke="#A7ABB3" stroke-width="7" stroke-linecap="round" opacity="0.7"/>`;
+        // the button squashes when it is pressed
+        const press = t > TAP - 0.02 && t < TAP + 0.2 ? 1 - 0.07 * Math.sin(((t - TAP + 0.02) / 0.22) * Math.PI) : 1;
+        o += `<g transform="translate(0 168) scale(${press})"><rect x="-175" y="-44" width="350" height="96" rx="14" fill="#2236B8" transform="translate(0 9)"/><rect x="-175" y="-48" width="350" height="96" rx="14" fill="#3B5BFF"/>`;
+        o += I.text(0, 12, T.button || "Talk to us now", 40, I.INK, "middle") + `</g>`;
+        return o;
+      }
+      function callScreen(t, k) {
+        let o = `<rect x="-${PW / 2 - 18}" y="-${PH / 2 - 18}" width="${PW - 36}" height="${PH - 36}" fill="#0B0C0F"/>`;
+        (T.caller || ["Matteo's", "AI assistant"]).forEach((l, i) => { o += I.text(0, -310 + i * 52, l, 46, I.INK, "middle"); });
+        // calling: rings leave the avatar; connected: they stop
+        if (t < PICK) for (let j = 0; j < 3; j++) {
+          const ph = ((t - CALL) / 0.8 + j / 3) % 1;
+          if (t < CALL || ph < 0) continue;
+          o += `<circle cx="0" cy="-60" r="${110 + ph * 110}" fill="none" stroke="#F1EFEA" stroke-width="5" opacity="${(1 - ph) * 0.8}"/>`;
+        }
+        o += `<path d="${I.smooth(I.jitter(I.ellipse(0, -60, 110, 110, 16), k + 9, 1.4), true)}" fill="#0B0C0F" stroke="#F1EFEA" stroke-width="7"/>`;
+        o += I.mark(-48 * 1.15 - 4, -60 - 52 * 1.15, 1.15);
+        if (t < PICK) {
+          const sec = Math.min(3, Math.max(1, Math.ceil(t - CALL)));
+          o += I.text(0, 128, T.calling || "Calling", 40, I.STEEL, "middle");
+          o += I.text(0, 184, `0:0${sec}`, 52, I.INK, "middle");
+        } else {
+          const pop = I.spring(t - PICK, 1.6, 6);
+          o += `<g transform="translate(0 140) scale(${(0.6 + 0.4 * pop).toFixed(3)})"><rect x="-150" y="-40" width="300" height="80" rx="12" fill="#3B5BFF"/>` + I.text(0, 14, T.connected || "Connected", 40, I.INK, "middle") + `</g>`;
+          // she speaks: a waveform driven by seeded noise, 12 updates a second
+          const r = I.rng(I.tick(t) * 13 + 5);
+          for (let b = 0; b < 11; b++) {
+            const h = 10 + r() * 70 * Math.min(1, (t - PICK) * 3);
+            o += `<rect x="${-150 + b * 28}" y="${250 - h / 2}" width="14" height="${h}" rx="7" fill="#F1EFEA"/>`;
+          }
+        }
+        return o;
+      }
+      function hand(t) {
+        let dx = -300, dy = 820;
+        if (t > TAP - 0.42) { const u = I.prog(t, TAP - 0.42, 0.36, "expo"); dx = -300 + 300 * u; dy = 820 - 820 * u; }
+        if (t > TAP - 0.04 && t < TAP + 0.2) { const p = Math.sin(((t - TAP + 0.04) / 0.24) * Math.PI); dx += 5 * p; dy += 12 * p; }
+        if (t > TAP + 0.3) { const u = I.prog(t, TAP + 0.3, 0.3, "in"); dx += -260 * u; dy += 900 * u; }
+        if (t > TAP + 0.68 || t < TAP - 0.45) return "";
+        const k = I.tick(t) * 11 + 1, tip = [PX + 8, PY + 176];
+        const wrist = [tip[0] - 50, tip[1] + 92], elbow = [tip[0] - 250, tip[1] + 620];
+        const tube = (pts, w1, w2) => {
+          const d = I.poly(I.jitter(pts, k, 1.3), false);
+          return `<path d="${d}" fill="none" stroke="#F1EFEA" stroke-width="${w1}" stroke-linecap="round" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="#0B0C0F" stroke-width="${w2}" stroke-linecap="round" stroke-linejoin="round"/>`;
+        };
+        let o = tube([elbow, wrist], 96, 80);
+        o += `<path d="${I.smooth(I.jitter(I.ellipse(wrist[0], wrist[1], 46, 42, 10), k + 2, 1.3), true)}" fill="#0B0C0F" stroke="#F1EFEA" stroke-width="7"/>`;
+        o += tube([[wrist[0] + 10, wrist[1] - 30], tip], 36, 22);
+        return `<g transform="translate(${dx.toFixed(1)} ${dy.toFixed(1)})">${o}</g>`;
+      }
+
+      function draw(t) {
+        const k = I.tick(t) * 7 + 3, o = [];
+        // the pull back: the zoomed card becomes this phone
+        const pb = PULL ? I.prog(t, 0, 0.5, "expo") : 1, ps = 2.4 - 1.4 * pb;
+        const rise = PULL ? 0 : (1 - I.spring(t, 1.3, 6)) * 1300;            // otherwise the phone springs up into frame
+        const out = I.prog(t, OUT, 0.42, "in");
+        o.push(`<g opacity="${(1 - out).toFixed(3)}" ${out > 0.01 ? `filter="blur(${(out * 12).toFixed(1)}px)"` : ""}>`);
+        o.push(owner(t));
+        o.push(I.desk(t));
+        o.push(`<g transform="translate(${PX + (540 - PX) * (1 - pb)} ${PY + (960 - PY) * (1 - pb) + rise}) scale(${ps.toFixed(3)})">`);
+        o.push(`<path d="${I.smooth(I.jitter(I.rect(-PW / 2, -PH / 2, PW, PH, 6), k, 1.6), true)}" fill="#0B0C0F" stroke="#F1EFEA" stroke-width="8" stroke-linejoin="round"/>`);
+        o.push(`<rect x="-40" y="${-PH / 2 + 18}" width="80" height="12" rx="6" fill="#F1EFEA"/>`);
+        o.push(`<defs><clipPath id="call-screen"><rect x="${-PW / 2 + 16}" y="${-PH / 2 + 16}" width="${PW - 32}" height="${PH - 32}" rx="30"/></clipPath>`);
+        const iris = I.prog(t, TAP + 0.04, 0.22, "inout") * 1000;
+        o.push(`<clipPath id="call-iris"><circle cx="0" cy="168" r="${iris.toFixed(1)}"/></clipPath></defs>`);
+        o.push(`<g clip-path="url(#call-screen)">${site(t, k)}`);
+        if (iris > 0) o.push(`<g clip-path="url(#call-iris)">${callScreen(t, k)}</g>`);
+        o.push(`</g></g>`);
+        o.push(hand(t));
+        if (READ != null && t > READ - 0.2) {            // "it reads it back": a note slides out of the call, ticks fill in
+          const sp = I.spring(t - READ + 0.2, 1.4, 6), x = PX + (800 - PX) * sp, y = PY - 60 + (330 - (PY - 60)) * sp;
+          let n = I.paper(t, 51, 400, 330, { head: true, lines: 0 }) + I.text(-170, -95, T.notesTitle || "You told us", 46, I.BLACK);
+          (T.notes || ["Your business", "Your customers", "Your budget"]).forEach((l, i) => {
+            const tk = I.prog(t, READ + 0.25 + i * 0.32, 0.15, "out");
+            n += I.text(-110, -20 + i * 62, l, 40, I.BLACK);
+            n += `<rect x="-170" y="${-50 + i * 62}" width="38" height="38" fill="none" stroke="#0B0C0F" stroke-width="5"/>`;
+            if (tk > 0) n += `<path d="M-163,${-32 + i * 62} l12,12 l${(20 * tk).toFixed(1)},${(-26 * tk).toFixed(1)}" fill="none" stroke="#3B5BFF" stroke-width="8" stroke-linecap="round"/>`;
+          });
+          o.push(`<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${(5 * sp).toFixed(2)}) scale(${(0.3 + 0.7 * Math.min(1, sp)).toFixed(3)})">${n}</g>`);
+        }
+        o.push(`</g>`);
+        // the avatar ring carries over and becomes the 48-hour dial
+        if (DIAL && t > OUT) {
+          const u = I.prog(t, OUT, 0.5, "inout");
+          const x = PX + (450 - PX) * u, y = PY - 60 + (520 - (PY - 60)) * u, r = 110 + 130 * u;
+          o.push(`<path d="${I.smooth(I.jitter(I.ellipse(x, y, r, r, 24), k + 9, 1.6), true)}" fill="none" stroke="#F1EFEA" stroke-width="${7 + 3 * u}"/>`);
+        }
+        o.push(I.grain(t, "__ID__-grain"));
+        svg.innerHTML = o.join("");
+      }
+      I.scene("__ID__", DUR, draw);
+    })();
+  </script>
+</template>

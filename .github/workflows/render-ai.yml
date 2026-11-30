@@ -1,0 +1,61 @@
+# Renders AI reels (HyperFrames motion graphics, kit in ai/) on GitHub's free public runners.
+# A reel renders when its reels/ai-*/render.json is pushed, or by hand:
+#   gh workflow run render-ai.yml -R Okuma-Works/toon-render -f reel=ai-01-first-version
+# The result is published as the release "<id>" (out.mp4 + contact.jpg). No secrets in this repo: the voice-over is
+# generated elsewhere and committed here (vo.mp3 + vo.words.json) next to render.json.
+name: render-ai
+
+on:
+  push:
+    branches: [main]
+    paths: ["reels/ai-*/render.json"]
+  workflow_dispatch:
+    inputs:
+      reel:
+        description: "reel folder under reels/ (e.g. ai-01-first-version)"
+        required: true
+      quality:
+        description: "draft | standard | high"
+        default: "standard"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-ai-${{ github.event.inputs.reel || github.sha }}
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Which reels
+        id: which
+        run: |
+          if [ -n "${{ github.event.inputs.reel }}" ]; then
+            echo "reels=${{ github.event.inputs.reel }}" >> "$GITHUB_OUTPUT"
+          else
+            echo "reels=$(git diff --name-only HEAD~1 HEAD -- 'reels/ai-*/render.json' | cut -d/ -f2 | sort -u | tr '\n' ' ')" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tools
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Render and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for reel in ${{ steps.which.outputs.reels }}; do
+            bash ai/render.sh "$reel" "${{ github.event.inputs.quality || 'standard' }}"
+            gh release delete "$reel" --yes --cleanup-tag 2>/dev/null || true
+            gh release create "$reel" "reels/$reel/out.mp4" "reels/$reel/contact.jpg" \
+              --title "$reel" --notes "AI reel, rendered from $(git rev-parse --short HEAD) on $(date -u +%F)."
+          done

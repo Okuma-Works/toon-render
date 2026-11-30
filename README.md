@@ -12,6 +12,17 @@ generators, no stock art. Every frame is drawn with Python and Pillow, and the v
 - `reels/<id>/`: each story's inputs (script, voice-over and word timings), plus `render.json` to render it.
 - `sources/<id>.md`: the sources for every fact in a story.
 
+## AI reels (`ai/`)
+
+Motion-graphics reels in the same brand, rendered with HyperFrames (HTML to video):
+- `ai/kit/ink.js`: the boiling ink line, keyed moods and the business-owner rig, props (paper, phone, browser,
+  chat bubble, glyphs, the Okuma plates).
+- `ai/kit/scenes/<type>.html`: the scene patterns (pile, night, call, clock, stack, zero, cta), each driven by cue
+  words. Each file's first comment lists its cues and fields.
+- `ai/build.py`: turns `reels/<id>/render.json` + the voice-over's word timings into a HyperFrames project.
+- `ai/render.sh <id>`: build, render, contact sheet. On Actions: `.github/workflows/render-ai.yml`, published as the
+  release `<id>`.
+
 Rendering runs on GitHub Actions (`.github/workflows/render.yml`). Each result is published as a release named
 after the story. Run it locally with: `cd toon && python -P scenes/<id>.py stills` (contact sheet) or `video`.
 

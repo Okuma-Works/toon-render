@@ -1,0 +1,67 @@
+<template>
+  <!-- the Comment FIRST card (cue hit = the keyword is spoken). build.py writes the headline letters, keyword and sub lines. -->
+  <style>
+    @font-face { font-family: "Host Grotesk"; src: url("assets/fonts/host-grotesk.woff2") format("woff2"); font-weight: 400 700; }
+    #root { position: absolute; inset: 0; background: #0B0C0F; overflow: hidden; font-family: "Host Grotesk", sans-serif; font-weight: 500; }
+    #__ID__-svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #cta-head { position: absolute; left: 0; top: 640px; width: 1080px; text-align: center; color: #F1EFEA; font-size: 150px; letter-spacing: -0.04em; line-height: 1; }
+    #cta-head span { display: inline-block; }
+    #cta-kw-wrap { position: absolute; left: 0; top: 850px; width: 1080px; display: flex; justify-content: center; }
+    #cta-kw { position: relative; margin-left: 150px; background: #3B5BFF; color: #F1EFEA; font-size: 176px; letter-spacing: -0.03em; line-height: 1; padding: 22px 56px 30px; border-radius: 26px; box-shadow: 0 22px 0 #2236B8; overflow: hidden; }
+    #cta-sweep { position: absolute; top: -20px; left: 0; width: 70px; height: 300px; background: rgba(255, 255, 255, 0.45); }
+    .cta-sub { position: absolute; left: 0; width: 1080px; text-align: center; color: #A7ABB3; font-size: 50px; letter-spacing: -0.04em; line-height: 1; }
+    #cta-sub1 { top: 1132px; }
+    #cta-sub2 { top: 1196px; }
+  </style>
+  <div id="root" data-composition-id="__ID__" data-width="1080" data-height="1920">
+    <svg id="__ID__-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg" data-layout-ignore></svg>
+    __CTA_HTML__
+  </div>
+  <script>
+    (function () {
+      // the Okuma "Comment FIRST" card, as toon-render/toon/cta.py does it: plates drop with overshoot, a kick on
+      // each landing, letters stagger up, FIRST punches in on the spoken word with a light sweep, a bubble pops.
+      const P = __PROPS__;
+      const I = window.Ink, DUR = P.dur, HIT = P.cues.hit, svg = document.getElementById("__ID__-svg");
+      const SC = 4.4, OX = 540 - 51 * SC, OY = 205 - 22 * SC;
+      const drops = [0.0, 0.2, 0.4];
+      const centres = [[46, 63], [46, 49], [56, 33]];
+      function bubble(t, k) {
+        const s = 120;
+        let o = `<path d="${I.smooth(I.jitter([[-s * 0.45, -s * 0.42], [s * 0.45, -s * 0.42], [s * 0.45, s * 0.2], [-s * 0.12, s * 0.2], [-s * 0.3, s * 0.48], [-s * 0.26, s * 0.2], [-s * 0.45, s * 0.2]], k, 1.2), true)}" fill="#0B0C0F" stroke="#F1EFEA" stroke-width="8" stroke-linejoin="round"/>`;
+        for (const x of [-0.22, 0, 0.22]) o += `<circle cx="${x * s}" cy="${-0.1 * s}" r="${0.065 * s}" fill="#F1EFEA"/>`;
+        return o;
+      }
+      function draw(t) {
+        const k = I.tick(t) * 7 + 6, o = [];
+        let kick = 0;
+        for (const L of [...drops.map((d) => d + 0.26), HIT]) if (t > L) kick += 9 * Math.exp(-(t - L) * 11) * Math.cos((t - L) * 60);
+        o.push(`<g transform="translate(0 ${kick.toFixed(1)})">`);
+        drops.forEach((t0, i) => {
+          if (t < t0 - 0.12) return;
+          const s = I.spring((t - t0 + 0.12) * 1.4, 1.6, 6.5);
+          const [cx, cy] = centres[i];
+          const y = OY + cy * SC - (1 - s) * 700;
+          const rot = i === 2 ? -3 * Math.exp(-Math.max(0, t - t0 - 0.3) * 4) * Math.sin(t * 9) : 0;
+          o.push(I.plate(i, OX + cx * SC, y, SC, rot));
+        });
+        if (t > HIT + 0.18) {
+          const tb = t - HIT - 0.18, bs = I.spring(tb * 1.4, 2.2, 5);
+          o.push(`<g transform="translate(250 ${(948 + 6 * Math.sin(tb * 7) * Math.exp(-tb * 1.5)).toFixed(1)}) rotate(${(-12 + 8 * Math.sin(tb * 5) * Math.exp(-tb * 1.2)).toFixed(2)}) scale(${bs.toFixed(3)})">${bubble(t, k)}</g>`);
+        }
+        o.push(`</g>`);
+        o.push(I.grain(t, "__ID__-grain"));
+        svg.innerHTML = o.join("");
+      }
+      const clock = { t: 0 };
+      const tl = gsap.timeline({ paused: true });
+      tl.to(clock, { t: DUR, duration: DUR, ease: "none", onUpdate: () => draw(clock.t) }, 0);
+      tl.fromTo("#cta-head span", { y: 90, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "back.out(1.6)", stagger: 0.035 }, 0.05);
+      tl.fromTo("#cta-kw", { scale: 0.05, rotation: 8 }, { scale: 1, rotation: 0, duration: 0.7, ease: "elastic.out(1, 0.55)" }, HIT - 0.05);
+      tl.fromTo("#cta-sweep", { x: -160, skewX: -20 }, { x: 760, skewX: -20, duration: 0.8, ease: "power2.inOut" }, HIT + 0.15);
+      tl.fromTo(".cta-sub", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power4.out", stagger: 0.12 }, HIT + 0.55);
+      draw(0);
+      window.__timelines["__ID__"] = tl;
+    })();
+  </script>
+</template>
