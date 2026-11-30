@@ -1,0 +1,64 @@
+# Renders toon stories on GitHub's free public runners (unlimited minutes for public repos).
+# A story renders when its reels/<id>/render.json is pushed (the private producer pushes it), or by hand:
+#   gh workflow run render.yml -R Okuma-Works/toon-render -f reel=toon-01-wrigley
+# The result is published as the release "<id>" (out.mp4 + contact.jpg), which the producer downloads.
+# No secrets live in this repo: voices are generated elsewhere and committed here as audio files.
+name: render
+
+on:
+  push:
+    branches: [main]
+    paths: ["reels/*/render.json"]
+  workflow_dispatch:
+    inputs:
+      reel:
+        description: "reel folder under reels/ (e.g. toon-01-wrigley)"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-${{ github.ref }}-${{ github.event.inputs.reel || github.sha }}
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Which stories
+        id: which
+        run: |
+          if [ -n "${{ github.event.inputs.reel }}" ]; then
+            echo "reels=${{ github.event.inputs.reel }}" >> "$GITHUB_OUTPUT"
+          else
+            r=$(git diff --name-only HEAD~1 HEAD -- 'reels/*/render.json' | cut -d/ -f2 | sort -u | tr '\n' ' ')
+            echo "reels=$r" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q pillow numpy
+
+      - name: Render and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo "cores: $(nproc); stories: ${{ steps.which.outputs.reels }}"
+          for reel in ${{ steps.which.outputs.reels }}; do
+            scene=$(python -c "import json;print(json.load(open('reels/$reel/render.json'))['scene'])")
+            (cd toon && python -P "scenes/$scene.py" stills && TOON_WORKERS=$(nproc) python -P "scenes/$scene.py" video)
+            gh release delete "$reel" --yes --cleanup-tag 2>/dev/null || true
+            gh release create "$reel" "reels/$reel/out.mp4" "reels/$reel/contact.jpg" \
+              --title "$reel" --notes "Rendered from $(git rev-parse --short HEAD) on $(date -u +%F)."
+          done

@@ -1,0 +1,1103 @@
+{
+"duration": 60.54,
+"lines": [
+{
+"voice": "narrator",
+"text": "Chicago, 1891. A soap salesman is giving away free baking powder.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "And the shopkeepers want the baking powder more than the soap.",
+"beat": true
+},
+{
+"voice": "shopkeeper",
+"text": "Forget the soap. Got any more of that powder?",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "So William Wrigley stops selling soap, and sells baking powder instead.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Then he does it again. With every box, he gives away a few sticks of chewing gum.",
+"beat": true
+},
+{
+"voice": "shopkeeper",
+"text": "Never mind the powder. Is there more gum?",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "The free gift wins again. So he drops the baking powder too, and sells only gum.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "In 1893, he launches his own: Juicy Fruit, and Wrigley's Spearmint.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Over a hundred and thirty years later, his name is still on the pack.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "He never planned to sell gum. He gave people something first, and watched what they loved.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "We work the same way. Before you pay a thing, we make the first version of your homepage.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Comment FIRST, and we'll make yours.",
+"beat": false
+}
+],
+"words": [
+{
+"w": "Chicago,",
+"s": 0.0,
+"e": 0.96,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "1891.",
+"s": 1.04,
+"e": 2.64,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "A",
+"s": 2.68,
+"e": 2.72,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "soap",
+"s": 2.8,
+"e": 3.04,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "salesman",
+"s": 3.12,
+"e": 3.68,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "is",
+"s": 3.76,
+"e": 3.92,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "giving",
+"s": 4.0,
+"e": 4.16,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "away",
+"s": 4.32,
+"e": 4.48,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "free",
+"s": 4.64,
+"e": 4.88,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "baking",
+"s": 5.04,
+"e": 5.36,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "powder.",
+"s": 5.44,
+"e": 6.16,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "And",
+"s": 6.26,
+"e": 6.42,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 6.46,
+"e": 6.5,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "shopkeepers",
+"s": 6.58,
+"e": 7.3,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "want",
+"s": 7.38,
+"e": 7.54,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 7.62,
+"e": 7.7,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "baking",
+"s": 7.74,
+"e": 8.1,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "powder",
+"s": 8.18,
+"e": 8.74,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "more",
+"s": 8.86,
+"e": 8.98,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "than",
+"s": 9.06,
+"e": 9.14,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 9.22,
+"e": 9.38,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "soap.",
+"s": 9.58,
+"e": 10.18,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Forget",
+"s": 10.42,
+"e": 10.74,
+"line": 2,
+"voice": "shopkeeper"
+},
+{
+"w": "the",
+"s": 10.78,
+"e": 10.82,
+"line": 2,
+"voice": "shopkeeper"
+},
+{
+"w": "soap.",
+"s": 10.98,
+"e": 11.38,
+"line": 2,
+"voice": "shopkeeper"
+},
+{
+"w": "Got",
+"s": 11.78,
+"e": 11.94,
+"line": 2,
+"voice": "shopkeeper"
+},
+{
+"w": "any",
+"s": 12.02,
+"e": 12.1,
+"line": 2,
+"voice": "shopkeeper"
+},
+{
+"w": "more",
+"s": 12.18,
+"e": 12.26,
+"line": 2,
+"voice": "shopkeeper"
+},
+{
+"w": "of",
+"s": 12.3,
+"e": 12.34,
+"line": 2,
+"voice": "shopkeeper"
+},
+{
+"w": "that",
+"s": 12.42,
+"e": 12.5,
+"line": 2,
+"voice": "shopkeeper"
+},
+{
+"w": "powder?",
+"s": 12.66,
+"e": 13.38,
+"line": 2,
+"voice": "shopkeeper"
+},
+{
+"w": "So",
+"s": 13.62,
+"e": 13.86,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "William",
+"s": 14.1,
+"e": 14.42,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "Wrigley",
+"s": 14.5,
+"e": 14.98,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "stops",
+"s": 15.18,
+"e": 15.38,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "selling",
+"s": 15.54,
+"e": 15.7,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "soap,",
+"s": 15.86,
+"e": 16.42,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 16.5,
+"e": 16.58,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "sells",
+"s": 16.66,
+"e": 16.9,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "baking",
+"s": 17.06,
+"e": 17.38,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "powder",
+"s": 17.46,
+"e": 17.78,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "instead.",
+"s": 17.86,
+"e": 18.66,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "Then",
+"s": 18.76,
+"e": 19.0,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "he",
+"s": 19.16,
+"e": 19.32,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "does",
+"s": 19.44,
+"e": 19.56,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "it",
+"s": 19.6,
+"e": 19.64,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "again.",
+"s": 19.88,
+"e": 20.6,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "With",
+"s": 20.76,
+"e": 20.92,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "every",
+"s": 21.0,
+"e": 21.32,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "box,",
+"s": 21.52,
+"e": 21.88,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "he",
+"s": 21.96,
+"e": 22.04,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "gives",
+"s": 22.08,
+"e": 22.28,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "away",
+"s": 22.44,
+"e": 22.6,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 22.68,
+"e": 22.84,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "few",
+"s": 22.92,
+"e": 23.08,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "sticks",
+"s": 23.16,
+"e": 23.48,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 23.56,
+"e": 23.64,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "chewing",
+"s": 23.68,
+"e": 23.96,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "gum.",
+"s": 24.04,
+"e": 24.52,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "Never",
+"s": 24.76,
+"e": 25.0,
+"line": 5,
+"voice": "shopkeeper"
+},
+{
+"w": "mind",
+"s": 25.08,
+"e": 25.24,
+"line": 5,
+"voice": "shopkeeper"
+},
+{
+"w": "the",
+"s": 25.28,
+"e": 25.32,
+"line": 5,
+"voice": "shopkeeper"
+},
+{
+"w": "powder.",
+"s": 25.4,
+"e": 25.96,
+"line": 5,
+"voice": "shopkeeper"
+},
+{
+"w": "Is",
+"s": 26.36,
+"e": 26.44,
+"line": 5,
+"voice": "shopkeeper"
+},
+{
+"w": "there",
+"s": 26.52,
+"e": 26.6,
+"line": 5,
+"voice": "shopkeeper"
+},
+{
+"w": "more",
+"s": 26.68,
+"e": 26.84,
+"line": 5,
+"voice": "shopkeeper"
+},
+{
+"w": "gum?",
+"s": 26.92,
+"e": 27.56,
+"line": 5,
+"voice": "shopkeeper"
+},
+{
+"w": "The",
+"s": 27.8,
+"e": 27.96,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "free",
+"s": 28.12,
+"e": 28.36,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "gift",
+"s": 28.44,
+"e": 28.76,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "wins",
+"s": 28.92,
+"e": 29.16,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "again.",
+"s": 29.24,
+"e": 29.96,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "So",
+"s": 30.2,
+"e": 30.44,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "he",
+"s": 30.6,
+"e": 30.76,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "drops",
+"s": 30.92,
+"e": 31.08,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 31.12,
+"e": 31.16,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "baking",
+"s": 31.24,
+"e": 31.56,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "powder",
+"s": 31.64,
+"e": 31.96,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "too,",
+"s": 32.12,
+"e": 32.52,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 32.6,
+"e": 32.68,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "sells",
+"s": 32.76,
+"e": 33.08,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "only",
+"s": 33.24,
+"e": 33.56,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "gum.",
+"s": 33.64,
+"e": 34.28,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "In",
+"s": 34.38,
+"e": 34.54,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "1893,",
+"s": 34.66,
+"e": 35.9,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "he",
+"s": 35.98,
+"e": 36.06,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "launches",
+"s": 36.14,
+"e": 36.54,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 36.66,
+"e": 36.78,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "own:",
+"s": 36.86,
+"e": 37.54,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "Juicy",
+"s": 37.58,
+"e": 37.9,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "Fruit,",
+"s": 37.98,
+"e": 38.58,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 38.62,
+"e": 38.86,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "Wrigley's",
+"s": 38.913,
+"e": 39.34,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "Spearmint.",
+"s": 39.42,
+"e": 40.38,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "Over",
+"s": 40.48,
+"e": 40.8,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 40.88,
+"e": 40.96,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "hundred",
+"s": 41.0,
+"e": 41.28,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 41.36,
+"e": 41.52,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "thirty",
+"s": 41.6,
+"e": 41.92,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "years",
+"s": 42.0,
+"e": 42.24,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "later,",
+"s": 42.32,
+"e": 43.0,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 43.04,
+"e": 43.2,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "name",
+"s": 43.28,
+"e": 43.6,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "is",
+"s": 43.68,
+"e": 43.84,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "still",
+"s": 44.0,
+"e": 44.16,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "on",
+"s": 44.24,
+"e": 44.32,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 44.36,
+"e": 44.4,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "pack.",
+"s": 44.48,
+"e": 45.28,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 45.38,
+"e": 45.46,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "never",
+"s": 45.62,
+"e": 45.86,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "planned",
+"s": 45.94,
+"e": 46.34,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "to",
+"s": 46.42,
+"e": 46.5,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "sell",
+"s": 46.62,
+"e": 46.74,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "gum.",
+"s": 46.82,
+"e": 47.5,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 47.54,
+"e": 47.62,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "gave",
+"s": 47.7,
+"e": 47.94,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "people",
+"s": 48.02,
+"e": 48.34,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "something",
+"s": 48.58,
+"e": 48.82,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "first,",
+"s": 48.9,
+"e": 49.62,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 49.7,
+"e": 49.78,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "watched",
+"s": 49.86,
+"e": 50.18,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "what",
+"s": 50.26,
+"e": 50.34,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "they",
+"s": 50.42,
+"e": 50.58,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "loved.",
+"s": 50.66,
+"e": 51.46,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "We",
+"s": 51.56,
+"e": 51.72,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "work",
+"s": 51.8,
+"e": 52.04,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 52.12,
+"e": 52.2,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "same",
+"s": 52.28,
+"e": 52.52,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "way.",
+"s": 52.6,
+"e": 53.32,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "Before",
+"s": 53.52,
+"e": 53.72,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "you",
+"s": 53.8,
+"e": 53.88,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "pay",
+"s": 53.96,
+"e": 54.12,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 54.2,
+"e": 54.28,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "thing,",
+"s": 54.36,
+"e": 55.0,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "we",
+"s": 55.08,
+"e": 55.24,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 55.36,
+"e": 55.48,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 55.6,
+"e": 55.72,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "first",
+"s": 55.88,
+"e": 56.04,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "version",
+"s": 56.12,
+"e": 56.52,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 56.6,
+"e": 56.68,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "your",
+"s": 56.76,
+"e": 56.84,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "homepage.",
+"s": 56.92,
+"e": 57.88,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "Comment",
+"s": 57.98,
+"e": 58.3,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "FIRST,",
+"s": 58.46,
+"e": 59.1,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 59.18,
+"e": 59.26,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "we'll",
+"s": 59.34,
+"e": 59.5,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 59.62,
+"e": 59.74,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "yours.",
+"s": 59.82,
+"e": 60.62,
+"line": 11,
+"voice": "narrator"
+}
+]
+}

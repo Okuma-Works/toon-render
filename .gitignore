@@ -1,0 +1,7 @@
+__pycache__/
+reels/*/silent.mp4
+reels/*/with-end.mp4
+reels/*/out.mp4
+reels/*/preview*.mp4
+reels/*/parts/
+reels/*/*.raw
