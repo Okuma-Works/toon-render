@@ -32,6 +32,8 @@ change it, or "none" to silence it, e.g. {"line": 3, "word": "talk", "sfx": "cli
 its defaults off (named cue sfx still play); at the top level it turns every default off. "sfx_volume" (top level,
 default 1) scales them all. Two hits closer than 0.08 s play once.
 
+hf/cues.json lists every scene start and cue time (the relay's pace gate counts them as events).
+
 Captions sit just under the stage floor (top y 1236, kept above the y 1330 limit). That is below HyperFrames' common
 9:16 safe line (y 1248) but clear of the Reels caption and handle, so each group carries data-layout-allow-safe-zone
 and `hyperframes check --strict --safe-zone reels` judges everything else.
@@ -189,12 +191,13 @@ def main():
     shutil.copy(KIT / "fonts" / "host-grotesk.woff2", out / "assets" / "fonts" / "host-grotesk.woff2")
     shutil.copy(reel / "vo.mp3", out / "assets" / "vo.mp3")
 
-    hits, sfx_on = [], spec.get("sfx", True) is not False
+    hits, cue_times, sfx_on = [], list(starts), spec.get("sfx", True) is not False
 
     def hit(c, default, scene_on):
         """Queue the cue's sound: its own "sfx", else the scene default (when defaults are on)."""
         if c is None:
             return
+        cue_times.append(W.cue(c))
         name = c.get("sfx") if isinstance(c, dict) and "sfx" in c else (default if scene_on else None)
         if not name or name == "none":
             return
@@ -287,6 +290,7 @@ def main():
   </body>
 </html>
 """, encoding="utf-8")
+    (out / "cues.json").write_text(json.dumps(sorted({round(x, 3) for x in cue_times})), encoding="utf-8")  # pace gate
     (out / "hyperframes.json").write_text(json.dumps({"$schema": "https://hyperframes.heygen.com/schema/hyperframes.json",
         "paths": {"blocks": "compositions", "components": "compositions/components", "assets": "assets"}}, indent=2), encoding="utf-8")
     print(f"{reel.name}: {len(scenes)} scenes, {n} caption groups, {len(sfx_html)} sfx, {total} s -> {out}")
