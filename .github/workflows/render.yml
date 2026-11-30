@@ -37,7 +37,11 @@ jobs:
           if [ -n "${{ github.event.inputs.reel }}" ]; then
             echo "reels=${{ github.event.inputs.reel }}" >> "$GITHUB_OUTPUT"
           else
-            r=$(git diff --name-only HEAD~1 HEAD -- 'reels/*/render.json' | cut -d/ -f2 | sort -u | tr '\n' ' ')
+            if git rev-parse -q --verify HEAD~1 >/dev/null; then
+              r=$(git diff --name-only HEAD~1 HEAD -- 'reels/*/render.json' | cut -d/ -f2 | sort -u | tr '\n' ' ')
+            else                                    # first commit: every story with a render.json
+              r=$(ls reels/*/render.json | cut -d/ -f2 | sort -u | tr '\n' ' ')
+            fi
             echo "reels=$r" >> "$GITHUB_OUTPUT"
           fi
 
