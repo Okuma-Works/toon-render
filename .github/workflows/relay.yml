@@ -1,0 +1,96 @@
+# The render relay: renders every reel the private producers queued at kira-desk, on free public runners, with no
+# GitHub token anywhere. The producers hand a bundle (script, voice-over, scene, kit changes) to kira-desk
+# /render/job and stop; this workflow polls /render/jobs, renders each job, publishes the release "<id>"
+# (out.mp4, post.mp4, cover.jpg, contact.jpg) and keeps the inputs in this repo. okuma-clock then picks the release
+# up and puts the piece on the Okuma board.
+# Test without touching the board: put a bundle at kira-desk with status "test", then
+#   gh workflow run relay.yml -R Okuma-Works/toon-render -f job=<id>
+name: relay
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+    inputs:
+      job:
+        description: "render this job id whatever its status (testing)"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: relay
+  cancel-in-progress: false
+
+env:
+  DESK: https://kira-desk.okuma-works.workers.dev
+
+jobs:
+  relay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Which jobs
+        id: which
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -n "${{ github.event.inputs.job }}" ]; then
+            echo "jobs=${{ github.event.inputs.job }}" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          curl -fsS -m 30 "$DESK/render/jobs" > jobs.json
+          todo=""
+          for row in $(python -c "import json;[print(j['id']+'|'+j['queued_at']) for j in json.load(open('jobs.json'))['jobs']]"); do
+            id=${row%%|*}; queued=${row#*|}
+            made=$(gh release view "$id" --json createdAt -q .createdAt 2>/dev/null || true)
+            if [ -n "$made" ] && [[ "$made" > "$queued" ]]; then continue; fi   # already rendered since it was queued
+            todo="$todo $id"
+          done
+          echo "jobs=$todo" >> "$GITHUB_OUTPUT"
+          echo "to render:$todo"
+
+      - uses: actions/setup-python@v5
+        if: steps.which.outputs.jobs != '' && steps.which.outputs.jobs != ' '
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        if: steps.which.outputs.jobs != '' && steps.which.outputs.jobs != ' '
+        with:
+          node-version: "22"
+
+      - name: Render and publish
+        if: steps.which.outputs.jobs != '' && steps.which.outputs.jobs != ' '
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q pillow numpy
+          git config user.name "okuma-relay" && git config user.email "relay@okumaworks.com"
+          for id in ${{ steps.which.outputs.jobs }}; do
+            echo "::group::$id"
+            curl -fsS -m 120 "$DESK/render/bundle/$id" -o bundle.tgz
+            tar -xzf bundle.tgz                          # reels/<id>/..., toon/..., ai/... at their repo paths
+            rm bundle.tgz
+            r=reels/$id
+            if [[ "$id" == toon-* ]]; then
+              scene=$(python -c "import json;print(json.load(open('$r/render.json'))['scene'])")
+              (cd toon && TOON_WORKERS=$(nproc) python -P "scenes/$scene.py" video)
+              at=9
+            else
+              bash ai/render.sh "$id" standard
+              at=0.4
+            fi
+            ffmpeg -v error -y -i $r/out.mp4 -c:v libx264 -crf 22 -preset slow -pix_fmt yuv420p -c:a aac -b:a 160k -movflags +faststart $r/post.mp4
+            ffmpeg -v error -y -ss $at -i $r/out.mp4 -frames:v 1 -q:v 2 $r/cover.jpg
+            gh release delete "$id" --yes --cleanup-tag 2>/dev/null || true
+            gh release create "$id" $r/out.mp4 $r/post.mp4 $r/cover.jpg $(ls $r/contact.jpg 2>/dev/null) \
+              --title "$id" --notes "Rendered by the relay from a queued job on $(date -u +%F)."
+            git add -A reels/$id toon ai 2>/dev/null || true
+            git reset -q -- 'reels/*/out.mp4' 'reels/*/post.mp4' 'reels/*/cover.jpg' 'reels/*/hf' 2>/dev/null || true
+            git commit -q -m "Inputs of $id (rendered by the relay)" || true
+            for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+            echo "::endgroup::"
+          done
