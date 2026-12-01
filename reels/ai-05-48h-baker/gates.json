@@ -1,0 +1,18 @@
+{
+ "loudness": {
+  "ok": false,
+  "before_lufs": -19.63,
+  "before_tp": -3.2,
+  "after_lufs": -14.32,
+  "after_tp": -0.32
+ },
+ "pace": {
+  "ok": true,
+  "cuts": 0,
+  "cues": 17,
+  "duration": 36.8,
+  "gaps": [],
+  "longest_still": 4.77,
+  "still_at": 32.0
+ }
+}
