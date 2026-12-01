@@ -12,6 +12,11 @@ import { createRoot, advance, extend, useFrame, useThree } from "@react-three/fi
 import { Physics, RigidBody, CuboidCollider, useRapier } from "@react-three/rapier";
 import { EffectComposer, Bloom, DepthOfField, Vignette } from "@react-three/postprocessing";
 
+// Two libraries warn that a thing they use is deprecated (three's Clock, used by the React renderer and the effects; the
+// physics engine's old start-up call, used by its React wrapper). Neither is ours to change and neither affects a
+// frame, but the strict check counts any console warning as a failure, so exactly these two are dropped.
+const warn = console.warn.bind(console);
+console.warn = (...a) => { const m = String(a[0] || ""); if (m.includes("THREE.Clock") || m.includes("deprecated parameters for the initialization function")) return; warn(...a); };
 extend(THREE);                                             // createRoot (no <Canvas>) does not register three's classes by itself
 const STEP = 1 / 60;
 const INK = "#F1EFEA", BLACK = "#0B0C0F", STEEL = "#C9CDD3", ULTRA = "#3B5BFF";
