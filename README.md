@@ -47,6 +47,15 @@ reel that uses a look: IBM Plex Mono and Caveat (SIL Open Font Licence, texts in
 `reels/looks-proof` renders every look once. How to direct with them: the `film-looks` skill in the content repo
 (written from our own material; `PROVENANCE.md` there).
 
+## 3D and pixel art (`ai/kit/vendor/`)
+
+Two libraries are vendored as single files, each with its licence, and travel only with a reel that uses them:
+three.js (the `turn` scene: a phone, a site or a chart turning in space) and pixelfx (the `pixel` scene: a business
+problem told as a small game; and `"transition": "iris" | "pixel-dissolve" | "diamond-wipe" | "blinds"` in
+render.json, a pixel transition closed on every cut). `ai/kit/vendor/README.md` says where each came from and how
+it was built. Scenes Matteo has not seen in a reel carry `"status": "proposed"` in the catalogue and are left out
+of the list a producer plans from.
+
 ## Research (`research/`)
 
 - `research/count_collections.py --lab <a brand's lab folder>`: counts what people publish in public collections of

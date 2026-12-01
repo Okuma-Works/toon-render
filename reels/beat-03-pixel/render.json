@@ -1,0 +1,80 @@
+{
+ "format": "beat",
+ "bed": "ai/funshine.mp3",
+ "transition": "pixel-dissolve",
+ "accent": [
+  "monday",
+  "nobody",
+  "version",
+  "cleared",
+  "nothing"
+ ],
+ "hold": 2.6,
+ "scenes": [
+  {
+   "type": "pixel",
+   "start": {
+    "line": 0
+   },
+   "cues": {
+    "hit": {
+     "line": 1,
+     "word": "nobody"
+    },
+    "pickup": {
+     "line": 3,
+     "word": "version"
+    },
+    "clear": {
+     "line": 4
+    }
+   },
+   "text": {
+    "level": "Level 1: Monday",
+    "hit": "No answer",
+    "pickup": "Version 1",
+    "clear": "Cleared!"
+   }
+  },
+  {
+   "type": "zero",
+   "start": {
+    "line": 5
+   },
+   "cues": {
+    "nothing": {
+     "line": 5,
+     "word": "nothing"
+    },
+    "until": {
+     "line": 5,
+     "word": "until"
+    },
+    "seen": {
+     "line": 5,
+     "word": "seen"
+    }
+   }
+  },
+  {
+   "type": "cta",
+   "start": {
+    "line": 6
+   },
+   "cues": {
+    "hit": {
+     "line": 6,
+     "word": "first"
+    }
+   },
+   "text": {
+    "keyword": "FIRST",
+    "head": "Comment",
+    "sub": [
+     "We'll make the first version",
+     "of your homepage. Free, in 48 hours."
+    ]
+   }
+  }
+ ]
+}

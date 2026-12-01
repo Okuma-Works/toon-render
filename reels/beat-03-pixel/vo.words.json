@@ -1,0 +1,280 @@
+{
+ "duration": 25.057,
+ "lines": [
+  {
+   "voice": "type",
+   "text": "Level one: Monday.",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "A customer writes. Nobody answers.",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "So pick up one thing:",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "your homepage, version one.",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "Level cleared.",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "And you pay nothing until you've seen it.",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "Comment FIRST, and we'll make yours.",
+   "beat": true
+  }
+ ],
+ "words": [
+  {
+   "w": "Level",
+   "s": 0.0,
+   "e": 0.676,
+   "line": 0,
+   "voice": "type"
+  },
+  {
+   "w": "one:",
+   "s": 0.696,
+   "e": 1.303,
+   "line": 0,
+   "voice": "type"
+  },
+  {
+   "w": "Monday.",
+   "s": 1.323,
+   "e": 1.93,
+   "line": 0,
+   "voice": "type"
+  },
+  {
+   "w": "A",
+   "s": 2.577,
+   "e": 3.184,
+   "line": 1,
+   "voice": "type"
+  },
+  {
+   "w": "customer",
+   "s": 3.204,
+   "e": 3.811,
+   "line": 1,
+   "voice": "type"
+  },
+  {
+   "w": "writes.",
+   "s": 3.831,
+   "e": 4.438,
+   "line": 1,
+   "voice": "type"
+  },
+  {
+   "w": "Nobody",
+   "s": 4.458,
+   "e": 5.065,
+   "line": 1,
+   "voice": "type"
+  },
+  {
+   "w": "answers.",
+   "s": 5.085,
+   "e": 5.692,
+   "line": 1,
+   "voice": "type"
+  },
+  {
+   "w": "So",
+   "s": 6.316,
+   "e": 6.923,
+   "line": 2,
+   "voice": "type"
+  },
+  {
+   "w": "pick",
+   "s": 6.943,
+   "e": 7.55,
+   "line": 2,
+   "voice": "type"
+  },
+  {
+   "w": "up",
+   "s": 7.57,
+   "e": 8.177,
+   "line": 2,
+   "voice": "type"
+  },
+  {
+   "w": "one",
+   "s": 8.197,
+   "e": 8.803,
+   "line": 2,
+   "voice": "type"
+  },
+  {
+   "w": "thing:",
+   "s": 8.823,
+   "e": 9.43,
+   "line": 2,
+   "voice": "type"
+  },
+  {
+   "w": "your",
+   "s": 9.45,
+   "e": 10.057,
+   "line": 3,
+   "voice": "type"
+  },
+  {
+   "w": "homepage,",
+   "s": 10.077,
+   "e": 10.684,
+   "line": 3,
+   "voice": "type"
+  },
+  {
+   "w": "version",
+   "s": 10.704,
+   "e": 11.311,
+   "line": 3,
+   "voice": "type"
+  },
+  {
+   "w": "one.",
+   "s": 11.331,
+   "e": 11.938,
+   "line": 3,
+   "voice": "type"
+  },
+  {
+   "w": "Level",
+   "s": 13.212,
+   "e": 13.796,
+   "line": 4,
+   "voice": "type"
+  },
+  {
+   "w": "cleared.",
+   "s": 13.816,
+   "e": 14.423,
+   "line": 4,
+   "voice": "type"
+  },
+  {
+   "w": "And",
+   "s": 15.697,
+   "e": 16.303,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "you",
+   "s": 16.323,
+   "e": 16.93,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "pay",
+   "s": 16.95,
+   "e": 17.557,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "nothing",
+   "s": 17.577,
+   "e": 18.184,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "until",
+   "s": 18.204,
+   "e": 18.811,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "you've",
+   "s": 18.831,
+   "e": 19.438,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "seen",
+   "s": 19.458,
+   "e": 20.065,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "it.",
+   "s": 20.085,
+   "e": 20.692,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "Comment",
+   "s": 21.316,
+   "e": 21.923,
+   "line": 6,
+   "voice": "type"
+  },
+  {
+   "w": "FIRST,",
+   "s": 21.943,
+   "e": 22.55,
+   "line": 6,
+   "voice": "type"
+  },
+  {
+   "w": "and",
+   "s": 22.57,
+   "e": 23.2,
+   "line": 6,
+   "voice": "type"
+  },
+  {
+   "w": "we'll",
+   "s": 23.22,
+   "e": 23.804,
+   "line": 6,
+   "voice": "type"
+  },
+  {
+   "w": "make",
+   "s": 23.824,
+   "e": 24.43,
+   "line": 6,
+   "voice": "type"
+  },
+  {
+   "w": "yours.",
+   "s": 24.45,
+   "e": 25.057,
+   "line": 6,
+   "voice": "type"
+  }
+ ],
+ "beat": {
+  "bed": "ai/funshine.mp3",
+  "bpm": 95.7,
+  "offset": 0.302,
+  "first_beat": 0,
+  "beats_used": 41
+ }
+}

@@ -1,0 +1,35 @@
+<template>
+  <!-- a pixel-art screen transition laid over a cut (pixelfx transitions, kit/vendor): it covers the outgoing scene,
+       is fully closed at the cut, and uncovers the incoming one. Not a scene: ai/build.py places one over every cut
+       when render.json says "transition": "iris" | "pixel-dissolve" | "diamond-wipe" | "blinds". The transition is
+       drawn on its own 320 x 180 screen, turned upright and enlarged six times, transparent where it is open.
+       Its whole length is squeezed into this clip's duration, so its closed middle sits on the cut. -->
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+    #__ID__-px { position: absolute; left: 540px; top: 960px; width: 320px; height: 180px; margin: -90px 0 0 -160px;
+      transform: rotate(90deg) scale(6); image-rendering: pixelated; }
+  </style>
+  <div id="root" data-composition-id="__ID__" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <canvas id="__ID__-px" width="320" height="180" data-layout-ignore></canvas>
+  </div>
+  <script>
+    (function () {
+      const P = __PROPS__, X = window.PixelFX, STEP = 1 / 60;
+      const mod = X.fx[`transitions/${P.kind}`] || X.fx["transitions/iris"], D = mod.meta.duration;
+      const cv = document.getElementById("__ID__-px"), ctx = cv.getContext("2d"), img = ctx.createImageData(320, 180), frame = X.createFrame(320, 180);
+      // the house ramp, dark to bright: the cover is the house black and its glints are the one accent, not the effect's own colours
+      const HOUSE = ["#0b0c0f", "#141a3a", "#1f2c7a", "#2236b8", "#3b5bff", "#7c90ff", "#c9d2ff", "#ffffff"];
+      let fx = null, at = 0;
+      function draw(t) {
+        const want = Math.min(D, (t / P.dur) * D);                 // the transition's own clock
+        if (!fx || want < at - 1e-9) { fx = X.createFx(mod, { seed: P.seed || 1, color: "#0b0c0f", palette: P.palette || HOUSE }); at = 0; }
+        while (at + STEP <= want + 1e-9) { fx.update(STEP); at += STEP; }
+        X.clearFrame(frame);
+        fx.draw(frame);
+        X.composite(frame, img.data, null);
+        ctx.putImageData(img, 0, 0);
+      }
+      window.Ink.scene("__ID__", P.dur, draw);
+    })();
+  </script>
+</template>
