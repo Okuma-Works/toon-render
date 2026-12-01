@@ -1,0 +1,8 @@
+{
+ "scene": "toon_02_harvey",
+ "sfx_cues": [
+  {"line": 0, "word": "rings", "sfx": "ding"},
+  {"line": 5, "word": "telegraphed", "sfx": "click"},
+  {"t": 33.1, "sfx": "drop"}
+ ]
+}

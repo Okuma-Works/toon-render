@@ -1,0 +1,958 @@
+{
+"duration": 49.64,
+"lines": [
+{
+"voice": "narrator",
+"text": "A brass gong rings at the restaurant door, and the train is still a mile away.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Inside, the cooks are already working.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Before this, a meal at a railway stop was a gamble. The food was poor.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "In 1876, Fred Harvey takes over the lunchroom at the Topeka depot.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Out on the line, a crewman walks the carriages with a menu and takes every order.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Those orders are telegraphed ahead to the kitchen.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "So when the engine stops, the cooks have already begun.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "The answer is cooking before the hungry traveller walks in.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Harvey didn't wait for them to ask. He got ready first.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "We work the same way. Before you pay a thing, we make the first version of your homepage.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Comment FIRST, and we'll make yours.",
+"beat": false
+}
+],
+"words": [
+{
+"w": "A",
+"s": 0.0,
+"e": 0.16,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "brass",
+"s": 0.24,
+"e": 0.56,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "gong",
+"s": 0.64,
+"e": 1.04,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "rings",
+"s": 1.12,
+"e": 1.52,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "at",
+"s": 1.56,
+"e": 1.6,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 1.64,
+"e": 1.68,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "restaurant",
+"s": 1.76,
+"e": 2.16,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "door,",
+"s": 2.24,
+"e": 2.88,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 2.92,
+"e": 2.96,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 3.04,
+"e": 3.12,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "train",
+"s": 3.2,
+"e": 3.52,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "is",
+"s": 3.6,
+"e": 3.76,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "still",
+"s": 3.88,
+"e": 4.0,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 4.04,
+"e": 4.08,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "mile",
+"s": 4.16,
+"e": 4.48,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "away.",
+"s": 4.56,
+"e": 5.2,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "Inside,",
+"s": 5.3,
+"e": 6.18,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 6.26,
+"e": 6.34,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "cooks",
+"s": 6.42,
+"e": 6.74,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "are",
+"s": 6.86,
+"e": 6.98,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "already",
+"s": 7.06,
+"e": 7.54,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "working.",
+"s": 7.82,
+"e": 8.34,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Before",
+"s": 8.44,
+"e": 8.84,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "this,",
+"s": 8.92,
+"e": 9.48,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 9.52,
+"e": 9.56,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "meal",
+"s": 9.64,
+"e": 9.88,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "at",
+"s": 9.96,
+"e": 10.04,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 10.12,
+"e": 10.2,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "railway",
+"s": 10.32,
+"e": 10.6,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "stop",
+"s": 10.68,
+"e": 11.0,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "was",
+"s": 11.08,
+"e": 11.24,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 11.32,
+"e": 11.4,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "gamble.",
+"s": 11.48,
+"e": 12.44,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "The",
+"s": 12.52,
+"e": 12.6,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "food",
+"s": 12.68,
+"e": 13.0,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "was",
+"s": 13.08,
+"e": 13.32,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "poor.",
+"s": 13.4,
+"e": 14.2,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "In",
+"s": 14.3,
+"e": 14.46,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "1876,",
+"s": 14.58,
+"e": 16.06,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "Fred",
+"s": 16.14,
+"e": 16.38,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "Harvey",
+"s": 16.46,
+"e": 16.94,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "takes",
+"s": 17.1,
+"e": 17.26,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "over",
+"s": 17.34,
+"e": 17.5,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 17.58,
+"e": 17.66,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "lunchroom",
+"s": 17.7,
+"e": 18.22,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "at",
+"s": 18.3,
+"e": 18.38,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 18.42,
+"e": 18.46,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "Topeka",
+"s": 18.54,
+"e": 19.02,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "depot.",
+"s": 19.18,
+"e": 19.9,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "Out",
+"s": 20.0,
+"e": 20.24,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "on",
+"s": 20.28,
+"e": 20.32,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 20.4,
+"e": 20.48,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "line,",
+"s": 20.68,
+"e": 21.04,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 21.12,
+"e": 21.2,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "crewman",
+"s": 21.28,
+"e": 21.76,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "walks",
+"s": 21.84,
+"e": 22.12,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 22.16,
+"e": 22.24,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "carriages",
+"s": 22.32,
+"e": 22.8,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "with",
+"s": 22.88,
+"e": 22.96,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 23.0,
+"e": 23.04,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "menu",
+"s": 23.12,
+"e": 23.68,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 23.76,
+"e": 23.84,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "takes",
+"s": 24.04,
+"e": 24.24,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "every",
+"s": 24.32,
+"e": 24.64,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "order.",
+"s": 24.72,
+"e": 25.44,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "Those",
+"s": 25.54,
+"e": 25.86,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "orders",
+"s": 25.94,
+"e": 26.34,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "are",
+"s": 26.42,
+"e": 26.58,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "telegraphed",
+"s": 26.74,
+"e": 27.22,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "ahead",
+"s": 27.46,
+"e": 27.7,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "to",
+"s": 27.74,
+"e": 27.78,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 27.86,
+"e": 27.9,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "kitchen.",
+"s": 27.94,
+"e": 28.66,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "So",
+"s": 28.76,
+"e": 29.0,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "when",
+"s": 29.08,
+"e": 29.16,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 29.2,
+"e": 29.24,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "engine",
+"s": 29.32,
+"e": 29.72,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "stops,",
+"s": 29.8,
+"e": 30.52,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 30.6,
+"e": 30.68,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "cooks",
+"s": 30.76,
+"e": 31.08,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "have",
+"s": 31.2,
+"e": 31.32,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "already",
+"s": 31.4,
+"e": 31.8,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "begun.",
+"s": 31.88,
+"e": 32.52,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "The",
+"s": 32.62,
+"e": 32.7,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "answer",
+"s": 32.86,
+"e": 33.18,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "is",
+"s": 33.26,
+"e": 33.74,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "cooking",
+"s": 33.82,
+"e": 34.14,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "before",
+"s": 34.38,
+"e": 34.62,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 34.7,
+"e": 34.86,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "hungry",
+"s": 34.98,
+"e": 35.34,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "traveller",
+"s": 35.42,
+"e": 35.82,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "walks",
+"s": 35.9,
+"e": 36.26,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "in.",
+"s": 36.3,
+"e": 36.94,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "Harvey",
+"s": 37.04,
+"e": 37.52,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "didn't",
+"s": 37.6,
+"e": 37.84,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "wait",
+"s": 37.96,
+"e": 38.08,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "for",
+"s": 38.16,
+"e": 38.24,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "them",
+"s": 38.32,
+"e": 38.4,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "to",
+"s": 38.48,
+"e": 38.56,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "ask.",
+"s": 38.72,
+"e": 39.36,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 39.44,
+"e": 39.52,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "got",
+"s": 39.64,
+"e": 39.76,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "ready",
+"s": 39.84,
+"e": 40.16,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "first.",
+"s": 40.24,
+"e": 41.04,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "We",
+"s": 41.14,
+"e": 41.3,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "work",
+"s": 41.38,
+"e": 41.62,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 41.7,
+"e": 41.78,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "same",
+"s": 41.86,
+"e": 42.1,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "way.",
+"s": 42.18,
+"e": 42.82,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "Before",
+"s": 43.02,
+"e": 43.22,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "you",
+"s": 43.3,
+"e": 43.38,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "pay",
+"s": 43.46,
+"e": 43.54,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 43.62,
+"e": 43.7,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "thing,",
+"s": 43.78,
+"e": 44.393,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "we",
+"s": 44.447,
+"e": 44.5,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 44.58,
+"e": 44.74,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 44.82,
+"e": 44.98,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "first",
+"s": 45.14,
+"e": 45.3,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "version",
+"s": 45.38,
+"e": 45.7,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 45.74,
+"e": 45.78,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "your",
+"s": 45.86,
+"e": 45.94,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "homepage.",
+"s": 46.46,
+"e": 47.06,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "Comment",
+"s": 47.16,
+"e": 47.48,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "FIRST,",
+"s": 47.64,
+"e": 48.28,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 48.36,
+"e": 48.44,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "we'll",
+"s": 48.52,
+"e": 48.68,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 48.76,
+"e": 48.92,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "yours.",
+"s": 49.0,
+"e": 49.72,
+"line": 10,
+"voice": "narrator"
+}
+]
+}
