@@ -36,6 +36,14 @@ Motion-graphics reels in the same brand, rendered with HyperFrames (HTML to vide
 - `gates/render_gates.py` reports the voice's pace (words a second while talking, longest pause) and how many cuts
   sit on a beat. Tests: `python -P music/test_beats.py`.
 
+## Research (`research/`)
+
+- `research/count_collections.py --lab <a brand's lab folder>`: counts what people publish in public collections of
+  code-made videos, by kind and technique, and lists what that brand does not make yet, with links to the original
+  posts. Only kinds, techniques, dates and links are read, never a prompt. The script is shared; each brand's
+  `collections.json` (what it makes) and the report stay in that brand's own lab. Tests:
+  `python -P research/test_collections.py`.
+
 Rendering runs on GitHub Actions (`.github/workflows/render.yml`). Each result is published as a release named
 after the story. Run it locally with: `cd toon && python -P scenes/<id>.py stills` (contact sheet) or `video`.
 
