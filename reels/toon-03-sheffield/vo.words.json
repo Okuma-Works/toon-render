@@ -1,0 +1,996 @@
+{
+"duration": 55.84,
+"lines": [
+{
+"voice": "narrator",
+"text": "Why is a Connecticut dentist squeezing toothpaste like it's paint?",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "New London. Dr. Washington Sheffield makes his own toothpaste cream.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "In his day, toothpaste comes in jars.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "His son Lucius is in Paris.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "There, he watches artists squeeze paint from metal tubes.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "And he sees his father's cream could come out the same way. Easier, and cleaner.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "So Sheffield puts his cream in a tube.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Colgate follows with tubes of its own, imitating his.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "A century later, a New London company still makes Dr. Sheffield's toothpaste.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "He borrowed the idea from painters.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "A good product in a plain package gets passed by. Look as good as you are.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "We work the same way. Before you pay a thing, we make the first version of your homepage.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Comment FIRST, and we'll make yours.",
+"beat": false
+}
+],
+"words": [
+{
+"w": "Why",
+"s": 0.0,
+"e": 0.32,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "is",
+"s": 0.4,
+"e": 0.48,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 0.52,
+"e": 0.56,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "Connecticut",
+"s": 0.72,
+"e": 1.12,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "dentist",
+"s": 1.2,
+"e": 1.84,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "squeezing",
+"s": 1.92,
+"e": 2.4,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "toothpaste",
+"s": 2.48,
+"e": 3.12,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "like",
+"s": 3.2,
+"e": 3.28,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "it's",
+"s": 3.36,
+"e": 3.6,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "paint?",
+"s": 3.84,
+"e": 4.4,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "New",
+"s": 4.5,
+"e": 4.74,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "London.",
+"s": 5.02,
+"e": 5.78,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Dr.",
+"s": 5.98,
+"e": 6.18,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Washington",
+"s": 6.26,
+"e": 6.74,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Sheffield",
+"s": 6.82,
+"e": 7.46,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "makes",
+"s": 7.54,
+"e": 7.7,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 7.78,
+"e": 8.02,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "own",
+"s": 8.1,
+"e": 8.26,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "toothpaste",
+"s": 8.34,
+"e": 8.9,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "cream.",
+"s": 9.26,
+"e": 9.7,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "In",
+"s": 9.8,
+"e": 9.88,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 9.96,
+"e": 10.2,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "day,",
+"s": 10.28,
+"e": 10.76,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "toothpaste",
+"s": 10.84,
+"e": 11.4,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "comes",
+"s": 11.56,
+"e": 11.8,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "in",
+"s": 11.88,
+"e": 12.04,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "jars.",
+"s": 12.12,
+"e": 13.0,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "His",
+"s": 13.1,
+"e": 13.34,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "son",
+"s": 13.46,
+"e": 13.58,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "Lucius",
+"s": 13.66,
+"e": 14.3,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "is",
+"s": 14.38,
+"e": 14.46,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "in",
+"s": 14.54,
+"e": 14.7,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "Paris.",
+"s": 14.98,
+"e": 15.66,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "There,",
+"s": 15.76,
+"e": 16.4,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "he",
+"s": 16.48,
+"e": 16.64,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "watches",
+"s": 16.773,
+"e": 17.04,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "artists",
+"s": 17.12,
+"e": 17.68,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "squeeze",
+"s": 17.76,
+"e": 18.24,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "paint",
+"s": 18.32,
+"e": 18.64,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "from",
+"s": 18.72,
+"e": 18.96,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "metal",
+"s": 19.12,
+"e": 19.28,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "tubes.",
+"s": 19.36,
+"e": 20.32,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "And",
+"s": 20.42,
+"e": 20.58,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "he",
+"s": 20.66,
+"e": 20.74,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "sees",
+"s": 20.82,
+"e": 21.06,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 21.18,
+"e": 21.3,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "father's",
+"s": 21.38,
+"e": 21.78,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "cream",
+"s": 21.86,
+"e": 22.18,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "could",
+"s": 22.26,
+"e": 22.42,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "come",
+"s": 22.5,
+"e": 22.66,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "out",
+"s": 22.74,
+"e": 22.82,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 22.9,
+"e": 22.98,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "same",
+"s": 23.06,
+"e": 23.3,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "way.",
+"s": 23.38,
+"e": 24.14,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "Easier,",
+"s": 24.18,
+"e": 24.94,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 24.98,
+"e": 25.14,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "cleaner.",
+"s": 25.22,
+"e": 26.1,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "So",
+"s": 26.2,
+"e": 26.36,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "Sheffield",
+"s": 26.52,
+"e": 27.08,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "puts",
+"s": 27.16,
+"e": 27.4,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 27.48,
+"e": 27.56,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "cream",
+"s": 27.64,
+"e": 27.96,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "in",
+"s": 28.04,
+"e": 28.12,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 28.2,
+"e": 28.28,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "tube.",
+"s": 28.52,
+"e": 29.08,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "Colgate",
+"s": 29.18,
+"e": 29.74,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "follows",
+"s": 29.82,
+"e": 30.22,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "with",
+"s": 30.34,
+"e": 30.46,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "tubes",
+"s": 30.5,
+"e": 30.78,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 30.86,
+"e": 30.9,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "its",
+"s": 30.94,
+"e": 31.1,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "own,",
+"s": 31.18,
+"e": 31.66,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "imitating",
+"s": 31.82,
+"e": 32.3,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "his.",
+"s": 32.5,
+"e": 32.94,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "A",
+"s": 33.04,
+"e": 33.12,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "century",
+"s": 33.2,
+"e": 33.6,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "later,",
+"s": 33.68,
+"e": 34.4,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 34.48,
+"e": 34.56,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "New",
+"s": 34.68,
+"e": 34.8,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "London",
+"s": 35.0,
+"e": 35.2,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "company",
+"s": 35.48,
+"e": 35.76,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "still",
+"s": 35.84,
+"e": 36.16,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "makes",
+"s": 36.24,
+"e": 36.56,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "Dr.",
+"s": 36.72,
+"e": 36.88,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "Sheffield's",
+"s": 37.0,
+"e": 37.44,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "toothpaste.",
+"s": 37.52,
+"e": 38.56,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 38.66,
+"e": 38.82,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "borrowed",
+"s": 38.9,
+"e": 39.22,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 39.3,
+"e": 39.38,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "idea",
+"s": 39.46,
+"e": 39.86,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "from",
+"s": 39.94,
+"e": 40.1,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "painters.",
+"s": 40.18,
+"e": 41.14,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "A",
+"s": 41.24,
+"e": 41.32,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "good",
+"s": 41.4,
+"e": 41.56,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "product",
+"s": 41.64,
+"e": 42.12,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "in",
+"s": 42.2,
+"e": 42.28,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 42.32,
+"e": 42.36,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "plain",
+"s": 42.44,
+"e": 42.76,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "package",
+"s": 42.84,
+"e": 43.32,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "gets",
+"s": 43.4,
+"e": 43.64,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "passed",
+"s": 43.72,
+"e": 44.04,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "by.",
+"s": 44.12,
+"e": 45.0,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "Look",
+"s": 45.08,
+"e": 45.24,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "as",
+"s": 45.32,
+"e": 45.56,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "good",
+"s": 45.64,
+"e": 45.72,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "as",
+"s": 45.8,
+"e": 45.88,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "you",
+"s": 45.96,
+"e": 46.04,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "are.",
+"s": 46.2,
+"e": 46.92,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "We",
+"s": 47.02,
+"e": 47.18,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "work",
+"s": 47.26,
+"e": 47.5,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 47.58,
+"e": 47.66,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "same",
+"s": 47.74,
+"e": 47.98,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "way.",
+"s": 48.06,
+"e": 48.7,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "Before",
+"s": 48.86,
+"e": 49.02,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "you",
+"s": 49.1,
+"e": 49.18,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "pay",
+"s": 49.26,
+"e": 49.34,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 49.42,
+"e": 49.58,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "thing,",
+"s": 49.66,
+"e": 50.26,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "we",
+"s": 50.3,
+"e": 50.46,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 50.58,
+"e": 50.7,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 50.82,
+"e": 50.94,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "first",
+"s": 51.1,
+"e": 51.26,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "version",
+"s": 51.34,
+"e": 51.66,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 51.74,
+"e": 51.82,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "your",
+"s": 51.9,
+"e": 51.98,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "homepage.",
+"s": 52.5,
+"e": 53.1,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "Comment",
+"s": 53.2,
+"e": 53.6,
+"line": 12,
+"voice": "narrator"
+},
+{
+"w": "FIRST,",
+"s": 53.68,
+"e": 54.32,
+"line": 12,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 54.4,
+"e": 54.56,
+"line": 12,
+"voice": "narrator"
+},
+{
+"w": "we'll",
+"s": 54.64,
+"e": 54.8,
+"line": 12,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 54.92,
+"e": 55.04,
+"line": 12,
+"voice": "narrator"
+},
+{
+"w": "yours.",
+"s": 55.12,
+"e": 55.92,
+"line": 12,
+"voice": "narrator"
+}
+]
+}

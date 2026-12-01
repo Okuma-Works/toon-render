@@ -1,0 +1,8 @@
+{
+ "scene": "toon_03_sheffield",
+ "sfx_cues": [
+  {"t": 10.5, "sfx": "drop"},
+  {"t": 27.0, "sfx": "drop"},
+  {"t": 36.0, "sfx": "drop"}
+ ]
+}
