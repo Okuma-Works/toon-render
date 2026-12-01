@@ -103,6 +103,24 @@
    "added": "2026-12-01"
   },
   {
+   "type": "look",
+   "name": "Statement in a look",
+   "shows": "One to three short lines of type on a material drawn in code: the house ground, ledger paper, a shop window at dusk, a wall of sticky notes, a receipt printing, a blueprint, a chalk menu, a cut-paper stage, a rubber stamp on kraft, a message thread, a hand-drawn town map, a desk calendar, a letter-board sign. The material says what kind of statement it is (a cost, a plan, a date, an answer).",
+   "not_for": "More than three lines, a person, an object that has to move through the scene, two looks in one reel unless the lab is testing the look.",
+   "cues": [
+    "in"
+   ],
+   "text": [
+    "look",
+    "kicker",
+    "head",
+    "sub",
+    "accent"
+   ],
+   "opens": true,
+   "added": "2026-12-01"
+  },
+  {
    "type": "zero",
    "name": "$0 invoice",
    "shows": "You pay nothing until you've seen it: an invoice drops in, its total becomes $0, 'Due now' is struck out and the real terms appear.",

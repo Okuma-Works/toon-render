@@ -1,0 +1,275 @@
+{
+ "format": "beat",
+ "bed": "ai/motions.mp3",
+ "captions": false,
+ "hold": 1.0,
+ "sfx": false,
+ "scenes": [
+  {
+   "type": "look",
+   "start": {
+    "line": 0
+   },
+   "cues": {
+    "in": {
+     "line": 0,
+     "word": "hous"
+    }
+   },
+   "text": {
+    "look": "house",
+    "kicker": "The offer",
+    "head": [
+     "A first version",
+     "in 48 hours"
+    ],
+    "sub": "You pay nothing until you've seen it"
+   }
+  },
+  {
+   "type": "look",
+   "start": {
+    "line": 1
+   },
+   "cues": {
+    "in": {
+     "line": 1,
+     "word": "ledg"
+    }
+   },
+   "text": {
+    "look": "ledger",
+    "kicker": "What you owe",
+    "head": [
+     "Before you",
+     "see it: nothing"
+    ],
+    "sub": "One fixed price if you like it"
+   }
+  },
+  {
+   "type": "look",
+   "start": {
+    "line": 2
+   },
+   "cues": {
+    "in": {
+     "line": 2,
+     "word": "wind"
+    }
+   },
+   "text": {
+    "look": "window",
+    "head": [
+     "We answer",
+     "at any hour"
+    ],
+    "sub": "Talk to us now"
+   }
+  },
+  {
+   "type": "look",
+   "start": {
+    "line": 3
+   },
+   "cues": {
+    "in": {
+     "line": 3,
+     "word": "note"
+    }
+   },
+   "text": {
+    "look": "notes",
+    "head": [
+     "Website.",
+     "Someday."
+    ]
+   }
+  },
+  {
+   "type": "look",
+   "start": {
+    "line": 4
+   },
+   "cues": {
+    "in": {
+     "line": 4,
+     "word": "rece"
+    }
+   },
+   "text": {
+    "look": "receipt",
+    "kicker": "First version",
+    "head": [
+     "The plan",
+     "First frames",
+     "Total: $0"
+    ],
+    "sub": "until you've seen it"
+   }
+  },
+  {
+   "type": "look",
+   "start": {
+    "line": 5
+   },
+   "cues": {
+    "in": {
+     "line": 5,
+     "word": "blue"
+    }
+   },
+   "text": {
+    "look": "blueprint",
+    "kicker": "Hour 0",
+    "head": [
+     "One page:",
+     "the plan"
+    ],
+    "sub": "Change it before we start"
+   }
+  },
+  {
+   "type": "look",
+   "start": {
+    "line": 6
+   },
+   "cues": {
+    "in": {
+     "line": 6,
+     "word": "chal"
+    }
+   },
+   "text": {
+    "look": "chalk",
+    "head": [
+     "Today:",
+     "your first",
+     "version"
+    ],
+    "sub": "in 48 hours"
+   }
+  },
+  {
+   "type": "look",
+   "start": {
+    "line": 7
+   },
+   "cues": {
+    "in": {
+     "line": 7,
+     "word": "pape"
+    }
+   },
+   "text": {
+    "look": "paper",
+    "head": [
+     "Hand it over"
+    ],
+    "sub": "You're busy, not bad at marketing"
+   }
+  },
+  {
+   "type": "look",
+   "start": {
+    "line": 8
+   },
+   "cues": {
+    "in": {
+     "line": 8,
+     "word": "stam"
+    }
+   },
+   "text": {
+    "look": "stamp",
+    "kicker": "Okuma Works",
+    "head": [
+     "First",
+     "version"
+    ],
+    "sub": "48 h"
+   }
+  },
+  {
+   "type": "look",
+   "start": {
+    "line": 9
+   },
+   "cues": {
+    "in": {
+     "line": 9,
+     "word": "thre"
+    }
+   },
+   "text": {
+    "look": "thread",
+    "kicker": "A customer",
+    "sub": "Are you open tomorrow?",
+    "head": [
+     "Yes, from nine.",
+     "Want a table?"
+    ]
+   }
+  },
+  {
+   "type": "look",
+   "start": {
+    "line": 10
+   },
+   "cues": {
+    "in": {
+     "line": 10,
+     "word": "map"
+    }
+   },
+   "text": {
+    "look": "map",
+    "head": [
+     "Be found"
+    ],
+    "sub": "where your customers look"
+   }
+  },
+  {
+   "type": "look",
+   "start": {
+    "line": 11
+   },
+   "cues": {
+    "in": {
+     "line": 11,
+     "word": "cale"
+    }
+   },
+   "text": {
+    "look": "calendar",
+    "kicker": "Hour",
+    "head": [
+     "48"
+    ],
+    "sub": "your first version"
+   }
+  },
+  {
+   "type": "look",
+   "start": {
+    "line": 12
+   },
+   "cues": {
+    "in": {
+     "line": 12,
+     "word": "boar"
+    }
+   },
+   "text": {
+    "look": "board",
+    "kicker": "Today",
+    "head": [
+     "Comment",
+     "FIRST"
+    ],
+    "sub": "We'll make yours"
+   }
+  }
+ ]
+}

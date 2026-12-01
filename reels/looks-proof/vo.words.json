@@ -1,0 +1,443 @@
+{
+ "duration": 32.0,
+ "lines": [
+  {
+   "voice": "type",
+   "text": "look 1 house proof",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "look 2 ledger proof",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "look 3 window proof",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "look 4 notes proof",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "look 5 receipt proof",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "look 6 blueprint proof",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "look 7 chalk proof",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "look 8 paper proof",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "look 9 stamp proof",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "look 10 thread proof",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "look 11 map proof",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "look 12 calendar proof",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "look 13 board proof",
+   "beat": true
+  }
+ ],
+ "words": [
+  {
+   "w": "look",
+   "s": 0.0,
+   "e": 0.491,
+   "line": 0,
+   "voice": "type"
+  },
+  {
+   "w": "1",
+   "s": 0.511,
+   "e": 1.002,
+   "line": 0,
+   "voice": "type"
+  },
+  {
+   "w": "house",
+   "s": 1.022,
+   "e": 1.489,
+   "line": 0,
+   "voice": "type"
+  },
+  {
+   "w": "proof",
+   "s": 1.509,
+   "e": 1.977,
+   "line": 0,
+   "voice": "type"
+  },
+  {
+   "w": "look",
+   "s": 2.485,
+   "e": 2.975,
+   "line": 1,
+   "voice": "type"
+  },
+  {
+   "w": "2",
+   "s": 2.995,
+   "e": 3.486,
+   "line": 1,
+   "voice": "type"
+  },
+  {
+   "w": "ledger",
+   "s": 3.506,
+   "e": 3.974,
+   "line": 1,
+   "voice": "type"
+  },
+  {
+   "w": "proof",
+   "s": 3.994,
+   "e": 4.485,
+   "line": 1,
+   "voice": "type"
+  },
+  {
+   "w": "look",
+   "s": 5.016,
+   "e": 5.483,
+   "line": 2,
+   "voice": "type"
+  },
+  {
+   "w": "3",
+   "s": 5.503,
+   "e": 5.994,
+   "line": 2,
+   "voice": "type"
+  },
+  {
+   "w": "window",
+   "s": 6.014,
+   "e": 6.482,
+   "line": 2,
+   "voice": "type"
+  },
+  {
+   "w": "proof",
+   "s": 6.502,
+   "e": 6.969,
+   "line": 2,
+   "voice": "type"
+  },
+  {
+   "w": "look",
+   "s": 7.5,
+   "e": 7.991,
+   "line": 3,
+   "voice": "type"
+  },
+  {
+   "w": "4",
+   "s": 8.011,
+   "e": 8.502,
+   "line": 3,
+   "voice": "type"
+  },
+  {
+   "w": "notes",
+   "s": 8.522,
+   "e": 8.989,
+   "line": 3,
+   "voice": "type"
+  },
+  {
+   "w": "proof",
+   "s": 9.009,
+   "e": 9.477,
+   "line": 3,
+   "voice": "type"
+  },
+  {
+   "w": "look",
+   "s": 9.985,
+   "e": 10.452,
+   "line": 4,
+   "voice": "type"
+  },
+  {
+   "w": "5",
+   "s": 10.472,
+   "e": 10.963,
+   "line": 4,
+   "voice": "type"
+  },
+  {
+   "w": "receipt",
+   "s": 10.983,
+   "e": 11.474,
+   "line": 4,
+   "voice": "type"
+  },
+  {
+   "w": "proof",
+   "s": 11.494,
+   "e": 11.985,
+   "line": 4,
+   "voice": "type"
+  },
+  {
+   "w": "look",
+   "s": 12.492,
+   "e": 12.96,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "6",
+   "s": 12.98,
+   "e": 13.471,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "blueprint",
+   "s": 13.491,
+   "e": 13.959,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "proof",
+   "s": 13.979,
+   "e": 14.446,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "look",
+   "s": 14.977,
+   "e": 15.468,
+   "line": 6,
+   "voice": "type"
+  },
+  {
+   "w": "7",
+   "s": 15.488,
+   "e": 15.979,
+   "line": 6,
+   "voice": "type"
+  },
+  {
+   "w": "chalk",
+   "s": 15.999,
+   "e": 16.466,
+   "line": 6,
+   "voice": "type"
+  },
+  {
+   "w": "proof",
+   "s": 16.486,
+   "e": 16.977,
+   "line": 6,
+   "voice": "type"
+  },
+  {
+   "w": "look",
+   "s": 17.508,
+   "e": 17.976,
+   "line": 7,
+   "voice": "type"
+  },
+  {
+   "w": "8",
+   "s": 17.996,
+   "e": 18.486,
+   "line": 7,
+   "voice": "type"
+  },
+  {
+   "w": "paper",
+   "s": 18.506,
+   "e": 18.997,
+   "line": 7,
+   "voice": "type"
+  },
+  {
+   "w": "proof",
+   "s": 19.017,
+   "e": 19.508,
+   "line": 7,
+   "voice": "type"
+  },
+  {
+   "w": "look",
+   "s": 20.016,
+   "e": 20.507,
+   "line": 8,
+   "voice": "type"
+  },
+  {
+   "w": "9",
+   "s": 20.527,
+   "e": 20.994,
+   "line": 8,
+   "voice": "type"
+  },
+  {
+   "w": "stamp",
+   "s": 21.014,
+   "e": 21.505,
+   "line": 8,
+   "voice": "type"
+  },
+  {
+   "w": "proof",
+   "s": 21.525,
+   "e": 21.993,
+   "line": 8,
+   "voice": "type"
+  },
+  {
+   "w": "look",
+   "s": 22.523,
+   "e": 23.014,
+   "line": 9,
+   "voice": "type"
+  },
+  {
+   "w": "10",
+   "s": 23.034,
+   "e": 23.502,
+   "line": 9,
+   "voice": "type"
+  },
+  {
+   "w": "thread",
+   "s": 23.522,
+   "e": 24.013,
+   "line": 9,
+   "voice": "type"
+  },
+  {
+   "w": "proof",
+   "s": 24.033,
+   "e": 24.5,
+   "line": 9,
+   "voice": "type"
+  },
+  {
+   "w": "look",
+   "s": 25.031,
+   "e": 25.499,
+   "line": 10,
+   "voice": "type"
+  },
+  {
+   "w": "11",
+   "s": 25.519,
+   "e": 26.01,
+   "line": 10,
+   "voice": "type"
+  },
+  {
+   "w": "map",
+   "s": 26.03,
+   "e": 26.497,
+   "line": 10,
+   "voice": "type"
+  },
+  {
+   "w": "proof",
+   "s": 26.517,
+   "e": 27.008,
+   "line": 10,
+   "voice": "type"
+  },
+  {
+   "w": "look",
+   "s": 27.516,
+   "e": 28.007,
+   "line": 11,
+   "voice": "type"
+  },
+  {
+   "w": "12",
+   "s": 28.027,
+   "e": 28.494,
+   "line": 11,
+   "voice": "type"
+  },
+  {
+   "w": "calendar",
+   "s": 28.514,
+   "e": 29.005,
+   "line": 11,
+   "voice": "type"
+  },
+  {
+   "w": "proof",
+   "s": 29.025,
+   "e": 29.493,
+   "line": 11,
+   "voice": "type"
+  },
+  {
+   "w": "look",
+   "s": 30.023,
+   "e": 30.514,
+   "line": 12,
+   "voice": "type"
+  },
+  {
+   "w": "13",
+   "s": 30.534,
+   "e": 31.002,
+   "line": 12,
+   "voice": "type"
+  },
+  {
+   "w": "board",
+   "s": 31.022,
+   "e": 31.513,
+   "line": 12,
+   "voice": "type"
+  },
+  {
+   "w": "proof",
+   "s": 31.533,
+   "e": 32.0,
+   "line": 12,
+   "voice": "type"
+  }
+ ],
+ "beat": {
+  "bed": "ai/motions.mp3",
+  "bpm": 123.0,
+  "offset": 1.277,
+  "first_beat": 0,
+  "beats_used": 65
+ }
+}

@@ -22,7 +22,7 @@ render.json:
 A cue is {"line": i} (the line's first word), {"line": i, "word": "w"} (the first word in line i that starts with
 "w", "n": 2 for the second), {"line": i, "end": true} (the line's last word ends); "offset" adds seconds.
 
-Scene types (kit/scenes/<type>.html): pile, night, call, clock, stack, zero, type, cta. Each scene's comment says its cues.
+Scene types (kit/scenes/<type>.html): pile, night, call, clock, stack, zero, type, look, cta. Each scene's comment says its cues.
 
 Sound effects (kit/sfx/, CC0, see CREDITS.md): click, tick, pop, drop, whoosh, swoosh, thud, ding. Each one plays as
 an <audio> clip at its cue time, about 12 LU under the voice (volumes in kit/sfx/sfx.json). The natural hits get one by default (SFX_DEFAULTS below: a
@@ -69,6 +69,7 @@ SFX_DEFAULTS = {                                     # scene type -> cue name ->
     "stack": {"item": "drop"},
     "zero": {"nothing": "thud", "until": "swoosh"},
     "cta": {"hit": "thud"},
+    "look": {"in": "pop"},
 }
 clean = lambda w: re.sub(r"[^\w'-]", "", w).lower()
 
@@ -246,6 +247,11 @@ def main():
     (out / "assets" / "fonts").mkdir(parents=True)
     shutil.copy(KIT / "ink.js", out / "assets" / "ink.js")
     shutil.copy(KIT / "fonts" / "host-grotesk.woff2", out / "assets" / "fonts" / "host-grotesk.woff2")
+    looks = any(s.get("type") == "look" for s in scenes)   # the look library and its two faces travel only with a reel that uses them
+    if looks:
+        shutil.copy(KIT / "looks.js", out / "assets" / "looks.js")
+        for f in ("ibm-plex-mono-medium.ttf", "caveat.ttf"):
+            shutil.copy(KIT / "fonts" / f, out / "assets" / "fonts" / f)
     if not lead:
         shutil.copy(reel / "vo.mp3", out / "assets" / "vo.mp3")
 
@@ -332,13 +338,14 @@ def main():
     vo_tag = [] if lead else ['      <audio id="vo" class="clip" src="assets/vo.mp3" data-start="0" data-track-index="5" data-volume="1"></audio>']
     audio_block = "\n".join(vo_tag + sfx_html)
     hosts_html = "\n".join(hosts)
+    looks_tag = '\n    <script src="assets/looks.js"></script>' if looks else ""
     (out / "index.html").write_text(f"""<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=1080, height=1920" />
     <script src="{GSAP}"></script>
-    <script src="assets/ink.js"></script>
+    <script src="assets/ink.js"></script>{looks_tag}
     <style>
       @font-face {{ font-family: "Host Grotesk"; src: url("assets/fonts/host-grotesk.woff2") format("woff2"); font-weight: 400 700; }}
       * {{ margin: 0; padding: 0; box-sizing: border-box; }}
