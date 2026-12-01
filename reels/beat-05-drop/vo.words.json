@@ -1,0 +1,282 @@
+{
+ "duration": 22.689,
+ "lines": [
+  {
+   "voice": "type",
+   "text": "Your week, on your desk:",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "Invoices. Emails. Orders. Calls.",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "And the website? Still waiting.",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "Until one thing lands: version one.",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "And you pay nothing until you've seen it.",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "Comment FIRST, and we'll make yours.",
+   "beat": true
+  }
+ ],
+ "words": [
+  {
+   "w": "Your",
+   "s": 0.0,
+   "e": 0.537,
+   "line": 0,
+   "voice": "type"
+  },
+  {
+   "w": "week,",
+   "s": 0.557,
+   "e": 1.094,
+   "line": 0,
+   "voice": "type"
+  },
+  {
+   "w": "on",
+   "s": 1.114,
+   "e": 1.651,
+   "line": 0,
+   "voice": "type"
+  },
+  {
+   "w": "your",
+   "s": 1.671,
+   "e": 2.186,
+   "line": 0,
+   "voice": "type"
+  },
+  {
+   "w": "desk:",
+   "s": 2.206,
+   "e": 2.696,
+   "line": 0,
+   "voice": "type"
+  },
+  {
+   "w": "Invoices.",
+   "s": 3.227,
+   "e": 4.182,
+   "line": 1,
+   "voice": "type"
+  },
+  {
+   "w": "Emails.",
+   "s": 4.202,
+   "e": 5.181,
+   "line": 1,
+   "voice": "type"
+  },
+  {
+   "w": "Orders.",
+   "s": 5.201,
+   "e": 6.203,
+   "line": 1,
+   "voice": "type"
+  },
+  {
+   "w": "Calls.",
+   "s": 6.223,
+   "e": 7.201,
+   "line": 1,
+   "voice": "type"
+  },
+  {
+   "w": "And",
+   "s": 7.709,
+   "e": 8.2,
+   "line": 2,
+   "voice": "type"
+  },
+  {
+   "w": "the",
+   "s": 8.22,
+   "e": 8.687,
+   "line": 2,
+   "voice": "type"
+  },
+  {
+   "w": "website?",
+   "s": 8.707,
+   "e": 9.198,
+   "line": 2,
+   "voice": "type"
+  },
+  {
+   "w": "Still",
+   "s": 9.218,
+   "e": 9.686,
+   "line": 2,
+   "voice": "type"
+  },
+  {
+   "w": "waiting.",
+   "s": 9.706,
+   "e": 10.196,
+   "line": 2,
+   "voice": "type"
+  },
+  {
+   "w": "Until",
+   "s": 11.215,
+   "e": 11.683,
+   "line": 3,
+   "voice": "type"
+  },
+  {
+   "w": "one",
+   "s": 11.703,
+   "e": 12.193,
+   "line": 3,
+   "voice": "type"
+  },
+  {
+   "w": "thing",
+   "s": 12.213,
+   "e": 12.704,
+   "line": 3,
+   "voice": "type"
+  },
+  {
+   "w": "lands:",
+   "s": 12.724,
+   "e": 13.192,
+   "line": 3,
+   "voice": "type"
+  },
+  {
+   "w": "version",
+   "s": 13.212,
+   "e": 13.703,
+   "line": 3,
+   "voice": "type"
+  },
+  {
+   "w": "one.",
+   "s": 13.723,
+   "e": 14.213,
+   "line": 3,
+   "voice": "type"
+  },
+  {
+   "w": "And",
+   "s": 15.232,
+   "e": 15.7,
+   "line": 4,
+   "voice": "type"
+  },
+  {
+   "w": "you",
+   "s": 15.72,
+   "e": 16.187,
+   "line": 4,
+   "voice": "type"
+  },
+  {
+   "w": "pay",
+   "s": 16.207,
+   "e": 16.698,
+   "line": 4,
+   "voice": "type"
+  },
+  {
+   "w": "nothing",
+   "s": 16.718,
+   "e": 17.186,
+   "line": 4,
+   "voice": "type"
+  },
+  {
+   "w": "until",
+   "s": 17.206,
+   "e": 17.696,
+   "line": 4,
+   "voice": "type"
+  },
+  {
+   "w": "you've",
+   "s": 17.716,
+   "e": 18.207,
+   "line": 4,
+   "voice": "type"
+  },
+  {
+   "w": "seen",
+   "s": 18.227,
+   "e": 18.695,
+   "line": 4,
+   "voice": "type"
+  },
+  {
+   "w": "it.",
+   "s": 18.715,
+   "e": 19.183,
+   "line": 4,
+   "voice": "type"
+  },
+  {
+   "w": "Comment",
+   "s": 19.713,
+   "e": 20.204,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "FIRST,",
+   "s": 20.224,
+   "e": 20.692,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "and",
+   "s": 20.712,
+   "e": 21.179,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "we'll",
+   "s": 21.199,
+   "e": 21.69,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "make",
+   "s": 21.71,
+   "e": 22.201,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "yours.",
+   "s": 22.221,
+   "e": 22.689,
+   "line": 5,
+   "voice": "type"
+  }
+ ],
+ "beat": {
+  "bed": "ai/screen-saver.mp3",
+  "bpm": 117.5,
+  "offset": 0.07,
+  "first_beat": 0,
+  "beats_used": 46
+ }
+}

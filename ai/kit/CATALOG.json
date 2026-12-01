@@ -180,6 +180,24 @@
    "engine": "CSS 3D in the page itself; adapted from video-shotcraft's PageCam (Apache-2.0)"
   },
   {
+   "type": "drop",
+   "name": "Things that fall",
+   "shows": "Real physics making the point: slabs fall one by one, each landing on its word, and pile up as they will; then one ultramarine plate comes down on the pile and settles on top. Soft focus, glow and a vignette finish it.",
+   "not_for": "More than 8 slabs, a word longer than 16 letters on a slab, anything that must land in an exact place (the pile falls as physics says), a reel that already has the 2D pile scene.",
+   "items": "label; each has its own cue",
+   "extras": [
+    "sweep cue",
+    "text.plate"
+   ],
+   "text": [
+    "plate"
+   ],
+   "opens": true,
+   "added": "2026-12-01",
+   "status": "proposed",
+   "engine": "React Three Fiber + @react-three/rapier + @react-three/postprocessing (kit/vendor/r3f-drop.iife.min.js); the simulation is recorded at setup"
+  },
+  {
    "type": "zero",
    "name": "$0 invoice",
    "shows": "You pay nothing until you've seen it: an invoice drops in, its total becomes $0, 'Due now' is struck out and the real terms appear.",

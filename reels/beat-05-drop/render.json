@@ -1,0 +1,104 @@
+{
+ "format": "beat",
+ "bed": "ai/screen-saver.mp3",
+ "accent": [
+  "desk",
+  "website",
+  "waiting",
+  "lands",
+  "nothing"
+ ],
+ "hold": 2.6,
+ "scenes": [
+  {
+   "type": "drop",
+   "start": {
+    "line": 0
+   },
+   "items": [
+    {
+     "label": "Invoices",
+     "cue": {
+      "line": 1,
+      "word": "invoices"
+     }
+    },
+    {
+     "label": "Emails",
+     "cue": {
+      "line": 1,
+      "word": "emails"
+     }
+    },
+    {
+     "label": "Orders",
+     "cue": {
+      "line": 1,
+      "word": "orders"
+     }
+    },
+    {
+     "label": "Calls",
+     "cue": {
+      "line": 1,
+      "word": "calls"
+     }
+    },
+    {
+     "label": "Website",
+     "cue": {
+      "line": 2,
+      "word": "website"
+     }
+    }
+   ],
+   "sweep": {
+    "line": 3,
+    "word": "lands"
+   },
+   "text": {
+    "plate": "Version one"
+   }
+  },
+  {
+   "type": "zero",
+   "start": {
+    "line": 4
+   },
+   "cues": {
+    "nothing": {
+     "line": 4,
+     "word": "nothing"
+    },
+    "until": {
+     "line": 4,
+     "word": "until"
+    },
+    "seen": {
+     "line": 4,
+     "word": "seen"
+    }
+   }
+  },
+  {
+   "type": "cta",
+   "start": {
+    "line": 5
+   },
+   "cues": {
+    "hit": {
+     "line": 5,
+     "word": "first"
+    }
+   },
+   "text": {
+    "keyword": "FIRST",
+    "head": "Comment",
+    "sub": [
+     "We'll make the first version",
+     "of your homepage. Free, in 48 hours."
+    ]
+   }
+  }
+ ]
+}

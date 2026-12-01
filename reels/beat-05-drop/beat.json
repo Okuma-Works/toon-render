@@ -1,0 +1,30 @@
+{
+ "bed": "ai/screen-saver.mp3",
+ "first_beat": 0,
+ "lines": [
+  {
+   "text": "Your week, on your desk:",
+   "rest": 1
+  },
+  {
+   "text": "Invoices. Emails. Orders. Calls.",
+   "every": 2,
+   "rest": 1
+  },
+  {
+   "text": "And the website? Still waiting.",
+   "rest": 2
+  },
+  {
+   "text": "Until one thing lands: version one.",
+   "rest": 2
+  },
+  {
+   "text": "And you pay nothing until you've seen it.",
+   "rest": 1
+  },
+  {
+   "text": "Comment FIRST, and we'll make yours."
+  }
+ ]
+}
