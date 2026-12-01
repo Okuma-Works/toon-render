@@ -1,0 +1,1007 @@
+{
+"duration": 51.96,
+"lines": [
+{
+"voice": "narrator",
+"text": "A countess sits down at a Venice bar and asks for raw meat.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Her doctor has ordered it. Nothing on the menu fits.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "The owner is Giuseppe Cipriani. He could say, sorry, we don't do that.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "He doesn't. He takes fresh beef and slices it paper thin.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "He lays it flat on a plate, and puts a sauce over it.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Then he looks at the red of the beef, and thinks of a Venetian painter, Carpaccio.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "So that is the name. Carpaccio. A dish that didn't exist until a customer asked.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Now it's on menus far beyond Venice.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Her question had no answer on the menu. He gave her one anyway.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "We work the same way. Before you pay a thing, we make the first version of your homepage.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Comment FIRST, and we'll make yours.",
+"beat": false
+}
+],
+"words": [
+{
+"w": "A",
+"s": 0.0,
+"e": 0.08,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "countess",
+"s": 0.16,
+"e": 0.72,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "sits",
+"s": 0.76,
+"e": 1.04,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "down",
+"s": 1.2,
+"e": 1.36,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "at",
+"s": 1.44,
+"e": 1.52,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 1.56,
+"e": 1.6,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "Venice",
+"s": 1.68,
+"e": 2.0,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "bar",
+"s": 2.08,
+"e": 2.48,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 2.56,
+"e": 2.8,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "asks",
+"s": 3.0,
+"e": 3.2,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "for",
+"s": 3.28,
+"e": 3.36,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "raw",
+"s": 3.52,
+"e": 3.76,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "meat.",
+"s": 3.92,
+"e": 4.56,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "Her",
+"s": 4.66,
+"e": 4.82,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "doctor",
+"s": 4.9,
+"e": 5.3,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "has",
+"s": 5.38,
+"e": 5.54,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "ordered",
+"s": 5.62,
+"e": 5.94,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "it.",
+"s": 6.06,
+"e": 6.58,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Nothing",
+"s": 6.74,
+"e": 7.06,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "on",
+"s": 7.1,
+"e": 7.14,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 7.22,
+"e": 7.3,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "menu",
+"s": 7.38,
+"e": 7.78,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "fits.",
+"s": 7.94,
+"e": 8.74,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "The",
+"s": 8.84,
+"e": 8.92,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "owner",
+"s": 9.08,
+"e": 9.4,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "is",
+"s": 9.56,
+"e": 9.64,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "Giuseppe",
+"s": 9.72,
+"e": 10.2,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "Cipriani.",
+"s": 10.28,
+"e": 11.4,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 11.48,
+"e": 11.56,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "could",
+"s": 11.64,
+"e": 11.72,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "say,",
+"s": 11.8,
+"e": 12.52,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "sorry,",
+"s": 12.68,
+"e": 13.32,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "we",
+"s": 13.4,
+"e": 13.48,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "don't",
+"s": 13.52,
+"e": 13.72,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "do",
+"s": 13.8,
+"e": 13.88,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "that.",
+"s": 13.96,
+"e": 14.68,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 14.78,
+"e": 15.02,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "doesn't.",
+"s": 15.18,
+"e": 15.98,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 16.06,
+"e": 16.14,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "takes",
+"s": 16.3,
+"e": 16.46,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "fresh",
+"s": 16.54,
+"e": 16.86,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "beef",
+"s": 16.94,
+"e": 17.34,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 17.46,
+"e": 17.58,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "slices",
+"s": 17.66,
+"e": 18.14,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "it",
+"s": 18.26,
+"e": 18.38,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "paper",
+"s": 18.46,
+"e": 18.86,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "thin.",
+"s": 18.94,
+"e": 19.58,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 19.68,
+"e": 19.84,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "lays",
+"s": 19.92,
+"e": 20.16,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "it",
+"s": 20.24,
+"e": 20.32,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "flat",
+"s": 20.4,
+"e": 20.72,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "on",
+"s": 20.76,
+"e": 20.8,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 20.88,
+"e": 20.92,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "plate,",
+"s": 20.96,
+"e": 21.52,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 21.6,
+"e": 21.68,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "puts",
+"s": 21.76,
+"e": 21.92,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 22.0,
+"e": 22.16,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "sauce",
+"s": 22.2,
+"e": 22.48,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "over",
+"s": 22.56,
+"e": 22.8,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "it.",
+"s": 22.88,
+"e": 23.28,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "Then",
+"s": 23.38,
+"e": 23.62,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "he",
+"s": 23.7,
+"e": 23.86,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "looks",
+"s": 23.98,
+"e": 24.1,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "at",
+"s": 24.18,
+"e": 24.26,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 24.3,
+"e": 24.34,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "red",
+"s": 24.5,
+"e": 24.66,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 24.74,
+"e": 24.82,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 24.86,
+"e": 24.9,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "beef,",
+"s": 24.98,
+"e": 25.62,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 25.7,
+"e": 25.78,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "thinks",
+"s": 25.86,
+"e": 26.1,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 26.14,
+"e": 26.18,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 26.26,
+"e": 26.3,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "Venetian",
+"s": 26.34,
+"e": 26.9,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "painter,",
+"s": 26.98,
+"e": 27.7,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "Carpaccio.",
+"s": 27.74,
+"e": 28.82,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "So",
+"s": 28.92,
+"e": 29.08,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "that",
+"s": 29.32,
+"e": 29.56,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "is",
+"s": 29.64,
+"e": 29.72,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 29.76,
+"e": 29.8,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "name.",
+"s": 29.88,
+"e": 30.44,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "Carpaccio.",
+"s": 30.6,
+"e": 31.56,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "A",
+"s": 32.04,
+"e": 32.12,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "dish",
+"s": 32.2,
+"e": 32.44,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "that",
+"s": 32.52,
+"e": 32.68,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "didn't",
+"s": 32.76,
+"e": 33.0,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "exist",
+"s": 33.08,
+"e": 33.56,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "until",
+"s": 33.64,
+"e": 33.88,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 33.96,
+"e": 34.04,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "customer",
+"s": 34.12,
+"e": 34.52,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "asked.",
+"s": 34.6,
+"e": 35.4,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "Now",
+"s": 35.5,
+"e": 35.82,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "it's",
+"s": 35.9,
+"e": 36.02,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "on",
+"s": 36.06,
+"e": 36.22,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "menus",
+"s": 36.46,
+"e": 36.7,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "far",
+"s": 36.86,
+"e": 37.1,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "beyond",
+"s": 37.18,
+"e": 37.58,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "Venice.",
+"s": 37.66,
+"e": 38.54,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "Her",
+"s": 38.64,
+"e": 38.8,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "question",
+"s": 38.88,
+"e": 39.36,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "had",
+"s": 39.44,
+"e": 39.6,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "no",
+"s": 39.76,
+"e": 39.92,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "answer",
+"s": 40.08,
+"e": 40.4,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "on",
+"s": 40.48,
+"e": 40.56,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 40.6,
+"e": 40.64,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "menu.",
+"s": 40.88,
+"e": 41.6,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 41.68,
+"e": 41.76,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "gave",
+"s": 41.84,
+"e": 42.0,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "her",
+"s": 42.08,
+"e": 42.16,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "one",
+"s": 42.24,
+"e": 42.4,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "anyway.",
+"s": 42.52,
+"e": 43.2,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "We",
+"s": 43.3,
+"e": 43.38,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "work",
+"s": 43.54,
+"e": 43.78,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 43.9,
+"e": 44.02,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "same",
+"s": 44.1,
+"e": 44.34,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "way.",
+"s": 44.42,
+"e": 45.193,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "Before",
+"s": 45.327,
+"e": 45.46,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "you",
+"s": 45.54,
+"e": 45.62,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "pay",
+"s": 45.7,
+"e": 45.78,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 45.86,
+"e": 45.94,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "thing,",
+"s": 46.02,
+"e": 46.62,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "we",
+"s": 46.66,
+"e": 46.74,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 46.82,
+"e": 46.98,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 47.06,
+"e": 47.22,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "first",
+"s": 47.38,
+"e": 47.54,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "version",
+"s": 47.62,
+"e": 47.94,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 48.02,
+"e": 48.1,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "your",
+"s": 48.18,
+"e": 48.26,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "homepage.",
+"s": 48.34,
+"e": 49.38,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "Comment",
+"s": 49.48,
+"e": 49.8,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "FIRST,",
+"s": 49.96,
+"e": 50.6,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 50.68,
+"e": 50.76,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "we'll",
+"s": 50.84,
+"e": 51.0,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 51.08,
+"e": 51.24,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "yours.",
+"s": 51.32,
+"e": 52.04,
+"line": 10,
+"voice": "narrator"
+}
+]
+}

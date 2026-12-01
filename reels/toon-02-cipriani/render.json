@@ -1,0 +1,8 @@
+{
+ "scene": "toon_02_cipriani",
+ "sfx_cues": [
+  {"line": 3, "word": "slices", "sfx": "tick"},
+  {"line": 4, "word": "plate", "sfx": "click"},
+  {"line": 6, "word": "carpaccio", "sfx": "ding"}
+ ]
+}
