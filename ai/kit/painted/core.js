@@ -1,5 +1,5 @@
 // Adapted from JohnHeibel/ClaudeAnimationBase (MIT, (c) 2026 John Heibel; licence in LICENSE-ClaudeAnimationBase),
-// commit 0ac8bf2b31942376cb6b8c4074715595d512acd2. Changes for the Okuma reel kit, 2026-12-01: the stage size is read from PROJECT (portrait), the web font for lettering is not loaded (we use no lettering), the scrub bar is gone, paintFrame() draws a frame without encoding it, and every frame ends with flushBrush() so queued washes and strokes land before the frame is copied.
+// commit 0ac8bf2b31942376cb6b8c4074715595d512acd2. Changes for the Okuma reel kit, 2026-12-01: the stage size is read from PROJECT (portrait), the web font for lettering is not loaded (we use no lettering), the scrub bar is gone, paintFrame() draws a frame without encoding it (and waits for p5's own first draw, after which the brush library is set up), the page that holds the stage is told when it can paint (onStageReady), and every frame ends with flushBrush() so queued washes and strokes land before the frame is copied.
 // Its character file (clawd.js) is not here and its character is never drawn: the figure in our reels is our own (owner.js).
 // core.js: constants, helpers, paper, paint wrapper, compositing and render hooks.
 // Length and rhythm come from PROJECT in config.js.
