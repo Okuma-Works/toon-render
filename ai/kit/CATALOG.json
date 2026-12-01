@@ -7,7 +7,10 @@
    "shows": "Things landing on one person faster than he can deal with them, each on its spoken word, until he is buried; then a first version punches out of the heap or the heap is swept away.",
    "not_for": "Time passing, one thing waiting, a single figure, two things side by side.",
    "items": "kind doc|invoice|phone|note|site|stamp, with title, tab, lines; 'bury' on the last; each has its own cue",
-   "extras": ["punch {cue, tag, head, url}", "sweep cue"],
+   "extras": [
+    "punch {cue, tag, head, url}",
+    "sweep cue"
+   ],
    "opens": true,
    "added": "2026-11-30"
   },
@@ -16,8 +19,20 @@
    "name": "Late question",
    "shows": "A customer's message arriving at night while the owner sleeps, and his reply the next morning, far too late.",
    "not_for": "Anything in daylight, more than one message, a queue of customers.",
-   "cues": ["question", "ping", "tomorrow", "reply"],
-   "text": ["time1", "time2", "question", "reply", "phone", "seen"],
+   "cues": [
+    "question",
+    "ping",
+    "tomorrow",
+    "reply"
+   ],
+   "text": [
+    "time1",
+    "time2",
+    "question",
+    "reply",
+    "phone",
+    "seen"
+   ],
    "opens": true,
    "added": "2026-11-30"
   },
@@ -26,8 +41,21 @@
    "name": "Talk to us now",
    "shows": "The site on a phone, a finger tapping the button, the call ringing and the AI assistant picking up, then reading back what it heard.",
    "not_for": "A phone call-back (none exists), a human answering, anything after the conversation.",
-   "cues": ["tap", "pick", "readback"],
-   "text": ["site", "url", "button", "calling", "caller", "connected", "notesTitle", "notes"],
+   "cues": [
+    "tap",
+    "pick",
+    "readback"
+   ],
+   "text": [
+    "site",
+    "url",
+    "button",
+    "calling",
+    "caller",
+    "connected",
+    "notesTitle",
+    "notes"
+   ],
    "opens": true,
    "added": "2026-11-30"
   },
@@ -36,8 +64,23 @@
    "name": "48-hour dial",
    "shows": "The 48 hours as one dial: the plan sheet at the start, the first frames at 24:00, done at 48:00, then the finished homepage.",
    "not_for": "Any other span of time, days or weeks going by, a deadline that is missed.",
-   "cues": ["plan", "frames", "h24", "h48", "work", "biz"],
-   "text": ["plan", "head", "tag", "tagW", "unit", "done", "url"],
+   "cues": [
+    "plan",
+    "frames",
+    "h24",
+    "h48",
+    "work",
+    "biz"
+   ],
+   "text": [
+    "plan",
+    "head",
+    "tag",
+    "tagW",
+    "unit",
+    "done",
+    "url"
+   ],
    "opens": true,
    "added": "2026-11-30"
   },
@@ -51,12 +94,30 @@
    "added": "2026-11-30"
   },
   {
+   "type": "type",
+   "name": "Type on the beat",
+   "shows": "The words themselves as the picture: one line at a time, large, each word landing on its own time while the Okuma plates kick and a row of ticks fills. On a music-led reel every landing is a beat of the track.",
+   "not_for": "A line longer than about 30 characters, anything that needs an object or a person to be seen, a line the captions already carry.",
+   "text": [],
+   "opens": true,
+   "added": "2026-12-01"
+  },
+  {
    "type": "zero",
    "name": "$0 invoice",
    "shows": "You pay nothing until you've seen it: an invoice drops in, its total becomes $0, 'Due now' is struck out and the real terms appear.",
    "not_for": "A price, a discount, a comparison with what others charge.",
-   "cues": ["nothing", "until", "seen"],
-   "text": ["title", "amount", "due", "terms"],
+   "cues": [
+    "nothing",
+    "until",
+    "seen"
+   ],
+   "text": [
+    "title",
+    "amount",
+    "due",
+    "terms"
+   ],
    "opens": false,
    "fixed": "second to last, when the script has the pay line",
    "added": "2026-11-30"
@@ -66,8 +127,14 @@
    "name": "Comment card",
    "shows": "The closing card: 'Comment' and the keyword, struck on the word as it is spoken, with two sub lines.",
    "not_for": "Anything but the last scene.",
-   "cues": ["hit"],
-   "text": ["head", "keyword", "sub"],
+   "cues": [
+    "hit"
+   ],
+   "text": [
+    "head",
+    "keyword",
+    "sub"
+   ],
    "opens": false,
    "fixed": "last",
    "added": "2026-11-30"

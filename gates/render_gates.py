@@ -11,12 +11,22 @@
    (frame-to-frame change under 1.5) is reported too. Needs `scenedetect` and `opencv-python-headless`; without
    them the pace gate is skipped and the report says so.
 
+3. Voice: how fast the voice-over talks. librosa splits vo.mp3 into talking and silence; the figure is words per
+   second while talking (words from vo.words.json), with the longest pause and the onsets per second beside it.
+   Flagged outside 2.3-3.2 words a second or with a pause over 1.2 s. The band is our own: the eight reels made up
+   to 2026-12-01 measured 2.55-2.96 words a second and a longest pause of 0.37-0.53 s. Without librosa (pinned
+   librosa==1.0.1) the figure is words per second over the whole voice-over, and the report says so. A music-led
+   reel has no voice: skipped.
+4. Beat: reels/<id>/music.json (written by music/mix.py) says which bed plays, from where, and how many of the
+   reel's cuts sit on a beat of it. Reported, never flagged: the lab decides what it is worth.
+
 Writes reels/<id>/gates.md (added to the release notes) and reels/<id>/gates.json. Always exits 0.
 """
 import json, pathlib, re, subprocess, sys
 
 LUFS, TP, LRA = -14.0, -1.0, 11.0
 MAX_GAP, STILL = 6.0, 1.5
+WPS_MIN, WPS_MAX, MAX_PAUSE = 2.3, 3.2, 1.2      # talking rate band and the longest pause, from our own reels (see 3.)
 ENC = ["-c:v", "libx264", "-crf", "22", "-preset", "slow", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k",
        "-ar", "48000", "-movflags", "+faststart"]
 
@@ -82,8 +92,45 @@ def pace(reel, rep):
                    "longest_still": round(longest, 2), "still_at": None if still_at is None else round(still_at, 2)}
 
 
+def voice_ok(wps, longest_pause):
+    """The decision rule of the voice gate, on its own so it can be tested."""
+    return WPS_MIN <= wps <= WPS_MAX and longest_pause <= MAX_PAUSE
+
+
+def voice(reel, rep):
+    vo, wf = reel / "vo.mp3", reel / "vo.words.json"
+    if not vo.exists() or not wf.exists():
+        rep["voice"] = {"ok": None, "note": "no voice-over (a music-led reel); voice gate skipped"}
+        return
+    words = json.loads(wf.read_text(encoding="utf-8"))["words"]
+    try:
+        import librosa
+    except ImportError:
+        span = words[-1]["e"] - words[0]["s"]
+        rep["voice"] = {"ok": None, "words": len(words), "wps_overall": round(len(words) / span, 2),
+                        "note": "librosa not installed; words per second over the whole voice-over, pauses not measured"}
+        return
+    y, sr = librosa.load(str(vo), sr=22050, mono=True)
+    iv = librosa.effects.split(y, top_db=35)                     # the stretches where she talks
+    talk = sum(int(b) - int(a) for a, b in iv) / sr
+    gaps = [(int(b0) - int(a1)) / sr for (_, a1), (b0, _) in zip(iv, iv[1:])]
+    onsets = librosa.onset.onset_detect(y=y, sr=sr, units="time")
+    wps, longest = len(words) / talk, max(gaps, default=0.0)
+    rep["voice"] = {"ok": voice_ok(wps, longest), "words": len(words), "seconds": round(len(y) / sr, 2),
+                    "talking": round(talk, 2), "wps": round(wps, 2), "onsets_per_s": round(len(onsets) / talk, 2),
+                    "longest_pause": round(longest, 2), "pauses_over_0.4": sum(1 for g in gaps if g > 0.4)}
+
+
+def beat(reel, rep):
+    f = reel / "music.json"
+    if not f.exists():
+        rep["beat"] = {"ok": None, "note": "no music.json (the bed was not laid by music/mix.py)"}
+        return
+    rep["beat"] = {"ok": None, **json.loads(f.read_text(encoding="utf-8"))}
+
+
 def report(reel, rep):
-    L, P = rep.get("loudness", {}), rep.get("pace", {})
+    L, P, V, B = rep.get("loudness", {}), rep.get("pace", {}), rep.get("voice", {}), rep.get("beat", {})
     flag = lambda ok: "pass" if ok else ("skipped" if ok is None else "FLAG")
     lines = ["Quality gates (they flag, they never block publishing):", ""]
     if "after_lufs" in L:
@@ -98,6 +145,22 @@ def report(reel, rep):
                      + (f" from {P['still_at']} s." if P["still_at"] is not None else "."))
     else:
         lines.append(f"- Pace: {flag(P.get('ok'))}. {P.get('note', '')}")
+    if "wps" in V:
+        lines.append(f"- Voice: {flag(V['ok'])}. {V['wps']} words a second while talking ({V['words']} words, "
+                     f"{V['talking']} s of talk in {V['seconds']} s), longest pause {V['longest_pause']} s, "
+                     f"{V['onsets_per_s']} onsets a second (band {WPS_MIN}-{WPS_MAX} words a second, pause up to {MAX_PAUSE} s).")
+    else:
+        lines.append(f"- Voice: {flag(V.get('ok'))}. " + (f"{V['wps_overall']} words a second overall. " if "wps_overall" in V else "")
+                     + V.get("note", ""))
+    if "bed" in B:
+        how = "leading, no voice" if B.get("mode") == "lead" else "under the voice"
+        cuts = (f" {round(B['on_beat'] * 100)}% of {B['events']} cuts on a beat ({B.get('of', 'cuts')}; "
+                f"{round(B.get('before', 0) * 100)}% with the bed unshifted), cuts {'moved onto' if B.get('beat') == 'grid' else 'not moved to'} the grid."
+                if B.get("events") else " No cuts to place.")
+        lines.append(f"- Beat: reported. {B.get('title', B['bed'])}" + (f", {B['bpm']} bpm" if B.get("bpm") else "")
+                     + f", from {float(B.get('offset', 0)):.2f} s, {how}." + cuts + (f" {B['note']}" if B.get("note") else ""))
+    else:
+        lines.append(f"- Beat: {flag(B.get('ok'))}. {B.get('note', '')}")
     (reel / "gates.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     (reel / "gates.json").write_text(json.dumps(rep, indent=1), encoding="utf-8")
     print("\n".join(lines))
@@ -106,7 +169,7 @@ def report(reel, rep):
 def main():
     reel = pathlib.Path(sys.argv[1])
     rep = {}
-    for gate in (loudness, pace):
+    for gate in (loudness, pace, voice, beat):
         try:
             gate(reel, rep)
         except Exception as e:                       # a gate bug must never block publishing
@@ -116,4 +179,5 @@ def main():
     report(reel, rep)
 
 
-main()
+if __name__ == "__main__":
+    main()

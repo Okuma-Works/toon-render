@@ -3,6 +3,9 @@
 #   gh workflow run render-ai.yml -R Okuma-Works/toon-render -f reel=ai-01-first-version
 # The result is published as the release "<id>" (out.mp4 + contact.jpg). No secrets in this repo: the voice-over is
 # generated elsewhere and committed here (vo.mp3 + vo.words.json) next to render.json.
+# A sample of a proposed format never becomes a release: with -f sample=true the reel is rendered, mixed and gated as
+# the relay would, measured (minutes, peak memory) and kept as a workflow artifact for 14 days:
+#   gh workflow run render-ai.yml -R Okuma-Works/toon-render --ref <branch> -f reel=beat-01-pay-after -f sample=true
 name: render-ai
 
 on:
@@ -17,6 +20,9 @@ on:
       quality:
         description: "draft | standard | high"
         default: "standard"
+      sample:
+        description: "true = a sample: mix, gate and measure it, upload as an artifact, publish no release"
+        default: "false"
 
 permissions:
   contents: write
@@ -49,7 +55,40 @@ jobs:
           python-version: "3.12"
       - name: Tools
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Sample (measured, no release)
+        if: github.event.inputs.sample == 'true'
+        env:
+          DO_NOT_TRACK: "1"
+          HYPERFRAMES_NO_TELEMETRY: "1"
+        run: |
+          pip install -q pillow numpy "scenedetect==0.7.3" "opencv-python-headless==4.12.0.88" "librosa==1.0.1"
+          python -P music/test_beats.py | tail -1
+          for reel in ${{ steps.which.outputs.reels }}; do
+            r=reels/$reel
+            [ -f "$r/beat.json" ] && python -P music/beats.py words "$r"
+            /usr/bin/time -v -o "$r/time.txt" bash ai/render.sh "$reel" "${{ github.event.inputs.quality || 'standard' }}"
+            python -P music/mix.py "$r/out.mp4" "$reel"
+            python -P gates/render_gates.py "$r"
+            ffmpeg -v error -y -ss 0 -i "$r/out.mp4" -frames:v 1 -q:v 2 "$r/cover.jpg"
+            { echo "render: $(grep 'Elapsed (wall clock)' "$r/time.txt" | sed 's/.*): //') wall clock";
+              echo "peak memory: $(( $(grep 'Maximum resident set size' "$r/time.txt" | grep -o '[0-9]*') / 1024 )) MB (largest single process)";
+              echo "runner: $(nproc) cores, $(awk '/MemTotal/ {print int($2/1048576)}' /proc/meminfo) GB"; } | tee "$r/measure.txt"
+          done
+      - uses: actions/upload-artifact@v4
+        if: github.event.inputs.sample == 'true'
+        with:
+          name: sample-${{ github.event.inputs.reel }}
+          retention-days: 14
+          path: |
+            reels/${{ github.event.inputs.reel }}/post.mp4
+            reels/${{ github.event.inputs.reel }}/cover.jpg
+            reels/${{ github.event.inputs.reel }}/contact.jpg
+            reels/${{ github.event.inputs.reel }}/gates.md
+            reels/${{ github.event.inputs.reel }}/gates.json
+            reels/${{ github.event.inputs.reel }}/music.json
+            reels/${{ github.event.inputs.reel }}/measure.txt
       - name: Render and publish
+        if: github.event.inputs.sample != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

@@ -23,6 +23,19 @@ Motion-graphics reels in the same brand, rendered with HyperFrames (HTML to vide
 - `ai/render.sh <id>`: build, render, contact sheet. On Actions: `.github/workflows/render-ai.yml`, published as the
   release `<id>`.
 
+## Music and the beat (`music/`)
+
+- `music/library.json`: the CC0 beds. `music/beats.json`: every bed's beat grid (tempo, beat times, onsets), measured
+  once with librosa 1.0.1 (ISC, `music/LICENSE-librosa.md`) by `python -P music/beats.py grid` and committed, so
+  nothing that renders needs librosa.
+- `music/mix.py` lays the bed under a reel and starts it where the most cuts fall on a beat. `"beat": "grid"` in an AI
+  reel's render.json also moves cuts that are within 0.12 s of the grid onto it.
+- A music-led reel (`"format": "beat"`, no voice): `reels/<id>/beat.json` is the script, `python -P music/beats.py
+  words reels/<id>` puts every word on a beat, and the `type` scene shows the words as the picture.
+  Sample: `reels/beat-01-pay-after` (a proposed format: it posts nowhere until Matteo turns it live).
+- `gates/render_gates.py` reports the voice's pace (words a second while talking, longest pause) and how many cuts
+  sit on a beat. Tests: `python -P music/test_beats.py`.
+
 Rendering runs on GitHub Actions (`.github/workflows/render.yml`). Each result is published as a release named
 after the story. Run it locally with: `cd toon && python -P scenes/<id>.py stills` (contact sheet) or `video`.
 

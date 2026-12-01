@@ -12,3 +12,9 @@ reels/ai-*/preview*.mp4
 reels/ai-*/check.json
 reels/ai-*/.preview.hf-transaction-*/
 music/.src/
+# every HyperFrames reel, whatever its prefix (ai-, beat-, ...): the built project and its checks are outputs
+reels/*/hf/
+reels/*/check.json
+reels/*/check.err
+reels/*/post.mp4
+reels/*/cover.jpg

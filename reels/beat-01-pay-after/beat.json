@@ -1,0 +1,45 @@
+{
+ "bed": "ai/motions.mp3",
+ "first_beat": 0,
+ "lines": [
+  {
+   "text": "What do you owe",
+   "rest": 1
+  },
+  {
+   "text": "before you've seen",
+   "rest": 1
+  },
+  {
+   "text": "your first version?",
+   "rest": 2
+  },
+  {
+   "text": "Today: a one-page plan.",
+   "rest": 1
+  },
+  {
+   "text": "A day in: a screen to see.",
+   "rest": 1
+  },
+  {
+   "text": "Two days in: your first version.",
+   "rest": 1
+  },
+  {
+   "text": "Like it? One fixed price.",
+   "rest": 1
+  },
+  {
+   "text": "If not, you owe nothing.",
+   "rest": 1
+  },
+  {
+   "text": "And you pay nothing until you've seen it.",
+   "rest": 1
+  },
+  {
+   "text": "Comment FIRST, and we'll make yours."
+  }
+ ]
+}

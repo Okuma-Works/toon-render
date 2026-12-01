@@ -1,0 +1,87 @@
+<template>
+  <!-- type on the beat: the words are the picture. Each line of the script that falls inside this scene stands alone,
+       large; every word lands on its own time and the Okuma plates kick with it; a row of ticks under the line fills
+       as the words arrive. When the scene opens the reel, its first line is all on frame 0, dim, and lights word by
+       word. No cues: build.py passes the timed words as props.words [{w, at, line}] and the reel's
+       accent words as props.accent (ultramarine). Made for music-led reels ("format": "beat"), where every word time
+       is a beat of the bed; with a voice-over it lands each word as it is spoken. -->
+  <style>
+    @font-face { font-family: "Host Grotesk"; src: url("assets/fonts/host-grotesk.woff2") format("woff2"); font-weight: 400 700; }
+    #root { position: absolute; inset: 0; background: #0B0C0F; overflow: hidden; font-family: "Host Grotesk", sans-serif; font-weight: 500; }
+    #__ID__-svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .__ID__-ln { position: absolute; left: 70px; top: 520px; width: 940px; height: 600px; display: flex; flex-wrap: wrap;
+      align-content: center; justify-content: center; column-gap: 0.26em; row-gap: 0; visibility: hidden;
+      color: #F1EFEA; line-height: 1.06; letter-spacing: -0.04em; }
+    .__ID__-ln span { display: inline-block; opacity: 0; white-space: nowrap; }
+    .__ID__-ln span.acc { color: #7C90FF; }
+  </style>
+  <div id="root" data-composition-id="__ID__" data-width="1080" data-height="1920">
+    <svg id="__ID__-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg" data-layout-ignore></svg>
+    <div id="__ID__-lines"></div>
+  </div>
+  <script>
+    (function () {
+      const P = __PROPS__;
+      const I = window.Ink, DUR = P.dur, svg = document.getElementById("__ID__-svg");
+      const accent = new Set((P.accent || []).map((a) => a.toLowerCase()));
+      const bare = (w) => w.replace(/[^\w'-]/g, "").toLowerCase();
+      const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+      // the scene's lines, in order, each with its words and the time it leaves (the next line's first word)
+      const lines = [];
+      for (const w of P.words || []) {
+        if (!lines.length || lines[lines.length - 1].line !== w.line) lines.push({ line: w.line, words: [] });
+        lines[lines.length - 1].words.push(w);
+      }
+      lines.forEach((ln, i) => { ln.from = i ? ln.words[0].at : 0; ln.to = i + 1 < lines.length ? lines[i + 1].words[0].at : DUR; });
+      // one accent a line, as in the captions: the last word of the line that is in the reel's accent list
+      lines.forEach((ln) => { ln.acc = ln.words.map((w) => accent.has(bare(w.w))).lastIndexOf(true); });
+      // type size by the length of the line: a short line is a shout, a long one still fits in three rows
+      const size = (ln) => { const n = ln.words.map((w) => w.w).join(" ").length; return n <= 9 ? 210 : n <= 16 ? 168 : n <= 26 ? 140 : 118; };
+      document.getElementById("__ID__-lines").innerHTML = lines.map((ln, i) =>
+        `<div class="__ID__-ln" id="__ID__-ln${i}" style="font-size:${size(ln)}px">` +
+        ln.words.map((w, j) => `<span id="__ID__-w${i}-${j}"${j === ln.acc ? ' class="acc"' : ""}>${esc(w.w)}</span>`).join("") + `</div>`).join("");
+      // when this scene opens the reel, its whole first line is on frame 0 (dim), so a muted viewer reads the hook at once
+      const OPENS = P.prev == null;
+      if (OPENS && lines.length) lines[0].words.forEach((w, j) => { document.getElementById(`__ID__-w0-${j}`).style.opacity = 0.34; });
+      const hits = (P.words || []).map((w) => w.at);
+      const SC = 2.5, MX = 540 - 51 * SC, MY = 300;            // the mark, small, above the type
+      const centres = [[46, 63], [46, 49], [56, 33]];
+      function draw(t) {
+        const k = I.tick(t) * 7 + 3, o = [];
+        let kick = 0;
+        for (const h of hits) if (t >= h) kick += 16 * Math.exp(-(t - h) * 12) * Math.cos((t - h) * 34);
+        // the plates: the top one lifts off the stack on every word and settles
+        centres.forEach(([cx, cy], i) => o.push(I.plate(i, MX + cx * SC, MY + cy * SC - (i === 2 ? Math.abs(kick) * 1.5 : i === 1 ? Math.abs(kick) * 0.5 : 0), SC)));
+        // the ticks: one per word of the line on screen, filled once its word has landed
+        const ln = lines.find((l) => t >= l.from && t < l.to) || lines[lines.length - 1];
+        if (ln) {
+          const n = ln.words.length, gap = 54, x0 = 540 - ((n - 1) * gap) / 2;
+          ln.words.forEach((w, j) => {
+            const on = t >= w.at, p = on ? I.prog(t, w.at, 0.14, "back") : 0, h = 16 + 22 * p;
+            const pts = I.jitter(I.line(x0 + j * gap, 1196 - h, x0 + j * gap, 1196, 2), k + j * 13, 1.1);
+            o.push(`<path d="${I.poly(pts, false)}" stroke="${on ? I.ULTRA : I.STEEL}" stroke-width="${on ? 12 : 8}" stroke-linecap="round" fill="none" opacity="${on ? 1 : 0.45}"/>`);
+          });
+        }
+        o.push(I.grain(t, "__ID__-grain"));
+        svg.innerHTML = o.join("");
+      }
+      const clock = { t: 0 };
+      const tl = gsap.timeline({ paused: true });
+      tl.to(clock, { t: DUR, duration: DUR, ease: "none", onUpdate: () => draw(clock.t) }, 0);
+      lines.forEach((ln, i) => {
+        tl.set(`#__ID__-ln${i}`, { visibility: "visible" }, ln.from);
+        if (ln.to < DUR) tl.set(`#__ID__-ln${i}`, { visibility: "hidden" }, ln.to);
+        ln.words.forEach((w, j) => {
+          const el = `#__ID__-w${i}-${j}`;
+          if (w.at < 0.05) tl.set(el, { opacity: 1 }, 0);       // frame 0 already carries the first word
+          else if (i === 0 && OPENS) {                           // the hook: dim on frame 0, each word lights on its time
+            tl.to(el, { opacity: 1, duration: 0.08, ease: "none" }, w.at);
+            tl.fromTo(el, { scale: 1.28 }, { scale: 1, duration: 0.16, ease: "back.out(2.2)", immediateRender: false }, w.at);
+          } else tl.fromTo(el, { opacity: 0, scale: 1.45, y: 26 }, { opacity: 1, scale: 1, y: 0, duration: 0.16, ease: "back.out(2.2)" }, w.at);
+        });
+      });
+      draw(0);
+      window.__timelines["__ID__"] = tl;
+    })();
+  </script>
+</template>
