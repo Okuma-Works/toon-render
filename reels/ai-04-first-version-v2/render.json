@@ -1,0 +1,25 @@
+{
+  "format": "ai",
+  "accent": ["agency", "PDF", "first", "plan", "twenty-four", "forty-eight", "nothing"],
+  "hold": 3.3,
+  "scenes": [
+    {"type": "pile", "start": {"line": 0},
+     "items": [
+       {"kind": "note", "tab": "NEW SITE", "lines": ["Need a", "website"], "cue": {"line": 0, "word": "website"}},
+       {"kind": "doc", "title": "PDF", "tab": "22 pages", "cue": {"line": 0, "word": "pdf"}},
+       {"kind": "note", "tab": "STEP 2", "lines": ["Which", "logo?"], "cue": {"line": 1, "word": "pages"}},
+       {"kind": "phone", "lines": ["Call", "Tuesday"], "cue": {"line": 1, "word": "call"}},
+       {"kind": "invoice", "title": "DEPOSIT", "tab": "Due now", "bury": true, "cue": {"line": 1, "word": "deposit"}}
+     ],
+     "punch": {"cue": {"line": 2, "word": "first"}, "tag": "First version"}},
+    {"type": "call", "start": {"line": 3},
+     "cues": {"tap": {"line": 3, "word": "talk", "offset": 0.06}, "pick": {"line": 3, "word": "picks"}}},
+    {"type": "clock", "start": {"line": 4},
+     "cues": {"plan": {"line": 4, "word": "plan"}, "h24": {"line": 5, "word": "twenty"}, "frames": {"line": 5, "word": "frames"},
+              "h48": {"line": 5, "word": "forty"}, "work": {"line": 5, "word": "first", "n": 2}, "biz": {"line": 5, "word": "business"}}},
+    {"type": "zero", "start": {"line": 6},
+     "cues": {"nothing": {"line": 6, "word": "nothing"}, "until": {"line": 6, "word": "until"}, "seen": {"line": 6, "word": "seen"}}},
+    {"type": "cta", "start": {"line": 7}, "cues": {"hit": {"line": 7, "word": "first"}},
+     "text": {"keyword": "FIRST", "head": "Comment", "sub": ["We'll make the first version", "of your homepage. Free, in 48 hours."]}}
+  ]
+}
