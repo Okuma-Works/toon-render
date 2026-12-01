@@ -1,0 +1,115 @@
+{
+ "format": "beat",
+ "bed": "ai/advertime.mp3",
+ "accent": [
+  "answers",
+  "night",
+  "tap",
+  "assistant",
+  "nothing"
+ ],
+ "hold": 2.6,
+ "scenes": [
+  {
+   "type": "type",
+   "start": {
+    "line": 0
+   }
+  },
+  {
+   "type": "turn",
+   "start": {
+    "line": 2
+   },
+   "cues": {
+    "turn": {
+     "line": 2
+    },
+    "show": {
+     "line": 2,
+     "word": "tap"
+    }
+   },
+   "text": {
+    "kind": "phone",
+    "lines": [
+     "Talk to",
+     "us now"
+    ],
+    "label": "Right in your browser"
+   }
+  },
+  {
+   "type": "turn",
+   "start": {
+    "line": 4
+   },
+   "cues": {
+    "turn": {
+     "line": 4
+    },
+    "show": {
+     "line": 4,
+     "word": "plan"
+    }
+   },
+   "text": {
+    "kind": "chart",
+    "bars": [
+     {
+      "label": "The plan",
+      "h": 0.34
+     },
+     {
+      "label": "First frames",
+      "h": 0.62
+     },
+     {
+      "label": "First version",
+      "h": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "zero",
+   "start": {
+    "line": 5
+   },
+   "cues": {
+    "nothing": {
+     "line": 5,
+     "word": "nothing"
+    },
+    "until": {
+     "line": 5,
+     "word": "until"
+    },
+    "seen": {
+     "line": 5,
+     "word": "seen"
+    }
+   }
+  },
+  {
+   "type": "cta",
+   "start": {
+    "line": 6
+   },
+   "cues": {
+    "hit": {
+     "line": 6,
+     "word": "first"
+    }
+   },
+   "text": {
+    "keyword": "FIRST",
+    "head": "Comment",
+    "sub": [
+     "We'll make the first version",
+     "of your homepage. Free, in 48 hours."
+    ]
+   }
+  }
+ ]
+}

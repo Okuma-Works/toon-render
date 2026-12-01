@@ -1,0 +1,127 @@
+<template>
+  <!-- an object turning in space, drawn in 3D (three.js): a phone, a site (a browser window) or a chart of up to four
+       bars. It hangs turned away, swings round to face the viewer on "turn", and on "show" its screen lights with the
+       words (phone, site) or its bars rise (chart). cues: turn, show. text: kind (phone | site | chart), lines (1-3
+       short lines on the screen), url (site), label (a line under the object), bars ([{label, h}] for the chart, h is
+       0..1 of the tallest: a picture of more and less, never a figure). Every frame is drawn from the time alone. -->
+  <style>
+    @font-face { font-family: "Host Grotesk"; src: url("assets/fonts/host-grotesk.woff2") format("woff2"); font-weight: 400 700; }
+    #root { position: absolute; inset: 0; background: #0B0C0F; overflow: hidden; }
+    #__ID__-gl, #__ID__-svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  </style>
+  <div id="root" data-composition-id="__ID__" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <canvas id="__ID__-gl" width="1080" height="1920" data-layout-ignore></canvas>
+    <svg id="__ID__-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg" data-layout-ignore></svg>
+  </div>
+  <script>
+    (function () {
+      const P = __PROPS__, T = P.text || {}, C = P.cues || {};
+      const I = window.Ink, THREE = window.THREE, svg = document.getElementById("__ID__-svg");
+      const TURN = C.turn ?? 0.3, SHOW = C.show ?? TURN + 0.7, KIND = ["phone", "site", "chart"].includes(T.kind) ? T.kind : "phone";
+      const lines = (Array.isArray(T.lines) ? T.lines : [T.lines || ""]).slice(0, 3).map(String);
+      const bars = (T.bars || []).slice(0, 4).map((b) => ({ label: String(b.label || ""), h: Math.max(0.08, Math.min(1, Number(b.h) || 0)) }));
+
+      const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById("__ID__-gl"), antialias: true, alpha: false, preserveDrawingBuffer: true });
+      renderer.setPixelRatio(1);
+      renderer.setSize(1080, 1920, false);
+      renderer.setClearColor(0x0b0c0f, 1);
+      const scene = new THREE.Scene();
+      const cam = new THREE.PerspectiveCamera(26, 1080 / 1920, 0.1, 100);
+      scene.add(new THREE.AmbientLight(0xffffff, 1.1));
+      const key = new THREE.DirectionalLight(0xffffff, 2.2);
+      key.position.set(3, 5, 6);
+      scene.add(key);
+      const rim = new THREE.DirectionalLight(0x3b5bff, 1.6);
+      rim.position.set(-5, 2, -3);
+      scene.add(rim);
+
+      const mat = (c, o = {}) => new THREE.MeshStandardMaterial({ color: c, roughness: 0.62, metalness: 0.05, flatShading: true, ...o });
+      function slab(w, h, r, depth, material) {                        // a rounded slab, centred, facing +z
+        const s = new THREE.Shape(), x = -w / 2, y = -h / 2;
+        s.moveTo(x + r, y); s.lineTo(x + w - r, y); s.absarc(x + w - r, y + r, r, -Math.PI / 2, 0);
+        s.lineTo(x + w, y + h - r); s.absarc(x + w - r, y + h - r, r, 0, Math.PI / 2);
+        s.lineTo(x + r, y + h); s.absarc(x + r, y + h - r, r, Math.PI / 2, Math.PI);
+        s.lineTo(x, y + r); s.absarc(x + r, y + r, r, Math.PI, Math.PI * 1.5);
+        const g = new THREE.ExtrudeGeometry(s, { depth, bevelEnabled: true, bevelThickness: depth * 0.18, bevelSize: depth * 0.18, bevelSegments: 2, curveSegments: 8 });
+        g.translate(0, 0, -depth / 2);
+        return new THREE.Mesh(g, material);
+      }
+      // the screen: a 2D canvas the words are drawn on, used as a texture; redrawn until the face has loaded
+      const sc = document.createElement("canvas"), W2 = KIND === "site" ? 1024 : 512, H2 = KIND === "site" ? 640 : 1024;
+      sc.width = W2; sc.height = H2;
+      const ctx = sc.getContext("2d"), tex = new THREE.CanvasTexture(sc);
+      tex.colorSpace = THREE.SRGBColorSpace;
+      let fontOk = false;
+      function paint(lit) {
+        ctx.fillStyle = "#0B0C0F"; ctx.fillRect(0, 0, W2, H2);
+        ctx.globalAlpha = lit;
+        ctx.fillStyle = "#F1EFEA"; ctx.fillRect(0, 0, W2, H2);
+        const top = KIND === "site" ? 86 : 0;
+        if (KIND === "site") {
+          ctx.fillStyle = "#D9DBE0"; ctx.fillRect(0, 0, W2, top);
+          ["#0B0C0F", "#0B0C0F", "#0B0C0F"].forEach((c, i) => { ctx.fillStyle = c; ctx.beginPath(); ctx.arc(46 + i * 40, 43, 11, 0, 7); ctx.fill(); });
+          ctx.fillStyle = "#F1EFEA"; ctx.fillRect(190, 20, W2 - 250, 46);
+          ctx.fillStyle = "#0B0C0F"; ctx.font = '500 26px "Host Grotesk", sans-serif'; ctx.textAlign = "left"; ctx.fillText(String(T.url || ""), 208, 52);
+        }
+        const size = Math.min(KIND === "site" ? 104 : 92, Math.floor((W2 - 90) / (Math.max(1, ...lines.map((l) => l.length)) * 0.5)));
+        ctx.fillStyle = "#0B0C0F"; ctx.textAlign = "center"; ctx.font = `600 ${size}px "Host Grotesk", sans-serif`;
+        const y0 = top + (H2 - top) / 2 - ((lines.length - 1) * size * 1.12) / 2 + size * 0.34 - (KIND === "phone" ? 90 : 30);
+        lines.forEach((l, i) => ctx.fillText(l, W2 / 2, y0 + i * size * 1.12));
+        ctx.fillStyle = "#3B5BFF";                                  // the one accent: the button under the words
+        const bw = KIND === "site" ? 300 : 260, by = y0 + (lines.length - 1) * size * 1.12 + 70;
+        ctx.beginPath(); ctx.roundRect(W2 / 2 - bw / 2, by, bw, 78, 39); ctx.fill();
+        ctx.globalAlpha = 1;
+        tex.needsUpdate = true;
+      }
+
+      const obj = new THREE.Group();
+      scene.add(obj);
+      const barMeshes = [];
+      if (KIND === "chart") {
+        const base = slab(3.4, 0.9, 0.12, 0.16, mat(0xc9cdd3));
+        base.rotation.x = -Math.PI / 2; base.position.y = -1.5;
+        obj.add(base);
+        const n = Math.max(1, bars.length), gap = 3.0 / n;
+        bars.forEach((b, i) => {
+          const m = new THREE.Mesh(new THREE.BoxGeometry(gap * 0.56, 1, gap * 0.56), mat(i === bars.length - 1 ? 0x3b5bff : 0xa7abb3));
+          m.position.set(-1.5 + gap * (i + 0.5), -1.42, 0);
+          obj.add(m); barMeshes.push({ m, h: b.h * 2.7 });
+        });
+      } else {
+        const w = KIND === "site" ? 3.3 : 1.62, h = KIND === "site" ? 2.1 : 3.3;
+        obj.add(slab(w, h, KIND === "site" ? 0.12 : 0.24, 0.16, mat(0x1a1c22)));
+        const face = new THREE.Mesh(new THREE.PlaneGeometry(w - 0.16, h - 0.16), new THREE.MeshBasicMaterial({ map: tex }));
+        face.position.z = 0.115;
+        obj.add(face);
+        if (KIND === "site") { const foot = slab(1.3, 0.1, 0.05, 0.5, mat(0xc9cdd3)); foot.position.set(0, -1.22, -0.1); obj.add(foot); }
+      }
+      // the shadow on the floor: one soft disc
+      const sh = document.createElement("canvas"); sh.width = sh.height = 256;
+      const g2 = sh.getContext("2d"), gr = g2.createRadialGradient(128, 128, 8, 128, 128, 126);
+      gr.addColorStop(0, "rgba(0,0,0,0.55)"); gr.addColorStop(1, "rgba(0,0,0,0)");
+      g2.fillStyle = gr; g2.fillRect(0, 0, 256, 256);
+      const disc = new THREE.Mesh(new THREE.PlaneGeometry(4.4, 1.5), new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(sh), transparent: true, depthWrite: false }));
+      disc.rotation.x = -Math.PI / 2; disc.position.y = KIND === "chart" ? -0.42 : -0.66;
+      scene.add(disc);
+
+      function draw(t) {
+        if (!fontOk) fontOk = document.fonts.check('600 60px "Host Grotesk"');
+        const turn = t < TURN ? 0 : I.spring((t - TURN) * 1.25, 1.5, 5.2), lit = I.prog(t, SHOW, 0.35, "out"), idle = Math.sin(t * 0.8) * 0.1;
+        obj.rotation.set(0.08 + (1 - turn) * 0.35, (1 - turn) * -1.9 + 0.22 + idle, (1 - turn) * 0.18);
+        // framing: 17 units back, 245 px a unit; the object's middle sits at y 640 so its foot clears the label and the captions
+        obj.position.y = 1.31 + (1 - turn) * 0.4 + Math.sin(t * 1.1) * 0.03;
+        obj.scale.setScalar(0.72 + 0.28 * turn);
+        cam.position.set(0, 0, 17 - 0.8 * lit); cam.lookAt(0, 0, 0);
+        if (KIND === "chart") barMeshes.forEach(({ m, h }, i) => { const q = I.prog(t, SHOW + i * 0.16, 0.4, "back"); m.scale.y = Math.max(0.02, h * q); m.position.y = -1.42 + m.scale.y / 2; });
+        else if (!fontOk || lit < 1 || !draw.done) { paint(0.12 + 0.88 * lit); draw.done = fontOk && lit >= 1; }
+        renderer.render(scene, cam);
+        const o = [];
+        if (T.label && lit > 0) o.push(`<g opacity="${lit.toFixed(3)}" transform="translate(0 ${((1 - lit) * 24).toFixed(1)})">${I.text(540, 1168, T.label, 54, I.INK, "middle")}</g>`);
+        if (KIND === "chart") bars.forEach((b, i) => { const q = I.prog(t, SHOW + 0.3 + i * 0.16, 0.25); if (q > 0 && b.label) o.push(`<g opacity="${q.toFixed(3)}">${I.text(540 + (i - (bars.length - 1) / 2) * (760 / Math.max(1, bars.length)), 1112, b.label, 38, i === bars.length - 1 ? I.INK : I.STEEL, "middle")}</g>`); });
+        o.push(I.grain(t, "__ID__-grain"));
+        svg.innerHTML = o.join("");
+      }
+      I.scene("__ID__", P.dur, draw);
+    })();
+  </script>
+</template>

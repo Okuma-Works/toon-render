@@ -1,0 +1,287 @@
+{
+ "duration": 21.481,
+ "lines": [
+  {
+   "voice": "type",
+   "text": "Who answers",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "at eleven at night?",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "One tap on our site.",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "Our assistant picks up.",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "Then: plan, frames, first version.",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "And you pay nothing until you've seen it.",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "Comment FIRST, and we'll make yours.",
+   "beat": true
+  }
+ ],
+ "words": [
+  {
+   "w": "Who",
+   "s": 0.0,
+   "e": 0.49,
+   "line": 0,
+   "voice": "type"
+  },
+  {
+   "w": "answers",
+   "s": 0.51,
+   "e": 0.978,
+   "line": 0,
+   "voice": "type"
+  },
+  {
+   "w": "at",
+   "s": 1.509,
+   "e": 1.977,
+   "line": 1,
+   "voice": "type"
+  },
+  {
+   "w": "eleven",
+   "s": 1.997,
+   "e": 2.487,
+   "line": 1,
+   "voice": "type"
+  },
+  {
+   "w": "at",
+   "s": 2.507,
+   "e": 2.975,
+   "line": 1,
+   "voice": "type"
+  },
+  {
+   "w": "night?",
+   "s": 2.995,
+   "e": 3.486,
+   "line": 1,
+   "voice": "type"
+  },
+  {
+   "w": "One",
+   "s": 4.504,
+   "e": 4.972,
+   "line": 2,
+   "voice": "type"
+  },
+  {
+   "w": "tap",
+   "s": 4.992,
+   "e": 5.483,
+   "line": 2,
+   "voice": "type"
+  },
+  {
+   "w": "on",
+   "s": 5.503,
+   "e": 5.994,
+   "line": 2,
+   "voice": "type"
+  },
+  {
+   "w": "our",
+   "s": 6.014,
+   "e": 6.481,
+   "line": 2,
+   "voice": "type"
+  },
+  {
+   "w": "site.",
+   "s": 6.501,
+   "e": 6.992,
+   "line": 2,
+   "voice": "type"
+  },
+  {
+   "w": "Our",
+   "s": 7.5,
+   "e": 7.991,
+   "line": 3,
+   "voice": "type"
+  },
+  {
+   "w": "assistant",
+   "s": 8.011,
+   "e": 8.478,
+   "line": 3,
+   "voice": "type"
+  },
+  {
+   "w": "picks",
+   "s": 8.498,
+   "e": 8.989,
+   "line": 3,
+   "voice": "type"
+  },
+  {
+   "w": "up.",
+   "s": 9.009,
+   "e": 9.477,
+   "line": 3,
+   "voice": "type"
+  },
+  {
+   "w": "Then:",
+   "s": 10.495,
+   "e": 10.986,
+   "line": 4,
+   "voice": "type"
+  },
+  {
+   "w": "plan,",
+   "s": 11.006,
+   "e": 11.497,
+   "line": 4,
+   "voice": "type"
+  },
+  {
+   "w": "frames,",
+   "s": 11.517,
+   "e": 11.984,
+   "line": 4,
+   "voice": "type"
+  },
+  {
+   "w": "first",
+   "s": 12.004,
+   "e": 12.495,
+   "line": 4,
+   "voice": "type"
+  },
+  {
+   "w": "version.",
+   "s": 12.515,
+   "e": 12.983,
+   "line": 4,
+   "voice": "type"
+  },
+  {
+   "w": "And",
+   "s": 14.001,
+   "e": 14.492,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "you",
+   "s": 14.512,
+   "e": 14.98,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "pay",
+   "s": 15.0,
+   "e": 15.491,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "nothing",
+   "s": 15.511,
+   "e": 15.978,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "until",
+   "s": 15.998,
+   "e": 16.489,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "you've",
+   "s": 16.509,
+   "e": 16.977,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "seen",
+   "s": 16.997,
+   "e": 17.488,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "it.",
+   "s": 17.508,
+   "e": 17.975,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "Comment",
+   "s": 18.506,
+   "e": 18.974,
+   "line": 6,
+   "voice": "type"
+  },
+  {
+   "w": "FIRST,",
+   "s": 18.994,
+   "e": 19.484,
+   "line": 6,
+   "voice": "type"
+  },
+  {
+   "w": "and",
+   "s": 19.504,
+   "e": 19.972,
+   "line": 6,
+   "voice": "type"
+  },
+  {
+   "w": "we'll",
+   "s": 19.992,
+   "e": 20.483,
+   "line": 6,
+   "voice": "type"
+  },
+  {
+   "w": "make",
+   "s": 20.503,
+   "e": 20.994,
+   "line": 6,
+   "voice": "type"
+  },
+  {
+   "w": "yours.",
+   "s": 21.014,
+   "e": 21.481,
+   "line": 6,
+   "voice": "type"
+  }
+ ],
+ "beat": {
+  "bed": "ai/advertime.mp3",
+  "bpm": 117.5,
+  "offset": 1.231,
+  "first_beat": 0,
+  "beats_used": 44
+ }
+}

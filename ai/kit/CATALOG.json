@@ -121,6 +121,26 @@
    "added": "2026-12-01"
   },
   {
+   "type": "turn",
+   "name": "Object turning in space",
+   "shows": "One object in 3D, hanging turned away, that swings round to face the viewer and then shows its point: a phone or a site whose screen lights with one to three short lines, or a chart whose bars rise (the last one in the accent).",
+   "not_for": "More than one object, a person, a figure on a bar (the bars are a picture of more and less, never a number), fine text on the screen, anything that has to be read before the turn.",
+   "cues": [
+    "turn",
+    "show"
+   ],
+   "text": [
+    "kind",
+    "lines",
+    "url",
+    "label",
+    "bars"
+   ],
+   "opens": true,
+   "added": "2026-12-01",
+   "engine": "three.js 0.187.0 (kit/vendor). Software WebGL on the runner: measured, see reels/beat-02-turn"
+  },
+  {
    "type": "zero",
    "name": "$0 invoice",
    "shows": "You pay nothing until you've seen it: an invoice drops in, its total becomes $0, 'Due now' is struck out and the real terms appear.",

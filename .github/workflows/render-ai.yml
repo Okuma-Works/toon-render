@@ -23,6 +23,9 @@ on:
       sample:
         description: "true = a sample: mix, gate and measure it, upload as an artifact, publish no release"
         default: "false"
+      twice:
+        description: "true (with sample) = render it a second time and compare every frame: does this runner draw it the same twice?"
+        default: "false"
 
 permissions:
   contents: write
@@ -67,12 +70,22 @@ jobs:
             r=reels/$reel
             [ -f "$r/beat.json" ] && python -P music/beats.py words "$r"
             /usr/bin/time -v -o "$r/time.txt" bash ai/render.sh "$reel" "${{ github.event.inputs.quality || 'standard' }}"
+            if [ "${{ github.event.inputs.twice }}" = "true" ]; then
+              # the same project rendered again, then every decoded frame of the two compared (before the music is laid)
+              (cd "$r/hf" && npx --yes hyperframes@0.10.2 render -q "${{ github.event.inputs.quality || 'standard' }}" -o ../out2.mp4) > /dev/null 2>&1
+              ffmpeg -v error -i "$r/out.mp4" -map 0:v -f framemd5 - | grep -v '^#' | awk '{print $NF}' > a.md5
+              ffmpeg -v error -i "$r/out2.mp4" -map 0:v -f framemd5 - | grep -v '^#' | awk '{print $NF}' > b.md5
+              n=$(wc -l < a.md5); same=$(paste a.md5 b.md5 | awk '$1 == $2' | wc -l)
+              psnr=$(ffmpeg -hide_banner -i "$r/out.mp4" -i "$r/out2.mp4" -lavfi "[0:v][1:v]psnr" -f null - 2>&1 | grep -o 'average:[^ ]*' | tail -1)
+              echo "rendered twice: $same of $n frames identical; PSNR $psnr (inf = no difference at all)" | tee "$r/twice.txt"
+            fi
             python -P music/mix.py "$r/out.mp4" "$reel"
             python -P gates/render_gates.py "$r"
             ffmpeg -v error -y -ss 0 -i "$r/out.mp4" -frames:v 1 -q:v 2 "$r/cover.jpg"
             { echo "render: $(grep 'Elapsed (wall clock)' "$r/time.txt" | sed 's/.*): //') wall clock";
               echo "peak memory: $(( $(grep 'Maximum resident set size' "$r/time.txt" | grep -o '[0-9]*') / 1024 )) MB (largest single process)";
-              echo "runner: $(nproc) cores, $(awk '/MemTotal/ {print int($2/1048576)}' /proc/meminfo) GB"; } | tee "$r/measure.txt"
+              echo "runner: $(nproc) cores, $(awk '/MemTotal/ {print int($2/1048576)}' /proc/meminfo) GB";
+              cat "$r/twice.txt" 2>/dev/null || true; } | tee "$r/measure.txt"
           done
       - uses: actions/upload-artifact@v4
         if: github.event.inputs.sample == 'true'
