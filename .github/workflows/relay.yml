@@ -72,6 +72,7 @@ jobs:
         if: steps.which.outputs.jobs != '' && steps.which.outputs.jobs != ' '
         env:
           GH_TOKEN: ${{ github.token }}
+          JOBS: ${{ steps.which.outputs.jobs }}       # "id|queued_at" rows: through the environment, never pasted into the script
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
           pip install -q pillow numpy
@@ -83,7 +84,7 @@ jobs:
           workers=$(( mem_gb / 7 )); [ "$workers" -lt 1 ] && workers=1; [ "$workers" -gt "$(nproc)" ] && workers=$(nproc)
           echo "toon workers: $workers (memory ${mem_gb} GB, cores $(nproc))"
           failed=""
-          for row in ${{ steps.which.outputs.jobs }}; do
+          for row in $JOBS; do
             id=${row%%|*}; queued=${row#*|}
             echo "::group::$id"
             # Count the attempt and push it before rendering, so a run the machine kills still counts.
