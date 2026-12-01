@@ -1,0 +1,28 @@
+<template>
+  <!-- a rendered clip, full frame: a 3D set piece made in Blender (blender/plates.py is the first), or any other clip
+       that belongs to the reel. The clip plays once from its start; it has no sound of its own. One optional line of
+       type arrives on "label", near the top (keep the top of the clip dark and empty for it). text: clip (an .mp4 in the reel's own assets/ folder, 1080 x 1920, at least as long
+       as the scene: a shorter clip leaves the rest of the scene black), label. cue: label (optional).
+       The clip's own timing is fixed when it is rendered, so it cannot follow the script's words: write the lines
+       to the clip, not the clip to the lines. -->
+  <style>
+    @font-face { font-family: "Host Grotesk"; src: url("assets/fonts/host-grotesk.woff2") format("woff2"); font-weight: 400 700; }
+    #root { position: absolute; inset: 0; background: #0B0C0F; overflow: hidden; }
+    #__ID__-v { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    #__ID__-svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  </style>
+  <div id="root" data-composition-id="__ID__" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <video id="__ID__-v" class="clip" src="assets/shots/__CLIP__" data-start="0" data-duration="__CLIP_DUR__" data-track-index="1" muted playsinline data-layout-allow-occlusion></video>
+    <svg id="__ID__-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg" data-layout-ignore></svg>
+  </div>
+  <script>
+    (function () {
+      const P = __PROPS__, T = P.text || {}, I = window.Ink, svg = document.getElementById("__ID__-svg");
+      const AT = (P.cues || {}).label ?? 0.4;
+      I.scene("__ID__", P.dur, (t) => {
+        const k = T.label ? I.prog(t, AT, 0.25, "out") : 0;
+        svg.innerHTML = (k > 0 ? `<g opacity="${k.toFixed(3)}" transform="translate(0 ${((1 - k) * 20).toFixed(1)})">${I.text(540, 420, T.label, 54, I.INK, "middle")}</g>` : "") + I.grain(t, "__ID__-grain");
+      });
+    })();
+  </script>
+</template>

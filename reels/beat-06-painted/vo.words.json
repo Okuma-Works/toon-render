@@ -1,0 +1,357 @@
+{
+ "duration": 29.237,
+ "lines": [
+  {
+   "voice": "type",
+   "text": "Eleven at night. One new message.",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "Nobody saw it until morning.",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "By then, they had asked someone else.",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "On our site, the assistant picks up.",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "It asks, and reads it back.",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "Nothing to pay until you've seen yours.",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "Comment FIRST, and we'll make yours.",
+   "beat": true
+  }
+ ],
+ "words": [
+  {
+   "w": "Eleven",
+   "s": 0.0,
+   "e": 0.56,
+   "line": 0,
+   "voice": "type"
+  },
+  {
+   "w": "at",
+   "s": 0.58,
+   "e": 1.118,
+   "line": 0,
+   "voice": "type"
+  },
+  {
+   "w": "night.",
+   "s": 1.138,
+   "e": 1.675,
+   "line": 0,
+   "voice": "type"
+  },
+  {
+   "w": "One",
+   "s": 1.695,
+   "e": 2.255,
+   "line": 0,
+   "voice": "type"
+  },
+  {
+   "w": "new",
+   "s": 2.275,
+   "e": 2.813,
+   "line": 0,
+   "voice": "type"
+  },
+  {
+   "w": "message.",
+   "s": 2.833,
+   "e": 3.37,
+   "line": 0,
+   "voice": "type"
+  },
+  {
+   "w": "Nobody",
+   "s": 4.504,
+   "e": 5.065,
+   "line": 1,
+   "voice": "type"
+  },
+  {
+   "w": "saw",
+   "s": 5.085,
+   "e": 5.622,
+   "line": 1,
+   "voice": "type"
+  },
+  {
+   "w": "it",
+   "s": 5.642,
+   "e": 6.179,
+   "line": 1,
+   "voice": "type"
+  },
+  {
+   "w": "until",
+   "s": 6.199,
+   "e": 6.737,
+   "line": 1,
+   "voice": "type"
+  },
+  {
+   "w": "morning.",
+   "s": 6.757,
+   "e": 7.294,
+   "line": 1,
+   "voice": "type"
+  },
+  {
+   "w": "By",
+   "s": 7.871,
+   "e": 8.409,
+   "line": 2,
+   "voice": "type"
+  },
+  {
+   "w": "then,",
+   "s": 8.429,
+   "e": 8.989,
+   "line": 2,
+   "voice": "type"
+  },
+  {
+   "w": "they",
+   "s": 9.009,
+   "e": 9.546,
+   "line": 2,
+   "voice": "type"
+  },
+  {
+   "w": "had",
+   "s": 9.566,
+   "e": 10.104,
+   "line": 2,
+   "voice": "type"
+  },
+  {
+   "w": "asked",
+   "s": 10.124,
+   "e": 10.684,
+   "line": 2,
+   "voice": "type"
+  },
+  {
+   "w": "someone",
+   "s": 10.704,
+   "e": 11.241,
+   "line": 2,
+   "voice": "type"
+  },
+  {
+   "w": "else.",
+   "s": 11.261,
+   "e": 11.799,
+   "line": 2,
+   "voice": "type"
+  },
+  {
+   "w": "On",
+   "s": 12.956,
+   "e": 13.494,
+   "line": 3,
+   "voice": "type"
+  },
+  {
+   "w": "our",
+   "s": 13.514,
+   "e": 14.051,
+   "line": 3,
+   "voice": "type"
+  },
+  {
+   "w": "site,",
+   "s": 14.071,
+   "e": 14.608,
+   "line": 3,
+   "voice": "type"
+  },
+  {
+   "w": "the",
+   "s": 14.628,
+   "e": 15.189,
+   "line": 3,
+   "voice": "type"
+  },
+  {
+   "w": "assistant",
+   "s": 15.209,
+   "e": 15.746,
+   "line": 3,
+   "voice": "type"
+  },
+  {
+   "w": "picks",
+   "s": 15.766,
+   "e": 16.303,
+   "line": 3,
+   "voice": "type"
+  },
+  {
+   "w": "up.",
+   "s": 16.323,
+   "e": 16.861,
+   "line": 3,
+   "voice": "type"
+  },
+  {
+   "w": "It",
+   "s": 17.438,
+   "e": 17.975,
+   "line": 4,
+   "voice": "type"
+  },
+  {
+   "w": "asks,",
+   "s": 17.995,
+   "e": 18.556,
+   "line": 4,
+   "voice": "type"
+  },
+  {
+   "w": "and",
+   "s": 18.576,
+   "e": 19.113,
+   "line": 4,
+   "voice": "type"
+  },
+  {
+   "w": "reads",
+   "s": 19.133,
+   "e": 19.67,
+   "line": 4,
+   "voice": "type"
+  },
+  {
+   "w": "it",
+   "s": 19.69,
+   "e": 20.228,
+   "line": 4,
+   "voice": "type"
+  },
+  {
+   "w": "back.",
+   "s": 20.248,
+   "e": 20.808,
+   "line": 4,
+   "voice": "type"
+  },
+  {
+   "w": "Nothing",
+   "s": 21.385,
+   "e": 21.923,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "to",
+   "s": 21.943,
+   "e": 22.48,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "pay",
+   "s": 22.5,
+   "e": 23.06,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "until",
+   "s": 23.08,
+   "e": 23.618,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "you've",
+   "s": 23.638,
+   "e": 24.198,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "seen",
+   "s": 24.218,
+   "e": 24.755,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "yours.",
+   "s": 24.775,
+   "e": 25.313,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "Comment",
+   "s": 25.89,
+   "e": 26.427,
+   "line": 6,
+   "voice": "type"
+  },
+  {
+   "w": "FIRST,",
+   "s": 26.447,
+   "e": 26.961,
+   "line": 6,
+   "voice": "type"
+  },
+  {
+   "w": "and",
+   "s": 26.981,
+   "e": 27.542,
+   "line": 6,
+   "voice": "type"
+  },
+  {
+   "w": "we'll",
+   "s": 27.562,
+   "e": 28.122,
+   "line": 6,
+   "voice": "type"
+  },
+  {
+   "w": "make",
+   "s": 28.142,
+   "e": 28.68,
+   "line": 6,
+   "voice": "type"
+  },
+  {
+   "w": "yours.",
+   "s": 28.7,
+   "e": 29.237,
+   "line": 6,
+   "voice": "type"
+  }
+ ],
+ "beat": {
+  "bed": "ai/from-page-to-practice.mp3",
+  "bpm": 107.7,
+  "offset": 0.186,
+  "first_beat": 0,
+  "beats_used": 53
+ }
+}

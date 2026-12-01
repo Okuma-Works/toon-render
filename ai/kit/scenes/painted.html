@@ -1,0 +1,49 @@
+<template>
+  <!-- a hand-painted story: watercolour washes and brush ink on paper, redrawn a little differently twelve times a
+       second, the way a painted film boils. The story is "the late message" (kit/painted/story.js): night, the owner
+       asleep at his desk, a message lights his phone; a brush wipe; morning, he reads it, too late.
+       cues: ping (the message arrives), morning (the wipe to day), reply (he picks the phone up).
+       Painted with p5.js and p5.brush by the engine in kit/painted/ (adapted from ClaudeAnimationBase, MIT; our own
+       character, never theirs). The engine lives in a page of its own (assets/painted/stage.html) inside a frame,
+       because p5 claims the page's global names; this scene asks it for each frame and copies the painting out.
+       Painting takes time, so the render is told to wait for each frame (hf-seek, waitUntil) and for the engine to
+       start (window.__hf.buildReady). Every frame is a function of its time alone. -->
+  <style>
+    #root { position: absolute; inset: 0; background: #F3EBDC; overflow: hidden; }
+    #__ID__-cv { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #__ID__-fr { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; border: 0; opacity: 0; pointer-events: none; }
+  </style>
+  <div id="root" data-composition-id="__ID__" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <iframe id="__ID__-fr" title="painted stage" data-layout-ignore></iframe>
+    <canvas id="__ID__-cv" width="1080" height="1920" data-layout-ignore></canvas>
+  </div>
+  <script>
+    (function () {
+      const P = __PROPS__, I = window.Ink, T0 = P.t0 || 0, C = P.cues || {};
+      const cv = document.getElementById("__ID__-cv"), cx = cv.getContext("2d"), fr = document.getElementById("__ID__-fr");
+      const story = { dur: P.dur, bpm: (P.text || {}).bpm || 120, cues: { ping: C.ping ?? 2, morning: C.morning ?? 5, reply: C.reply ?? 6.2 }, wet: (P.text || {}).wet !== false };
+      let stage = null, last = -1, queue;
+      // the engine says when it can paint (its own setup has run); nothing here waits on a clock
+      const ready = new Promise((ok) => { window["__painted___ID__"] = (w) => { stage = w; ok(); }; });
+      fr.src = "assets/painted/stage.html#" + encodeURIComponent(JSON.stringify({ ...story, hook: "__painted___ID__" }));
+      const paint = (t) => {
+        t = Math.max(0, Math.min(P.dur, t));
+        const f = Math.round(t * 60);                // nothing moves between two sixtieths: the same frame is not painted twice
+        if (f === last) return queue;
+        last = f;
+        queue = queue.then(() => stage.paintFrame(f / 60)).then(() => { cx.drawImage(stage.document.getElementById("out"), 0, 0); });
+        return queue;
+      };
+      queue = ready;
+      window.__hf = window.__hf || {};
+      window.__hf.buildReady = window.__hf.buildReady || {};
+      window.__hf.buildReady["__ID__"] = paint(0);
+      window.addEventListener("hf-seek", (e) => {
+        const t = e.detail.time - T0;
+        if (t < -0.05 || t > P.dur + 0.05) return;   // another scene is on screen: nothing to paint
+        e.detail.waitUntil(paint(t));
+      });
+      I.scene("__ID__", P.dur, () => {});
+    })();
+  </script>
+</template>

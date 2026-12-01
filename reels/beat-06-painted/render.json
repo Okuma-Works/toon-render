@@ -1,0 +1,94 @@
+{
+ "format": "beat",
+ "bed": "ai/from-page-to-practice.mp3",
+ "accent": [
+  "message",
+  "morning",
+  "else",
+  "assistant",
+  "nothing"
+ ],
+ "hold": 2.6,
+ "scenes": [
+  {
+   "type": "painted",
+   "start": {
+    "line": 0
+   },
+   "cues": {
+    "ping": {
+     "line": 0,
+     "word": "message"
+    },
+    "morning": {
+     "line": 1,
+     "word": "morning"
+    },
+    "reply": {
+     "line": 2,
+     "word": "then"
+    }
+   }
+  },
+  {
+   "type": "call",
+   "start": {
+    "line": 3
+   },
+   "cues": {
+    "tap": {
+     "line": 3,
+     "word": "site"
+    },
+    "pick": {
+     "line": 3,
+     "word": "picks"
+    },
+    "readback": {
+     "line": 4,
+     "word": "reads"
+    }
+   }
+  },
+  {
+   "type": "zero",
+   "start": {
+    "line": 5
+   },
+   "cues": {
+    "nothing": {
+     "line": 5,
+     "word": "nothing"
+    },
+    "until": {
+     "line": 5,
+     "word": "until"
+    },
+    "seen": {
+     "line": 5,
+     "word": "seen"
+    }
+   }
+  },
+  {
+   "type": "cta",
+   "start": {
+    "line": 6
+   },
+   "cues": {
+    "hit": {
+     "line": 6,
+     "word": "first"
+    }
+   },
+   "text": {
+    "keyword": "FIRST",
+    "head": "Comment",
+    "sub": [
+     "We'll make the first version",
+     "of your homepage. Free, in 48 hours."
+    ]
+   }
+  }
+ ]
+}
