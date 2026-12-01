@@ -22,7 +22,7 @@ render.json:
 A cue is {"line": i} (the line's first word), {"line": i, "word": "w"} (the first word in line i that starts with
 "w", "n": 2 for the second), {"line": i, "end": true} (the line's last word ends); "offset" adds seconds.
 
-Scene types (kit/scenes/<type>.html): pile, night, call, clock, stack, zero, cta. Each scene's comment says its cues.
+Scene types (kit/scenes/<type>.html): pile, night, call, clock, stack, zero, type, cta. Each scene's comment says its cues.
 
 Sound effects (kit/sfx/, CC0, see CREDITS.md): click, tick, pop, drop, whoosh, swoosh, thud, ding. Each one plays as
 an <audio> clip at its cue time, about 12 LU under the voice (volumes in kit/sfx/sfx.json). The natural hits get one by default (SFX_DEFAULTS below: a
@@ -34,6 +34,17 @@ default 1) scales them all. Two hits closer than 0.08 s play once.
 
 hf/cues.json lists every scene start and cue time (the relay's pace gate counts them as events).
 
+Music and the beat (music/beats.py; every bed's beat grid is in music/beats.json). The reel's bed is the one
+music/mix.py would pick for its id, or "bed": "ai/<file>.mp3" (a file in music/library.json).
+- Always: the bed starts up to one beat into its file, where the most scene starts and cues fall on a beat. Nothing
+  on screen moves. The choice goes to hf/music.json, which mix.py follows.
+- "beat": "grid": a scene start within 0.12 s of a beat moves onto it, and a cue within 0.12 s of a beat or the
+  half-beat between two moves onto that (never to before its own scene starts). The captions stay on the spoken words.
+- "format": "beat" (music-led, no voice): there is no vo.mp3. reels/<id>/beat.json is the script, and
+  `python -P music/beats.py words reels/<id>` writes vo.words.json with every word on a beat of the bed, so each cut
+  and cue is on the grid by construction. The bed plays at full level. Use the `type` scene for lines that stand as
+  type alone; the captions skip those lines and carry the others. "captions": false turns the captions off.
+
 Captions sit just under the stage floor (top y 1236, kept above the y 1330 limit). That is below HyperFrames' common
 9:16 safe line (y 1248) but clear of the Reels caption and handle, so each group carries data-layout-allow-safe-zone
 and `hyperframes check --strict --safe-zone reels` judges everything else.
@@ -41,6 +52,8 @@ and `hyperframes check --strict --safe-zone reels` judges everything else.
 import html, json, pathlib, re, shutil, sys
 
 KIT = pathlib.Path(__file__).resolve().parent / "kit"
+sys.path.insert(0, str(KIT.parent.parent / "music"))     # run with -P: name the folder that holds beats.py
+import beats as B                                    # noqa: E402
 GSAP = "https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"
 MAX_WORDS = 4
 ARTICLES = {"a", "an", "the", "our", "your", "my", "his", "her", "their", "to", "of"}
@@ -64,6 +77,7 @@ class Words:
     def __init__(self, data):
         self.words = data["words"]
         self.duration = data.get("duration") or self.words[-1]["e"]
+        self.beat = data.get("beat") or {}           # set by music/beats.py words: a music-led script
 
     def cue(self, c):
         if c is None:
@@ -116,14 +130,15 @@ def caption_groups(words):
     return merged
 
 
-def captions_html(words, accent, until, top=CAPTION_TOP):
+def captions_html(words, accent, until, top=CAPTION_TOP, stops=()):
+    """stops: times where a scene that draws its own words begins; a caption never hangs over into one."""
     words = [w for w in words if w["s"] < until]
     gs = caption_groups(words)
     clips, tw = [], []
     for gi, g in enumerate(gs):
         start = max(0.0, g[0]["s"] - 0.06)
         nxt = gs[gi + 1][0]["s"] - 0.06 if gi + 1 < len(gs) else until
-        end = min(nxt, g[-1]["e"] + 0.9, until)
+        end = min([nxt, g[-1]["e"] + 0.9, until] + [t for t in stops if t > start])
         used, spans = False, []
         for wi, w in enumerate(g):
             cls = ""
@@ -172,13 +187,58 @@ def cta_html(text):
             f'<div id="cta-sweep"></div></div></div>{subs}')
 
 
+def all_cues(scenes):
+    """Every cue of every scene: the scene's own, its items', its punch and its sweep."""
+    for s in scenes:
+        yield from (s.get("cues") or {}).values()
+        yield from (it.get("cue") for it in s.get("items", []))
+        if s.get("punch"):
+            yield s["punch"].get("cue")
+        if s.get("sweep"):
+            yield s["sweep"]
+
+
+def music_plan(spec, rid, W, starts, total):
+    """The bed this reel gets and where its cuts sit on the bed's beats.
+    Returns (the plan mix.py follows, Ts, Tc): Ts maps a scene start's time to the time to use (itself, or the beat
+    it snaps to), Tc the same for a cue (a beat or a half-beat)."""
+    lead = spec.get("format") == "beat"
+    bed = B.bed_named(spec["bed"]) if spec.get("bed") else B.pick("ai", rid)
+    if bed is None:
+        sys.exit(f"bed {spec['bed']!r} is not in music/library.json")
+    grid = B.grids().get(bed["file"])
+    snap = spec.get("beat") == "grid" and not lead
+    plan = {"bed": bed["file"], "title": bed["title"], "offset": 0.0, "mode": "lead" if lead else "under",
+            "beat": "grid" if (lead or snap) else "free"}
+    same = lambda t: t
+    if lead and (not grid or W.beat.get("bed") != bed["file"]):
+        sys.exit(f"a music-led reel needs vo.words.json made from this bed: python -P music/beats.py words reels/{rid}")
+    if not grid:
+        return plan, same, same
+    cues = [W.cue(c) for c in all_cues(spec["scenes"]) if c is not None]
+    events, weights = list(starts[1:]) + cues, [3] * (len(starts) - 1) + [1] * len(cues)
+    offset = W.beat["offset"] if lead else B.fit(grid, events, total, weights, B.SNAP if snap else B.TOL)["offset"]
+    rb = B.reel_beats(grid, offset, total)
+    half = B.halves(rb)
+    Ts = (lambda t: B.snap(t, rb)) if snap else same
+    Tc = (lambda t: B.snap(t, half)) if snap else same
+    moved = [Ts(t) for t in starts[1:]] + [Tc(t) for t in cues]
+    plan.update(offset=offset, bpm=grid["bpm"], events=len(events), on_beat=B.on_beat(moved, rb)[1],
+                on_half=B.on_beat(moved, half)[1], starts_on_beat=B.on_beat(moved[:len(starts) - 1], rb)[1],
+                before=B.on_beat(events, B.reel_beats(grid, 0.0, total))[1], of="scene starts and cues")
+    return plan, Ts, Tc
+
+
 def main():
     reel = pathlib.Path(sys.argv[1]).resolve()
     spec = json.loads((reel / "render.json").read_text(encoding="utf-8"))
     W = Words(json.loads((reel / "vo.words.json").read_text(encoding="utf-8")))
-    scenes = spec["scenes"]
-    starts = [0.0] + [W.cue(s["start"]) for s in scenes[1:]]
+    scenes, lead = spec["scenes"], spec.get("format") == "beat"
     total = round(W.duration + spec.get("hold", 3.3), 2)
+    raw = [0.0] + [W.cue(s["start"]) for s in scenes[1:]]
+    plan, Ts, Tc = music_plan(spec, reel.name, W, raw, total)
+    starts = [0.0] + [Ts(t) for t in raw[1:]]          # on the beat when the reel asks for the grid, else unchanged
+    at = lambda c: Tc(W.cue(c))                         # a cue's time; set again for every scene below
     out = reel / "hf"
     if out.exists():
         shutil.rmtree(out)
@@ -186,7 +246,8 @@ def main():
     (out / "assets" / "fonts").mkdir(parents=True)
     shutil.copy(KIT / "ink.js", out / "assets" / "ink.js")
     shutil.copy(KIT / "fonts" / "host-grotesk.woff2", out / "assets" / "fonts" / "host-grotesk.woff2")
-    shutil.copy(reel / "vo.mp3", out / "assets" / "vo.mp3")
+    if not lead:
+        shutil.copy(reel / "vo.mp3", out / "assets" / "vo.mp3")
 
     hits, cue_times, sfx_on = [], list(starts), spec.get("sfx", True) is not False
 
@@ -194,22 +255,24 @@ def main():
         """Queue the cue's sound: its own "sfx", else the scene default (when defaults are on)."""
         if c is None:
             return
-        cue_times.append(W.cue(c))
+        cue_times.append(at(c))
         name = c.get("sfx") if isinstance(c, dict) and "sfx" in c else (default if scene_on else None)
         if not name or name == "none":
             return
         if name not in SFX:
             sys.exit(f"cue {c}: unknown sfx {name!r} (have: {', '.join(SFX)})")
-        hits.append((W.cue(c), name))
+        hits.append((at(c), name))
 
-    hosts, seen, cta_start = [], {}, None
+    hosts, seen, cta_start, typed = [], {}, None, []
     for i, s in enumerate(scenes):
         typ = s["type"]
         seen[typ] = seen.get(typ, 0) + 1
         sid = typ if seen[typ] == 1 else f"{typ}{seen[typ]}"
         t0 = starts[i]
         t1 = starts[i + 1] if i + 1 < len(scenes) else total
-        loc = lambda c: None if c is None else round(W.cue(c) - t0, 3)
+        # a cue that belongs to this scene never moves to before the scene's own (moved) start
+        at = lambda c, t0=t0, r0=raw[i]: max(Tc(W.cue(c)), t0) if W.cue(c) >= r0 and Tc(W.cue(c)) != W.cue(c) else Tc(W.cue(c))
+        loc = lambda c: None if c is None else round(at(c) - t0, 3)
         props = {"dur": round(t1 - t0, 3), "cues": {k: loc(v) for k, v in s.get("cues", {}).items()},
                  "text": s.get("text", {}), "prev": scenes[i - 1]["type"] if i else None,
                  "next": scenes[i + 1]["type"] if i + 1 < len(scenes) else None,
@@ -230,6 +293,12 @@ def main():
         if s.get("sweep"):
             hit(s["sweep"], dflt.get("sweep"), on)
         tpl = (KIT / "scenes" / f"{typ}.html").read_text(encoding="utf-8")
+        if "P.words" in tpl:                         # a scene that draws the words itself gets them, in its own time
+            props["words"] = [{"w": w["w"].replace(chr(34), ""), "at": round(max(0.0, w["s"] - t0), 3), "line": w["line"]}
+                              for w in W.words if t0 <= w["s"] < t1]
+            props["accent"] = spec.get("accent", [])
+            typed.append((t0, t1))
+            cue_times.extend(round(w["s"], 3) for w in W.words if t0 <= w["s"] < t1)   # each landing is an event (pace gate)
         if typ == "cta":
             tpl = tpl.replace("__CTA_HTML__", cta_html(s.get("text", {})))
             cta_start = t0
@@ -241,7 +310,8 @@ def main():
         print(f"  {sid:8} {t0:6.2f} - {t1:6.2f}")
 
     until = cta_start if cta_start is not None else total
-    cap, n = captions_html(W.words, {a.lower() for a in spec.get("accent", [])}, until)
+    spoken = [w for w in W.words if not any(a <= w["s"] < b for a, b in typed)] if spec.get("captions", True) else []
+    cap, n = captions_html(spoken, {a.lower() for a in spec.get("accent", [])}, until, stops=[a for a, _ in typed])
     (out / "compositions" / "captions.html").write_text(cap, encoding="utf-8")
     hosts.append(f'      <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" class="clip"\n'
                  f'        data-start="0" data-duration="{until}" data-track-index="2" data-track-kind="captions" data-width="1080" '
@@ -259,7 +329,8 @@ def main():
         shutil.copy(KIT / "sfx" / f, out / "assets" / "sfx" / f)
         sfx_html.append(f'      <audio id="sfx-{len(sfx_html)}" class="clip" src="assets/sfx/{f}" data-start="{t:.3f}" '
                         f'data-duration="{d}" data-track-index="{6 + lane}" data-volume="{round(vol * gain, 3)}"></audio>')
-    sfx_block = "".join("\n" + h for h in sfx_html)
+    vo_tag = [] if lead else ['      <audio id="vo" class="clip" src="assets/vo.mp3" data-start="0" data-track-index="5" data-volume="1"></audio>']
+    audio_block = "\n".join(vo_tag + sfx_html)
     hosts_html = "\n".join(hosts)
     (out / "index.html").write_text(f"""<!doctype html>
 <html lang="en">
@@ -279,7 +350,7 @@ def main():
     <!-- built by toon-render/ai/build.py from render.json; edit render.json or the kit, not this file -->
     <div id="root" data-composition-id="main" data-start="0" data-duration="{total}" data-width="1080" data-height="1920">
 {hosts_html}
-      <audio id="vo" class="clip" src="assets/vo.mp3" data-start="0" data-track-index="5" data-volume="1"></audio>{sfx_block}
+{audio_block}
     </div>
     <script>
       window.__timelines["main"] = gsap.timeline({{ paused: true }});
@@ -288,9 +359,14 @@ def main():
 </html>
 """, encoding="utf-8")
     (out / "cues.json").write_text(json.dumps(sorted({round(x, 3) for x in cue_times})), encoding="utf-8")  # pace gate
+    (out / "music.json").write_text(json.dumps(plan, indent=1), encoding="utf-8")                           # mix.py follows it
     (out / "hyperframes.json").write_text(json.dumps({"$schema": "https://hyperframes.heygen.com/schema/hyperframes.json",
         "paths": {"blocks": "compositions", "components": "compositions/components", "assets": "assets"}}, indent=2), encoding="utf-8")
     print(f"{reel.name}: {len(scenes)} scenes, {n} caption groups, {len(sfx_html)} sfx, {total} s -> {out}")
+    if "events" in plan:
+        print(f"  music: {plan['title']} from {plan['offset']:.2f} s, {plan['bpm']} bpm, {plan['mode']}, beat {plan['beat']}: "
+              f"{round(plan['on_beat'] * 100)}% of {plan['events']} cuts on a beat, {round(plan['on_half'] * 100)}% on a beat "
+              f"or half-beat, scene starts {round(plan['starts_on_beat'] * 100)}% (bed unshifted: {round(plan['before'] * 100)}%)")
 
 
 main()

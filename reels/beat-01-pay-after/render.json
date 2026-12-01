@@ -1,0 +1,96 @@
+{
+ "format": "beat",
+ "bed": "ai/motions.mp3",
+ "accent": [
+  "owe",
+  "seen",
+  "version",
+  "plan",
+  "screen",
+  "fixed",
+  "nothing"
+ ],
+ "hold": 2.6,
+ "scenes": [
+  {
+   "type": "type",
+   "start": {
+    "line": 0
+   }
+  },
+  {
+   "type": "clock",
+   "start": {
+    "line": 3
+   },
+   "cues": {
+    "plan": {
+     "line": 3,
+     "word": "plan"
+    },
+    "h24": {
+     "line": 4,
+     "word": "day"
+    },
+    "frames": {
+     "line": 4,
+     "word": "screen"
+    },
+    "h48": {
+     "line": 5,
+     "word": "two"
+    },
+    "work": {
+     "line": 5,
+     "word": "first"
+    }
+   }
+  },
+  {
+   "type": "type",
+   "start": {
+    "line": 6
+   }
+  },
+  {
+   "type": "zero",
+   "start": {
+    "line": 8
+   },
+   "cues": {
+    "nothing": {
+     "line": 8,
+     "word": "nothing"
+    },
+    "until": {
+     "line": 8,
+     "word": "until"
+    },
+    "seen": {
+     "line": 8,
+     "word": "seen"
+    }
+   }
+  },
+  {
+   "type": "cta",
+   "start": {
+    "line": 9
+   },
+   "cues": {
+    "hit": {
+     "line": 9,
+     "word": "first"
+    }
+   },
+   "text": {
+    "keyword": "FIRST",
+    "head": "Comment",
+    "sub": [
+     "We'll make the first version",
+     "of your homepage. Free, in 48 hours."
+    ]
+   }
+  }
+ ]
+}
