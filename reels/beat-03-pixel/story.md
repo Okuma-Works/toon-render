@@ -15,8 +15,7 @@ The customer whose message nobody answers is a dramatised example, with no stati
 ```
 type: Level one: Monday. [beat]
 type: A customer writes. Nobody answers. [beat]
-type: So pick up one thing: [beat]
-type: your homepage, version one. [beat]
+type: Pick up version one. [beat]
 type: Level cleared. [beat]
 type: And you pay nothing until you've seen it. [beat]
 type: Comment FIRST, and we'll make yours.
@@ -27,7 +26,7 @@ type: Comment FIRST, and we'll make yours.
 ```
 Level one: Monday.
 
-A customer writes and nobody answers, because you were busy running the business. Pick up one thing: a first version, made for you. You pay nothing until you've seen it.
+A customer writes and nobody answers, because you were busy running the business. Pick up version one: a first version, made for you. You pay nothing until you've seen it.
 
 Comment FIRST and we'll make yours.
 okumaworks.com (link in bio)

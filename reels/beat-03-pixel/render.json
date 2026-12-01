@@ -22,11 +22,11 @@
      "word": "nobody"
     },
     "pickup": {
-     "line": 3,
+     "line": 2,
      "word": "version"
     },
     "clear": {
-     "line": 4
+     "line": 3
     }
    },
    "text": {
@@ -39,19 +39,19 @@
   {
    "type": "zero",
    "start": {
-    "line": 5
+    "line": 4
    },
    "cues": {
     "nothing": {
-     "line": 5,
+     "line": 4,
      "word": "nothing"
     },
     "until": {
-     "line": 5,
+     "line": 4,
      "word": "until"
     },
     "seen": {
-     "line": 5,
+     "line": 4,
      "word": "seen"
     }
    }
@@ -59,11 +59,11 @@
   {
    "type": "cta",
    "start": {
-    "line": 6
+    "line": 5
    },
    "cues": {
     "hit": {
-     "line": 6,
+     "line": 5,
      "word": "first"
     }
    },

@@ -248,9 +248,11 @@ def main():
     at = lambda c: Tc(W.cue(c))                         # a cue's time; set again for every scene below
     out = reel / "hf"
     if out.exists():
-        shutil.rmtree(out)
-    (out / "compositions").mkdir(parents=True)
-    (out / "assets" / "fonts").mkdir(parents=True)
+        # On Windows a HyperFrames check leaves a helper holding this folder for five minutes: its contents can go,
+        # the folder itself cannot. Emptying it is all a rebuild needs.
+        shutil.rmtree(out, ignore_errors=True)
+    (out / "compositions").mkdir(parents=True, exist_ok=True)
+    (out / "assets" / "fonts").mkdir(parents=True, exist_ok=True)
     shutil.copy(KIT / "ink.js", out / "assets" / "ink.js")
     shutil.copy(KIT / "fonts" / "host-grotesk.woff2", out / "assets" / "fonts" / "host-grotesk.woff2")
     # three.js (kit/vendor, MIT) travels only with a reel whose scenes draw in 3D: a scene file that says window.THREE
