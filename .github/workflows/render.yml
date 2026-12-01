@@ -58,10 +58,13 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          echo "cores: $(nproc); stories: ${{ steps.which.outputs.reels }}"
+          # Workers by memory, not by cores (see relay.yml): about 7 GB a worker for a big scene.
+          mem_gb=$(awk '/MemTotal/ {print int($2/1048576)}' /proc/meminfo)
+          workers=$(( mem_gb / 7 )); [ "$workers" -lt 1 ] && workers=1; [ "$workers" -gt "$(nproc)" ] && workers=$(nproc)
+          echo "cores: $(nproc); memory: ${mem_gb} GB; workers: $workers; stories: ${{ steps.which.outputs.reels }}"
           for reel in ${{ steps.which.outputs.reels }}; do
             scene=$(python -c "import json;print(json.load(open('reels/$reel/render.json'))['scene'])")
-            (cd toon && python -P "scenes/$scene.py" stills && TOON_WORKERS=$(nproc) python -P "scenes/$scene.py" video)
+            (cd toon && python -P "scenes/$scene.py" stills && TOON_WORKERS=$workers python -P "scenes/$scene.py" video)
             gh release delete "$reel" --yes --cleanup-tag 2>/dev/null || true
             gh release create "$reel" "reels/$reel/out.mp4" "reels/$reel/contact.jpg" \
               --title "$reel" --notes "Rendered from $(git rev-parse --short HEAD) on $(date -u +%F)."

@@ -3,6 +3,9 @@
 # /render/job and stop; this workflow polls /render/jobs, renders each job, publishes the release "<id>"
 # (out.mp4, post.mp4, cover.jpg, contact.jpg) and keeps the inputs in this repo. okuma-clock then picks the release
 # up and puts the piece on the Okuma board.
+# Safety: toon workers are set by the runner's memory; every job renders in its own process (relay/render_one.sh), so
+# one that fails does not stop the others; a job is tried twice and then left alone (relay/attempts.py). A failed run
+# reaches Matteo through the repo's webhook to the events Worker: this workflow holds no token to report with.
 # Test without touching the board: put a bundle at kira-desk with status "test", then
 #   gh workflow run relay.yml -R Okuma-Works/toon-render -f job=<id>
 name: relay
@@ -41,7 +44,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           if [ -n "${{ github.event.inputs.job }}" ]; then
-            echo "jobs=${{ github.event.inputs.job }}" >> "$GITHUB_OUTPUT"; exit 0
+            echo "jobs=${{ github.event.inputs.job }}|manual-${{ github.run_id }}" >> "$GITHUB_OUTPUT"; exit 0
           fi
           curl -fsS -m 30 "$DESK/render/jobs" > jobs.json
           todo=""
@@ -49,10 +52,12 @@ jobs:
             id=${row%%|*}; queued=${row#*|}
             made=$(gh release view "$id" --json createdAt -q .createdAt 2>/dev/null || true)
             if [ -n "$made" ] && [[ "$made" > "$queued" ]]; then continue; fi   # already rendered since it was queued
-            todo="$todo $id"
+            todo="$todo $id|$queued"
           done
+          # Fewest attempts first; a job that already failed twice is left alone (relay/attempts.py).
+          todo=$(python -P relay/attempts.py order $todo)
           echo "jobs=$todo" >> "$GITHUB_OUTPUT"
-          echo "to render:$todo"
+          echo "to render: $todo"
 
       - uses: actions/setup-python@v5
         if: steps.which.outputs.jobs != '' && steps.which.outputs.jobs != ' '
@@ -72,33 +77,26 @@ jobs:
           pip install -q pillow numpy
           pip install -q "scenedetect==0.7.3" "opencv-python-headless==4.12.0.88" || echo "pace gate unavailable"
           git config user.name "okuma-relay" && git config user.email "relay@okumaworks.com"
-          for id in ${{ steps.which.outputs.jobs }}; do
+          # Workers by memory, not by cores. One toon worker drawing a big scene holds about 3 GB and reserves 6
+          # (measured 2026-12-01 on toon-02-harvey; four workers on this 16 GB runner were killed 45 seconds in).
+          mem_gb=$(awk '/MemTotal/ {print int($2/1048576)}' /proc/meminfo)
+          workers=$(( mem_gb / 7 )); [ "$workers" -lt 1 ] && workers=1; [ "$workers" -gt "$(nproc)" ] && workers=$(nproc)
+          echo "toon workers: $workers (memory ${mem_gb} GB, cores $(nproc))"
+          failed=""
+          for row in ${{ steps.which.outputs.jobs }}; do
+            id=${row%%|*}; queued=${row#*|}
             echo "::group::$id"
-            curl -fsS -m 120 "$DESK/render/bundle/$id" -o bundle.tgz
-            tar -xzf bundle.tgz                          # reels/<id>/..., toon/..., ai/... at their repo paths
-            rm bundle.tgz
-            r=reels/$id
-            if [[ "$id" == toon-* ]]; then
-              scene=$(python -c "import json;print(json.load(open('$r/render.json'))['scene'])")
-              (cd toon && TOON_WORKERS=$(nproc) python -P "scenes/$scene.py" video)
-              at=9
-            else
-              bash ai/render.sh "$id" standard
-              at=0.4
-            fi
-            # music: a public-domain bed (music/library.json, FreePD CC0) ducked under the voice, before the loudness gate
-            python -P music/mix.py "$r/out.mp4" "$id" || echo "music bed skipped for $id"
-            # gates: post.mp4 at -14 LUFS / -1 dBTP plus a pace report; they flag, never block (fallback: the plain encode)
-            python -P gates/render_gates.py $r || ffmpeg -v error -y -i $r/out.mp4 -c:v libx264 -crf 22 -preset slow -pix_fmt yuv420p -c:a aac -b:a 160k -movflags +faststart $r/post.mp4
-            ffmpeg -v error -y -ss $at -i $r/out.mp4 -frames:v 1 -q:v 2 $r/cover.jpg
-            gh release delete "$id" --yes --cleanup-tag 2>/dev/null || true
-            gh release create "$id" $r/out.mp4 $r/post.mp4 $r/cover.jpg $(ls $r/contact.jpg 2>/dev/null) \
-              --title "$id" --notes "Rendered by the relay from a queued job on $(date -u +%F).
-
-          $(cat $r/gates.md 2>/dev/null)"
-            git add -A reels/$id toon ai 2>/dev/null || true
-            git reset -q -- 'reels/*/out.mp4' 'reels/*/post.mp4' 'reels/*/cover.jpg' 'reels/*/hf' 2>/dev/null || true
-            git commit -q -m "Inputs of $id (rendered by the relay)" || true
+            # Count the attempt and push it before rendering, so a run the machine kills still counts.
+            python -P relay/attempts.py take "$id" "$queued"
+            git add relay/attempts.json && git commit -q -m "Relay: attempt on $id" || true
             for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+            # Each job in its own process: one that fails stops there, the tree is cleaned, and the next one renders.
+            if bash relay/render_one.sh "$id" "$workers"; then
+              echo "rendered $id"
+            else
+              failed="$failed $id"
+              git reset -q --hard && git clean -fdq reels toon ai
+            fi
             echo "::endgroup::"
           done
+          if [ -n "$failed" ]; then echo "::error::could not render:$failed (each is tried twice, then left alone)"; exit 1; fi
