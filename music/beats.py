@@ -64,6 +64,19 @@ def steady(beats):
     return round(max(0.0, 1 - statistics.pstdev(gaps) / statistics.median(gaps)), 3)
 
 
+def tempo(beats):
+    """The bed's real tempo and phase, from a straight line through its beat times (t_i = t0 + i * T, least squares).
+    The tracker's single tempo figure is quantised and can be a few per cent off; its beat times are good, so the
+    line through all of them is the figure to trust. Returns (bpm, T, t0), or None for fewer than 8 beats.
+    (The method is video-shotcraft's, references/music-beat-sync.md, Apache-2.0; written here in our own code.)"""
+    n = len(beats)
+    if n < 8:
+        return None
+    mi, mt = (n - 1) / 2, sum(beats) / n
+    T = sum((i - mi) * (b - mt) for i, b in enumerate(beats)) / sum((i - mi) ** 2 for i in range(n))
+    return round(60 / T, 2), T, mt - mi * T
+
+
 def reel_beats(grid, offset, dur):
     """The bed's beats in the reel's own time, when the bed starts `offset` seconds into its file and loops."""
     length = grid.get("seconds", 70.0)
@@ -200,7 +213,8 @@ def cmd_for(rid, dur=40.0):
     g = grids().get(bed["file"])
     if not g:
         raise SystemExit(f"{bed['file']}: no grid")
-    print(json.dumps({"id": rid, "bed": bed["file"], "title": bed["title"], "bpm": g["bpm"], "steady": g["steady"],
+    fitted = tempo(g["beats"])
+    print(json.dumps({"id": rid, "bed": bed["file"], "title": bed["title"], "bpm": g["bpm"], "bpm_fitted": fitted[0] if fitted else None, "steady": g["steady"],
                       "beats": reel_beats(g, 0.0, float(dur))}))
 
 

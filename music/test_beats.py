@@ -51,6 +51,17 @@ def test_snap_moves_a_cut_only_as_far_as_the_window_and_never_time_zero():
     assert B.snap(1.45, B.halves(rb)) == 1.45 and B.snap(1.40, B.halves(rb)) == 1.45   # a cue may take the half-beat
 
 
+def test_the_fitted_tempo_is_the_line_through_the_beats_not_the_trackers_rounded_figure():
+    bpm, T, t0 = B.tempo(GRID["beats"])
+    assert bpm == 120.0 and abs(T - 0.5) < 1e-9 and abs(t0 - 0.2) < 1e-9
+    wobbly = [0.2 + 0.4545 * i + (0.004 if i % 2 else -0.004) for i in range(60)]        # 132.01 bpm with a little jitter
+    assert abs(B.tempo(wobbly)[0] - 132.01) < 0.05
+    assert B.tempo([0.1, 0.6, 1.1]) is None
+    for f, g in B.grids().items():                # every bed: the tracker's figure is within 6% of the fitted one (measured: up to 4.2%)
+        fit = B.tempo(g["beats"])[0]
+        assert abs(fit - g["bpm"]) / g["bpm"] < 0.06, (f, fit, g["bpm"])
+
+
 def test_the_bed_loops_and_its_beats_carry_on():
     rb = B.reel_beats(GRID, 0.0, 75)
     assert rb[0] == 0.2 and max(rb) > 70 and rb == sorted(rb)

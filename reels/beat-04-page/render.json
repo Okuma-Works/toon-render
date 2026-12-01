@@ -1,0 +1,117 @@
+{
+ "format": "beat",
+ "bed": "ai/inspiration.mp3",
+ "accent": [
+  "start",
+  "ai",
+  "plan",
+  "48",
+  "nothing"
+ ],
+ "hold": 2.6,
+ "scenes": [
+  {
+   "type": "page",
+   "start": {
+    "line": 0
+   },
+   "text": {
+    "img": "okuma-home.png",
+    "pageW": 390
+   },
+   "items": [
+    {
+     "cue": {
+      "line": 0
+     },
+     "cx": 195,
+     "cy": 300,
+     "zoom": 2.1,
+     "rotX": 16,
+     "rotZ": -4
+    },
+    {
+     "cue": {
+      "line": 1,
+      "word": "press"
+     },
+     "cx": 120,
+     "cy": 425,
+     "zoom": 4.0,
+     "box": [
+      20,
+      398,
+      160,
+      50
+     ]
+    },
+    {
+     "cue": {
+      "line": 2,
+      "word": "plan"
+     },
+     "cx": 195,
+     "cy": 1400,
+     "zoom": 2.41,
+     "rotY": -6
+    },
+    {
+     "cue": {
+      "line": 3,
+      "word": "48"
+     },
+     "cx": 195,
+     "cy": 2010,
+     "zoom": 2.41,
+     "rotY": 6,
+     "box": [
+      18,
+      1920,
+      110,
+      54
+     ]
+    }
+   ]
+  },
+  {
+   "type": "zero",
+   "start": {
+    "line": 4
+   },
+   "cues": {
+    "nothing": {
+     "line": 4,
+     "word": "nothing"
+    },
+    "until": {
+     "line": 4,
+     "word": "until"
+    },
+    "seen": {
+     "line": 4,
+     "word": "seen"
+    }
+   }
+  },
+  {
+   "type": "cta",
+   "start": {
+    "line": 5
+   },
+   "cues": {
+    "hit": {
+     "line": 5,
+     "word": "first"
+    }
+   },
+   "text": {
+    "keyword": "FIRST",
+    "head": "Comment",
+    "sub": [
+     "We'll make the first version",
+     "of your homepage. Free, in 48 hours."
+    ]
+   }
+  }
+ ]
+}
