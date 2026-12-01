@@ -22,7 +22,7 @@ render.json:
 A cue is {"line": i} (the line's first word), {"line": i, "word": "w"} (the first word in line i that starts with
 "w", "n": 2 for the second), {"line": i, "end": true} (the line's last word ends); "offset" adds seconds.
 
-Scene types (kit/scenes/<type>.html): pile, night, call, clock, stack, zero, type, look, turn, pixel, page, cta. Each scene's comment says its cues.
+Scene types (kit/scenes/<type>.html): pile, night, call, clock, stack, zero, type, look, turn, pixel, page, drop, cta. Each scene's comment says its cues.
 
 Sound effects (kit/sfx/, CC0, see CREDITS.md): click, tick, pop, drop, whoosh, swoosh, thud, ding. Each one plays as
 an <audio> clip at its cue time, about 12 LU under the voice (volumes in kit/sfx/sfx.json). The natural hits get one by default (SFX_DEFAULTS below: a
@@ -76,6 +76,7 @@ SFX_DEFAULTS = {                                     # scene type -> cue name ->
     "turn": {"turn": "whoosh", "show": "pop"},
     "pixel": {"hit": "thud", "pickup": "ding", "clear": "whoosh"},
     "page": {"item": "swoosh"},
+    "drop": {"item": "drop", "sweep": "thud"},
 }
 WIPES, WIPE_S = ("iris", "pixel-dissolve", "diamond-wipe", "blinds"), 0.9      # "transition" values; seconds a transition lasts
 clean = lambda w: re.sub(r"[^\w'-]", "", w).lower()
@@ -261,6 +262,10 @@ def main():
     if three:
         (out / "assets" / "vendor").mkdir(parents=True, exist_ok=True)
         shutil.copy(KIT / "vendor" / "three.iife.min.js", out / "assets" / "vendor" / "three.iife.min.js")
+    r3f = any("window.R3FDrop" in (KIT / "scenes" / f"{s['type']}.html").read_text(encoding="utf-8") for s in scenes)
+    if r3f:                                            # the React physics bundle (kit/vendor) travels only with a reel that uses it
+        (out / "assets" / "vendor").mkdir(parents=True, exist_ok=True)
+        shutil.copy(KIT / "vendor" / "r3f-drop.iife.min.js", out / "assets" / "vendor" / "r3f-drop.iife.min.js")
     if (reel / "assets").is_dir():                     # a reel's own pictures (real screenshots for the page scene) travel with it
         (out / "assets" / "shots").mkdir(parents=True, exist_ok=True)
         for f in sorted((reel / "assets").iterdir()):
@@ -372,7 +377,8 @@ def main():
     audio_block = "\n".join(vo_tag + sfx_html)
     hosts_html = "\n".join(hosts)
     looks_tag = (('\n    <script src="assets/looks.js"></script>' if looks else "") + ('\n    <script src="assets/vendor/three.iife.min.js"></script>' if three else "")
-                 + ('\n    <script src="assets/vendor/pixelfx.iife.min.js"></script>' if pixel else ""))
+                 + ('\n    <script src="assets/vendor/pixelfx.iife.min.js"></script>' if pixel else "")
+                 + ('\n    <script src="assets/vendor/r3f-drop.iife.min.js"></script>' if r3f else ""))
     (out / "index.html").write_text(f"""<!doctype html>
 <html lang="en">
   <head>

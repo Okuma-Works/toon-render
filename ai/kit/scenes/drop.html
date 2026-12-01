@@ -1,0 +1,31 @@
+<template>
+  <!-- physics that makes the point: slabs fall onto a floor one by one, each landing on its cue with its word on top,
+       and pile up; on "sweep" one ultramarine plate comes down on the pile and settles on top. Drawn in 3D with
+       depth of field, bloom and a vignette (React Three Fiber, @react-three/rapier, @react-three/postprocessing;
+       kit/vendor/r3f-drop.iife.min.js). items: up to 8 slabs [{label (one or two short words), cue}]. sweep: the
+       cue the plate lands on (optional). text: plate (the word on the plate).
+       The simulation is run once at setup, from a fresh world, in fixed 1/60 s steps, and recorded; a frame only
+       reads the recording, so any frame can be drawn on its own. Setup is asynchronous (the physics engine loads
+       first): the render waits for it through window.__hf.buildReady. -->
+  <style>
+    @font-face { font-family: "Host Grotesk"; src: url("assets/fonts/host-grotesk.woff2") format("woff2"); font-weight: 400 700; }
+    #root { position: absolute; inset: 0; background: #0B0C0F; overflow: hidden; }
+    #__ID__-gl, #__ID__-svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  </style>
+  <div id="root" data-composition-id="__ID__" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <canvas id="__ID__-gl" width="1080" height="1920" data-layout-ignore></canvas>
+    <svg id="__ID__-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg" data-layout-ignore></svg>
+  </div>
+  <script>
+    (function () {
+      const P = __PROPS__, I = window.Ink, svg = document.getElementById("__ID__-svg");
+      const inst = window.R3FDrop.mount(document.getElementById("__ID__-gl"),
+        { dur: P.dur, items: (P.items || []).map((it) => ({ label: it.label, at: it.at })), sweep: P.sweep ?? null, text: P.text || {} });
+      // the render holds its first frame until the simulation is recorded
+      window.__hf = window.__hf || {};
+      window.__hf.buildReady = window.__hf.buildReady || {};
+      window.__hf.buildReady["__ID__"] = inst.ready;
+      I.scene("__ID__", P.dur, (t) => { inst.draw(t); svg.innerHTML = I.grain(t, "__ID__-grain"); });
+    })();
+  </script>
+</template>
