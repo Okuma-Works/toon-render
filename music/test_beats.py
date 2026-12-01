@@ -98,7 +98,7 @@ def test_the_filter_graph_ducks_under_a_voice_and_never_under_a_music_led_reel()
     lead = M.filters({"offset": 1.277, "mode": "lead"}, 30.0, True)
     alone = M.filters({"offset": 1.277, "mode": "lead"}, 30.0, False)
     assert "sidechaincompress" in under and "atrim=0.300:30.300" in under and "volume=0.35" in under
-    assert "sidechaincompress" not in lead and "volume=1.0" in lead and "atrim=1.277:31.277" in lead
+    assert "sidechaincompress" not in lead and "volume=1.8,alimiter" in lead and "alimiter" not in under and "atrim=1.277:31.277" in lead
     assert "[0:a]" not in alone and alone.endswith("[out]")
 
 

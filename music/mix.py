@@ -20,7 +20,8 @@ sys.path.insert(0, str(ROOT))     # the scripts run with -P, which leaves the sc
 import beats as B                 # noqa: E402
 
 BED_VOLUME = 0.35                 # measured: bed ~ -34 LUFS against a -19 LUFS voice, ~13 dB under while she talks
-LEAD_VOLUME = 1.0                 # a music-led reel: the bed as it is (-18 LUFS); the loudness gate sets the post to -14
+LEAD_VOLUME = 1.8                 # a music-led reel: the bed up 5 dB with its peaks held at -3 dB, so the loudness gate
+LEAD_LIMIT = 0.708                # has little left to add and the post stays under -1 dBTP (first sample, unlimited: -0.4)
 
 
 def plan(reel, rid, kind, dur):
@@ -56,6 +57,7 @@ def filters(p, dur, audio):
     off, lead = float(p.get("offset", 0.0)), p.get("mode") == "lead"
     bed = (f"[1:a]aloop=loop=-1:size=2e9,atrim={off:.3f}:{off + dur:.3f},asetpts=PTS-STARTPTS,"
            f"volume={LEAD_VOLUME if lead else BED_VOLUME},"
+           + (f"alimiter=limit={LEAD_LIMIT}:attack=5:release=80:level=false," if lead else "") +
            f"afade=t=in:d={0.05 if lead else 0.6},afade=t=out:st={max(0, dur - 1.8):.2f}:d=1.8")
     if not audio:                                    # a music-led reel with no effects: the bed is the whole track
         return bed + "[out]"

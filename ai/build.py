@@ -298,6 +298,7 @@ def main():
                               for w in W.words if t0 <= w["s"] < t1]
             props["accent"] = spec.get("accent", [])
             typed.append((t0, t1))
+            cue_times.extend(round(w["s"], 3) for w in W.words if t0 <= w["s"] < t1)   # each landing is an event (pace gate)
         if typ == "cta":
             tpl = tpl.replace("__CTA_HTML__", cta_html(s.get("text", {})))
             cta_start = t0
