@@ -57,6 +57,7 @@
       const tl = gsap.timeline({ paused: true });
       tl.to(clock, { t: DUR, duration: DUR, ease: "none", onUpdate: () => draw(clock.t) }, 0);
       tl.fromTo("#cta-head span", { y: 90, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "back.out(1.6)", stagger: 0.035 }, 0.05);
+      tl.fromTo("#cta-kw", { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.01 }, HIT - 0.05);   // not on screen as a speck before it is struck
       tl.fromTo("#cta-kw", { scale: 0.05, rotation: 8 }, { scale: 1, rotation: 0, duration: 0.7, ease: "elastic.out(1, 0.55)" }, HIT - 0.05);
       tl.fromTo("#cta-sweep", { x: -160, skewX: -20 }, { x: 760, skewX: -20, duration: 0.8, ease: "power2.inOut" }, HIT + 0.15);
       tl.fromTo(".cta-sub", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power4.out", stagger: 0.12 }, HIT + 0.55);

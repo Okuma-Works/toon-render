@@ -198,6 +198,39 @@
    "engine": "React Three Fiber + @react-three/rapier + @react-three/postprocessing (kit/vendor/r3f-drop.iife.min.js); the simulation is recorded at setup"
   },
   {
+   "type": "clip",
+   "name": "Rendered clip",
+   "shows": "A clip rendered ahead of time, full frame: a 3D set piece made in Blender (the three Okuma plates stacking themselves while the camera circles is the first), with one optional line of type.",
+   "not_for": "Anything that must follow the script's words (the clip's timing is fixed when it is rendered), a clip shorter than the scene, footage of a client or a person.",
+   "cues": [
+    "label"
+   ],
+   "text": [
+    "clip",
+    "label"
+   ],
+   "opens": true,
+   "added": "2026-12-01",
+   "status": "proposed",
+   "engine": "Blender 5.2 (EEVEE) from a script, blender/plates.py; rendered on the PC, not on the runner"
+  },
+  {
+   "type": "painted",
+   "name": "Hand-painted story",
+   "shows": "A story painted in watercolour and brush ink on paper, boiling like a painted film: night, the owner asleep at his desk, a message lights his phone; a brush wipe; morning, he reads it too late.",
+   "not_for": "Any other story (this scene plays the one in kit/painted/story.js; a new story is a new file), on-screen words inside the painting, a scene shorter than 7 s, more than one painted scene in a reel (it is the slowest scene to render).",
+   "cues": [
+    "ping",
+    "morning",
+    "reply"
+   ],
+   "text": [],
+   "opens": true,
+   "added": "2026-12-02",
+   "status": "proposed",
+   "engine": "p5.js 2.3.3 + p5.brush 2.2.3, driven by kit/painted/ (engine adapted from ClaudeAnimationBase, MIT; character and story ours)"
+  },
+  {
    "type": "zero",
    "name": "$0 invoice",
    "shows": "You pay nothing until you've seen it: an invoice drops in, its total becomes $0, 'Due now' is struck out and the real terms appear.",

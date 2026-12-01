@@ -22,7 +22,7 @@ render.json:
 A cue is {"line": i} (the line's first word), {"line": i, "word": "w"} (the first word in line i that starts with
 "w", "n": 2 for the second), {"line": i, "end": true} (the line's last word ends); "offset" adds seconds.
 
-Scene types (kit/scenes/<type>.html): pile, night, call, clock, stack, zero, type, look, turn, pixel, page, drop, cta. Each scene's comment says its cues.
+Scene types (kit/scenes/<type>.html): pile, night, call, clock, stack, zero, type, look, turn, pixel, page, drop, clip, painted, cta. Each scene's comment says its cues.
 
 Sound effects (kit/sfx/, CC0, see CREDITS.md): click, tick, pop, drop, whoosh, swoosh, thud, ding. Each one plays as
 an <audio> clip at its cue time, about 12 LU under the voice (volumes in kit/sfx/sfx.json). The natural hits get one by default (SFX_DEFAULTS below: a
@@ -77,6 +77,8 @@ SFX_DEFAULTS = {                                     # scene type -> cue name ->
     "pixel": {"hit": "thud", "pickup": "ding", "clear": "whoosh"},
     "page": {"item": "swoosh"},
     "drop": {"item": "drop", "sweep": "thud"},
+    "clip": {"label": "pop"},
+    "painted": {"ping": "ding", "morning": "swoosh", "reply": "pop"},
 }
 WIPES, WIPE_S = ("iris", "pixel-dissolve", "diamond-wipe", "blinds"), 0.9      # "transition" values; seconds a transition lasts
 clean = lambda w: re.sub(r"[^\w'-]", "", w).lower()
@@ -266,10 +268,18 @@ def main():
     if r3f:                                            # the React physics bundle (kit/vendor) travels only with a reel that uses it
         (out / "assets" / "vendor").mkdir(parents=True, exist_ok=True)
         shutil.copy(KIT / "vendor" / "r3f-drop.iife.min.js", out / "assets" / "vendor" / "r3f-drop.iife.min.js")
+    if any("assets/painted/" in (KIT / "scenes" / f"{s['type']}.html").read_text(encoding="utf-8") for s in scenes):
+        # the painting engine (kit/painted) and the two libraries it runs on travel only with a reel that uses them
+        (out / "assets" / "vendor").mkdir(parents=True, exist_ok=True)
+        (out / "assets" / "painted").mkdir(parents=True, exist_ok=True)
+        for f in ("p5.min.js", "p5.brush.js"):
+            shutil.copy(KIT / "vendor" / f, out / "assets" / "vendor" / f)
+        for f in sorted((KIT / "painted").iterdir()):
+            shutil.copy(f, out / "assets" / "painted" / f.name)
     if (reel / "assets").is_dir():                     # a reel's own pictures (real screenshots for the page scene) travel with it
         (out / "assets" / "shots").mkdir(parents=True, exist_ok=True)
         for f in sorted((reel / "assets").iterdir()):
-            if f.suffix.lower() in (".png", ".jpg", ".jpeg", ".webp"):
+            if f.suffix.lower() in (".png", ".jpg", ".jpeg", ".webp", ".mp4"):
                 shutil.copy(f, out / "assets" / "shots" / f.name)
     wipe = spec.get("transition") if spec.get("transition") in WIPES else None
     pixel = bool(wipe) or any("window.PixelFX" in (KIT / "scenes" / f"{s['type']}.html").read_text(encoding="utf-8") for s in scenes)
@@ -334,6 +344,13 @@ def main():
             props["accent"] = spec.get("accent", [])
             typed.append((t0, t1))
             cue_times.extend(round(w["s"], 3) for w in W.words if t0 <= w["s"] < t1)   # each landing is an event (pace gate)
+        if "P.t0" in tpl:                            # a scene that listens to the film's own clock needs to know when it starts
+            props["t0"] = round(t0, 3)
+        if "__CLIP__" in tpl:                         # a rendered clip: its file and length are written into the page, as HyperFrames needs
+            clip = re.sub(r"[^\w.-]", "", str(s.get("text", {}).get("clip", "")))
+            if not (reel / "assets" / clip).is_file():
+                sys.exit(f"scene {sid}: clip {clip!r} is not in reels/{reel.name}/assets/")
+            tpl = tpl.replace("__CLIP_DUR__", str(round(t1 - t0, 3))).replace("__CLIP__", clip)
         if typ == "cta":
             tpl = tpl.replace("__CTA_HTML__", cta_html(s.get("text", {})))
             cta_start = t0

@@ -1,0 +1,17 @@
+{
+ "bed": "ai/screen-saver.mp3",
+ "first_beat": 0,
+ "lines": [
+  {
+   "text": "We make it first.",
+   "rest": 3
+  },
+  {
+   "text": "Nothing is due until you've seen it.",
+   "rest": 1
+  },
+  {
+   "text": "Comment FIRST for yours."
+  }
+ ]
+}

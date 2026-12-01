@@ -1,0 +1,67 @@
+{
+ "format": "beat",
+ "bed": "ai/screen-saver.mp3",
+ "accent": [
+  "first",
+  "nothing"
+ ],
+ "hold": 2.6,
+ "scenes": [
+  {
+   "type": "clip",
+   "start": {
+    "line": 0
+   },
+   "cues": {
+    "label": {
+     "line": 0,
+     "word": "first"
+    }
+   },
+   "text": {
+    "clip": "plates.mp4",
+    "label": "A first version, in 48 hours"
+   }
+  },
+  {
+   "type": "zero",
+   "start": {
+    "line": 1
+   },
+   "cues": {
+    "nothing": {
+     "line": 1,
+     "word": "nothing"
+    },
+    "until": {
+     "line": 1,
+     "word": "until"
+    },
+    "seen": {
+     "line": 1,
+     "word": "seen"
+    }
+   }
+  },
+  {
+   "type": "cta",
+   "start": {
+    "line": 2
+   },
+   "cues": {
+    "hit": {
+     "line": 2,
+     "word": "first"
+    }
+   },
+   "text": {
+    "keyword": "FIRST",
+    "head": "Comment",
+    "sub": [
+     "We'll make the first version",
+     "of your homepage. Free, in 48 hours."
+    ]
+   }
+  }
+ ]
+}

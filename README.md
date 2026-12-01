@@ -56,6 +56,17 @@ render.json, a pixel transition closed on every cut). `ai/kit/vendor/README.md` 
 it was built. Scenes Matteo has not seen in a reel carry `"status": "proposed"` in the catalogue and are left out
 of the list a producer plans from.
 
+Three more scenes, all proposed: `page` (a camera over a real screenshot), `drop` (physics: React Three Fiber and
+rapier, recorded at setup so every frame can be drawn on its own) and `painted` (a hand-painted story: p5.js and
+p5.brush, driven by the engine in `ai/kit/painted/`, which lives in a page of its own inside the scene; the render
+waits for each painted frame).
+
+## Blender set pieces (`blender/`, the `clip` scene)
+
+A set piece is a Blender Python script that builds its scene from nothing and renders frames with nobody at the
+desk (`blender/plates.py`); the encoded clip goes into a reel's own `assets/` folder and plays through the `clip`
+scene. Rendered on the PC, never on the runner. `blender/README.md` has the commands and the rules (preview first).
+
 ## Research (`research/`)
 
 - `research/count_collections.py --lab <a brand's lab folder>`: counts what people publish in public collections of

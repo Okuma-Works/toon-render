@@ -1,0 +1,33 @@
+{
+ "bed": "ai/from-page-to-practice.mp3",
+ "first_beat": 0,
+ "lines": [
+  {
+   "text": "Eleven at night. One new message.",
+   "rest": 2
+  },
+  {
+   "text": "Nobody saw it until morning.",
+   "rest": 1
+  },
+  {
+   "text": "By then, they had asked someone else.",
+   "rest": 2
+  },
+  {
+   "text": "On our site, the assistant picks up.",
+   "rest": 1
+  },
+  {
+   "text": "It asks, and reads it back.",
+   "rest": 1
+  },
+  {
+   "text": "Nothing to pay until you've seen yours.",
+   "rest": 1
+  },
+  {
+   "text": "Comment FIRST, and we'll make yours."
+  }
+ ]
+}

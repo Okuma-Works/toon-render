@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<!-- The painted stage: one page that paints a frame for any time. The reel's `painted` scene loads it in a frame of
+     its own and asks it for each frame (paintFrame). What to play is in the address after the #, as JSON:
+     {dur, bpm, cues: {ping, morning, reply}, wet (false = no watercolour fill), hook (the name of a function on the
+     page that holds this one: called with this window once the engine can paint), t (paint this time at once: for a
+     look by hand)}. -->
+<style>
+  html, body { margin: 0; background: #F3EBDC; overflow: hidden; }
+  #out { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  .p5Canvas { display: none !important; }
+</style>
+<script>
+  const Q = (() => { try { return JSON.parse(decodeURIComponent(location.hash.slice(1)) || "{}"); } catch (e) { return {}; } })();
+  const PROJECT = { duration: Q.dur || 9, bpm: Q.bpm || 120, offset: 0, w: 1080, h: 1920 };
+  window.STORY = Q;
+  window.onStageReady = () => { try { if (Q.hook && parent !== window && parent[Q.hook]) parent[Q.hook](window); } catch (e) {} };
+</script>
+<script>
+  // The brush library now and then sets a value on a shader that is not the one in use. The browser ignores such a
+  // call and writes a warning for each; a strict render check counts warnings. So the call is dropped here, before
+  // the browser sees it: the picture is the same, the log is clean. Nothing else about WebGL is touched.
+  (function () {
+    for (const C of [window.WebGL2RenderingContext, window.WebGLRenderingContext]) {
+      if (!C) continue;
+      const P = C.prototype, owner = new WeakMap(), using = new WeakMap();
+      const get = P.getUniformLocation, use = P.useProgram;
+      P.getUniformLocation = function (prog, name) { const l = get.call(this, prog, name); if (l) owner.set(l, prog); return l; };
+      P.useProgram = function (prog) { using.set(this, prog); return use.call(this, prog); };
+      for (const k of Object.getOwnPropertyNames(P)) {
+        if (!/^uniform(Matrix)?[1-4]/.test(k) || typeof P[k] !== "function") continue;
+        const f = P[k];
+        P[k] = function (loc, ...rest) { if (loc && owner.has(loc) && owner.get(loc) !== using.get(this)) return; return f.call(this, loc, ...rest); };
+      }
+    }
+  })();
+</script>
+<script src="../vendor/p5.min.js"></script>
+<script src="../vendor/p5.brush.js"></script>
+</head>
+<body>
+<canvas id="out" width="1080" height="1920"></canvas>
+<script src="core.js"></script>
+<script src="timeline.js"></script>
+<script src="owner.js"></script>
+<script src="story.js"></script>
+<script>
+  if (Q.t != null) { const go = () => (window.ready ? window.paintFrame(Q.t).then(() => { document.title = "painted " + Math.round(window.lastPaintMs) + " ms"; }) : setTimeout(go, 50)); go(); }
+</script>
+</body>
+</html>
