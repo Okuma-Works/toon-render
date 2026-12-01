@@ -1,0 +1,29 @@
+{
+ "bed": "ai/funshine.mp3",
+ "first_beat": 0,
+ "lines": [
+  {
+   "text": "Level one: Monday.",
+   "rest": 1
+  },
+  {
+   "text": "A customer writes. Nobody answers.",
+   "rest": 1
+  },
+  {
+   "text": "Pick up version one.",
+   "rest": 2
+  },
+  {
+   "text": "Level cleared.",
+   "rest": 2
+  },
+  {
+   "text": "And you pay nothing until you've seen it.",
+   "rest": 1
+  },
+  {
+   "text": "Comment FIRST, and we'll make yours."
+  }
+ ]
+}

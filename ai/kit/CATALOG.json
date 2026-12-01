@@ -144,6 +144,27 @@
    "status": "proposed"
   },
   {
+   "type": "pixel",
+   "name": "Pixel story",
+   "shows": "A business problem told as a small game in pixel art: a little figure at night takes a hit (a red tag names it), walks to a star and picks it up (a gold tag names it), and the level is cleared in a pillar of light with a few words dropping in.",
+   "not_for": "Anything that must look exact or serious (a price, a contract), more than one problem, a tag longer than 9 letters, a reel whose other scenes are busy: the pixel story wants calm neighbours.",
+   "cues": [
+    "hit",
+    "pickup",
+    "clear"
+   ],
+   "text": [
+    "hit",
+    "pickup",
+    "clear",
+    "level"
+   ],
+   "opens": true,
+   "added": "2026-12-01",
+   "status": "proposed",
+   "engine": "pixelfx 0.3.1 (kit/vendor), 135 x 240 pixels enlarged eight times"
+  },
+  {
    "type": "zero",
    "name": "$0 invoice",
    "shows": "You pay nothing until you've seen it: an invoice drops in, its total becomes $0, 'Due now' is struck out and the real terms appear.",

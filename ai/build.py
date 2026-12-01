@@ -22,7 +22,7 @@ render.json:
 A cue is {"line": i} (the line's first word), {"line": i, "word": "w"} (the first word in line i that starts with
 "w", "n": 2 for the second), {"line": i, "end": true} (the line's last word ends); "offset" adds seconds.
 
-Scene types (kit/scenes/<type>.html): pile, night, call, clock, stack, zero, type, look, turn, cta. Each scene's comment says its cues.
+Scene types (kit/scenes/<type>.html): pile, night, call, clock, stack, zero, type, look, turn, pixel, cta. Each scene's comment says its cues.
 
 Sound effects (kit/sfx/, CC0, see CREDITS.md): click, tick, pop, drop, whoosh, swoosh, thud, ding. Each one plays as
 an <audio> clip at its cue time, about 12 LU under the voice (volumes in kit/sfx/sfx.json). The natural hits get one by default (SFX_DEFAULTS below: a
@@ -40,6 +40,9 @@ music/mix.py would pick for its id, or "bed": "ai/<file>.mp3" (a file in music/l
   on screen moves. The choice goes to hf/music.json, which mix.py follows.
 - "beat": "grid": a scene start within 0.12 s of a beat moves onto it, and a cue within 0.12 s of a beat or the
   half-beat between two moves onto that (never to before its own scene starts). The captions stay on the spoken words.
+- "transition": "iris" | "pixel-dissolve" | "diamond-wipe" | "blinds" lays a pixel-art screen transition over every
+  cut but the one into the comment card (kit/overlays/wipe.html, pixelfx): closed exactly on the cut, 0.9 s in all.
+  Leave it out for hard cuts, which is what every reel had before.
 - "format": "beat" (music-led, no voice): there is no vo.mp3. reels/<id>/beat.json is the script, and
   `python -P music/beats.py words reels/<id>` writes vo.words.json with every word on a beat of the bed, so each cut
   and cue is on the grid by construction. The bed plays at full level. Use the `type` scene for lines that stand as
@@ -71,7 +74,9 @@ SFX_DEFAULTS = {                                     # scene type -> cue name ->
     "cta": {"hit": "thud"},
     "look": {"in": "pop"},
     "turn": {"turn": "whoosh", "show": "pop"},
+    "pixel": {"hit": "thud", "pickup": "ding", "clear": "whoosh"},
 }
+WIPES, WIPE_S = ("iris", "pixel-dissolve", "diamond-wipe", "blinds"), 0.9      # "transition" values; seconds a transition lasts
 clean = lambda w: re.sub(r"[^\w'-]", "", w).lower()
 
 
@@ -243,9 +248,11 @@ def main():
     at = lambda c: Tc(W.cue(c))                         # a cue's time; set again for every scene below
     out = reel / "hf"
     if out.exists():
-        shutil.rmtree(out)
-    (out / "compositions").mkdir(parents=True)
-    (out / "assets" / "fonts").mkdir(parents=True)
+        # On Windows a HyperFrames check leaves a helper holding this folder for five minutes: its contents can go,
+        # the folder itself cannot. Emptying it is all a rebuild needs.
+        shutil.rmtree(out, ignore_errors=True)
+    (out / "compositions").mkdir(parents=True, exist_ok=True)
+    (out / "assets" / "fonts").mkdir(parents=True, exist_ok=True)
     shutil.copy(KIT / "ink.js", out / "assets" / "ink.js")
     shutil.copy(KIT / "fonts" / "host-grotesk.woff2", out / "assets" / "fonts" / "host-grotesk.woff2")
     # three.js (kit/vendor, MIT) travels only with a reel whose scenes draw in 3D: a scene file that says window.THREE
@@ -253,6 +260,11 @@ def main():
     if three:
         (out / "assets" / "vendor").mkdir(parents=True, exist_ok=True)
         shutil.copy(KIT / "vendor" / "three.iife.min.js", out / "assets" / "vendor" / "three.iife.min.js")
+    wipe = spec.get("transition") if spec.get("transition") in WIPES else None
+    pixel = bool(wipe) or any("window.PixelFX" in (KIT / "scenes" / f"{s['type']}.html").read_text(encoding="utf-8") for s in scenes)
+    if pixel:                                          # pixelfx (kit/vendor, MIT) travels only with a reel that draws in pixels
+        (out / "assets" / "vendor").mkdir(parents=True, exist_ok=True)
+        shutil.copy(KIT / "vendor" / "pixelfx.iife.min.js", out / "assets" / "vendor" / "pixelfx.iife.min.js")
     looks = any(s.get("type") == "look" for s in scenes)   # the look library and its two faces travel only with a reel that uses them
     if looks:
         shutil.copy(KIT / "looks.js", out / "assets" / "looks.js")
@@ -321,6 +333,15 @@ def main():
                      f'data-width="1080" data-height="1920" style="z-index:1"></div>')
         print(f"  {sid:8} {t0:6.2f} - {t1:6.2f}")
 
+    if wipe:                                           # one transition over each cut, closed on the cut itself
+        tpl = (KIT / "overlays" / "wipe.html").read_text(encoding="utf-8")
+        for n, cut in enumerate(t for i, t in enumerate(starts) if i and scenes[i]["type"] != "cta"):
+            wid, t0w = f"wipe{n + 1}", round(max(0.0, cut - WIPE_S / 2), 3)
+            (out / "compositions" / f"{wid}.html").write_text(
+                tpl.replace("__PROPS__", json.dumps({"dur": WIPE_S, "kind": wipe, "seed": n + 1})).replace("__ID__", wid), encoding="utf-8")
+            hosts.append(f'      <div id="{wid}" data-composition-id="{wid}" data-composition-src="compositions/{wid}.html" class="clip"\n'
+                         f'        data-start="{t0w}" data-duration="{WIPE_S}" data-track-index="3" data-track-kind="graphics" '
+                         f'data-width="1080" data-height="1920" style="z-index:4"></div>')
     until = cta_start if cta_start is not None else total
     spoken = [w for w in W.words if not any(a <= w["s"] < b for a, b in typed)] if spec.get("captions", True) else []
     cap, n = captions_html(spoken, {a.lower() for a in spec.get("accent", [])}, until, stops=[a for a, _ in typed])
@@ -344,7 +365,8 @@ def main():
     vo_tag = [] if lead else ['      <audio id="vo" class="clip" src="assets/vo.mp3" data-start="0" data-track-index="5" data-volume="1"></audio>']
     audio_block = "\n".join(vo_tag + sfx_html)
     hosts_html = "\n".join(hosts)
-    looks_tag = ('\n    <script src="assets/looks.js"></script>' if looks else "") + ('\n    <script src="assets/vendor/three.iife.min.js"></script>' if three else "")
+    looks_tag = (('\n    <script src="assets/looks.js"></script>' if looks else "") + ('\n    <script src="assets/vendor/three.iife.min.js"></script>' if three else "")
+                 + ('\n    <script src="assets/vendor/pixelfx.iife.min.js"></script>' if pixel else ""))
     (out / "index.html").write_text(f"""<!doctype html>
 <html lang="en">
   <head>
