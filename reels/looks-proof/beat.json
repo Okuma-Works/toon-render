@@ -1,0 +1,58 @@
+{
+ "bed": "ai/motions.mp3",
+ "first_beat": 0,
+ "lines": [
+  {
+   "text": "look 1 house proof",
+   "rest": 1
+  },
+  {
+   "text": "look 2 ledger proof",
+   "rest": 1
+  },
+  {
+   "text": "look 3 window proof",
+   "rest": 1
+  },
+  {
+   "text": "look 4 notes proof",
+   "rest": 1
+  },
+  {
+   "text": "look 5 receipt proof",
+   "rest": 1
+  },
+  {
+   "text": "look 6 blueprint proof",
+   "rest": 1
+  },
+  {
+   "text": "look 7 chalk proof",
+   "rest": 1
+  },
+  {
+   "text": "look 8 paper proof",
+   "rest": 1
+  },
+  {
+   "text": "look 9 stamp proof",
+   "rest": 1
+  },
+  {
+   "text": "look 10 thread proof",
+   "rest": 1
+  },
+  {
+   "text": "look 11 map proof",
+   "rest": 1
+  },
+  {
+   "text": "look 12 calendar proof",
+   "rest": 1
+  },
+  {
+   "text": "look 13 board proof",
+   "rest": 1
+  }
+ ]
+}

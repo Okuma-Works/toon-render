@@ -36,6 +36,17 @@ Motion-graphics reels in the same brand, rendered with HyperFrames (HTML to vide
 - `gates/render_gates.py` reports the voice's pace (words a second while talking, longest pause) and how many cuts
   sit on a beat. Tests: `python -P music/test_beats.py`.
 
+## Looks (`ai/kit/looks.js`, the `look` scene)
+
+Thirteen materials a statement can be told in, each drawn in code: the house ground, ledger paper, a shop window at
+dusk, a wall of sticky notes, a receipt printing, a blueprint, a chalk menu, a cut-paper stage, rubber stamps on
+kraft, a message thread, a hand-drawn town map, a desk calendar, a letter-board sign. In render.json:
+`{"type": "look", "start": ..., "cues": {"in": ...}, "text": {"look": "ledger", "kicker": "...", "head": ["...", "..."], "sub": "..."}}`.
+The accent colour is a parameter (`text.accent`), so another brand passes its own. Two more typefaces travel with a
+reel that uses a look: IBM Plex Mono and Caveat (SIL Open Font Licence, texts in `ai/kit/fonts/`).
+`reels/looks-proof` renders every look once. How to direct with them: the `film-looks` skill in the content repo
+(written from our own material; `PROVENANCE.md` there).
+
 ## Research (`research/`)
 
 - `research/count_collections.py --lab <a brand's lab folder>`: counts what people publish in public collections of
