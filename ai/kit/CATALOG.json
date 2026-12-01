@@ -165,6 +165,21 @@
    "engine": "pixelfx 0.3.1 (kit/vendor), 135 x 240 pixels enlarged eight times"
   },
   {
+   "type": "page",
+   "name": "Camera over a real page",
+   "shows": "A real full-page screenshot seen through a window: the camera glides from one part of the page to the next, tilting as it goes, and draws a box round the thing it has come for (a button, a price, a line).",
+   "not_for": "A mock-up or a drawn page (the capture must be real), a page with anybody's personal data on it, more than five stops, text too small to read at the zoom chosen.",
+   "items": "the camera's stops: cx, cy, zoom, rotX, rotY, rotZ, box [x, y, w, h]; each has its own cue",
+   "text": [
+    "img",
+    "pageW"
+   ],
+   "opens": true,
+   "added": "2026-12-01",
+   "status": "proposed",
+   "engine": "CSS 3D in the page itself; adapted from video-shotcraft's PageCam (Apache-2.0)"
+  },
+  {
    "type": "zero",
    "name": "$0 invoice",
    "shows": "You pay nothing until you've seen it: an invoice drops in, its total becomes $0, 'Due now' is struck out and the real terms appear.",

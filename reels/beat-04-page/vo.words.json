@@ -1,0 +1,310 @@
+{
+ "duration": 23.479,
+ "lines": [
+  {
+   "voice": "type",
+   "text": "This is the whole start.",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "Press that. The AI answers at once.",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "Then a plan lands, one page.",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "In 48 hours: a first version.",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "And you pay nothing until you've seen it.",
+   "beat": true
+  },
+  {
+   "voice": "type",
+   "text": "Comment FIRST, and we'll make yours.",
+   "beat": true
+  }
+ ],
+ "words": [
+  {
+   "w": "This",
+   "s": 0.0,
+   "e": 0.491,
+   "line": 0,
+   "voice": "type"
+  },
+  {
+   "w": "is",
+   "s": 0.511,
+   "e": 0.979,
+   "line": 0,
+   "voice": "type"
+  },
+  {
+   "w": "the",
+   "s": 0.999,
+   "e": 1.489,
+   "line": 0,
+   "voice": "type"
+  },
+  {
+   "w": "whole",
+   "s": 1.509,
+   "e": 2.0,
+   "line": 0,
+   "voice": "type"
+  },
+  {
+   "w": "start.",
+   "s": 2.02,
+   "e": 2.488,
+   "line": 0,
+   "voice": "type"
+  },
+  {
+   "w": "Press",
+   "s": 3.506,
+   "e": 3.997,
+   "line": 1,
+   "voice": "type"
+  },
+  {
+   "w": "that.",
+   "s": 4.017,
+   "e": 4.485,
+   "line": 1,
+   "voice": "type"
+  },
+  {
+   "w": "The",
+   "s": 4.505,
+   "e": 4.996,
+   "line": 1,
+   "voice": "type"
+  },
+  {
+   "w": "AI",
+   "s": 5.016,
+   "e": 5.483,
+   "line": 1,
+   "voice": "type"
+  },
+  {
+   "w": "answers",
+   "s": 5.503,
+   "e": 5.994,
+   "line": 1,
+   "voice": "type"
+  },
+  {
+   "w": "at",
+   "s": 6.014,
+   "e": 6.482,
+   "line": 1,
+   "voice": "type"
+  },
+  {
+   "w": "once.",
+   "s": 6.502,
+   "e": 6.993,
+   "line": 1,
+   "voice": "type"
+  },
+  {
+   "w": "Then",
+   "s": 8.011,
+   "e": 8.479,
+   "line": 2,
+   "voice": "type"
+  },
+  {
+   "w": "a",
+   "s": 8.499,
+   "e": 8.989,
+   "line": 2,
+   "voice": "type"
+  },
+  {
+   "w": "plan",
+   "s": 9.009,
+   "e": 9.477,
+   "line": 2,
+   "voice": "type"
+  },
+  {
+   "w": "lands,",
+   "s": 9.497,
+   "e": 9.988,
+   "line": 2,
+   "voice": "type"
+  },
+  {
+   "w": "one",
+   "s": 10.008,
+   "e": 10.499,
+   "line": 2,
+   "voice": "type"
+  },
+  {
+   "w": "page.",
+   "s": 10.519,
+   "e": 10.986,
+   "line": 2,
+   "voice": "type"
+  },
+  {
+   "w": "In",
+   "s": 12.005,
+   "e": 12.496,
+   "line": 3,
+   "voice": "type"
+  },
+  {
+   "w": "48",
+   "s": 12.516,
+   "e": 12.983,
+   "line": 3,
+   "voice": "type"
+  },
+  {
+   "w": "hours:",
+   "s": 13.003,
+   "e": 13.494,
+   "line": 3,
+   "voice": "type"
+  },
+  {
+   "w": "a",
+   "s": 13.514,
+   "e": 13.982,
+   "line": 3,
+   "voice": "type"
+  },
+  {
+   "w": "first",
+   "s": 14.002,
+   "e": 14.493,
+   "line": 3,
+   "voice": "type"
+  },
+  {
+   "w": "version.",
+   "s": 14.513,
+   "e": 14.98,
+   "line": 3,
+   "voice": "type"
+  },
+  {
+   "w": "And",
+   "s": 15.999,
+   "e": 16.49,
+   "line": 4,
+   "voice": "type"
+  },
+  {
+   "w": "you",
+   "s": 16.51,
+   "e": 17.0,
+   "line": 4,
+   "voice": "type"
+  },
+  {
+   "w": "pay",
+   "s": 17.02,
+   "e": 17.488,
+   "line": 4,
+   "voice": "type"
+  },
+  {
+   "w": "nothing",
+   "s": 17.508,
+   "e": 17.999,
+   "line": 4,
+   "voice": "type"
+  },
+  {
+   "w": "until",
+   "s": 18.019,
+   "e": 18.486,
+   "line": 4,
+   "voice": "type"
+  },
+  {
+   "w": "you've",
+   "s": 18.506,
+   "e": 18.997,
+   "line": 4,
+   "voice": "type"
+  },
+  {
+   "w": "seen",
+   "s": 19.017,
+   "e": 19.485,
+   "line": 4,
+   "voice": "type"
+  },
+  {
+   "w": "it.",
+   "s": 19.505,
+   "e": 19.996,
+   "line": 4,
+   "voice": "type"
+  },
+  {
+   "w": "Comment",
+   "s": 20.503,
+   "e": 20.994,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "FIRST,",
+   "s": 21.014,
+   "e": 21.482,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "and",
+   "s": 21.502,
+   "e": 21.993,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "we'll",
+   "s": 22.013,
+   "e": 22.48,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "make",
+   "s": 22.5,
+   "e": 22.991,
+   "line": 5,
+   "voice": "type"
+  },
+  {
+   "w": "yours.",
+   "s": 23.011,
+   "e": 23.479,
+   "line": 5,
+   "voice": "type"
+  }
+ ],
+ "beat": {
+  "bed": "ai/inspiration.mp3",
+  "bpm": 117.5,
+  "offset": 0.859,
+  "first_beat": 0,
+  "beats_used": 48
+ }
+}

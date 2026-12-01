@@ -1,0 +1,71 @@
+<template>
+  <!-- a camera over a real page: a full-page screenshot (never a mock-up) seen through a window, the camera gliding
+       from one part of the page to the next, tilting as it goes, and drawing a box round the thing it has come for.
+       text: img (a file in the reel's own assets/ folder: a real capture of our site or of a client's first version),
+       pageW (the page's width in CSS px, e.g. 390 for a phone capture taken at 2x).
+       items: the camera's stops, in order, each on its cue: {cue, cx, cy (the page point to centre, CSS px), zoom
+       (1 = one CSS px is one px of the window), rotX, rotY, rotZ (degrees; all 0 = flat), box: [x, y, w, h] (a page
+       region to outline when the camera arrives)}. The first stop is where the scene opens.
+       Adapted from video-shotcraft's PageCam (assets/lib/PageCam.tsx, Apache-2.0, (c) Vincent Wei; licence in
+       kit/vendor/shotcraft-LICENSE). Changes: rewritten without React or Remotion as one function of the time, a
+       portrait window instead of a 1920 x 1080 frame, stops on cue times instead of frame numbers, the box added,
+       the depth-of-field band left out. -->
+  <style>
+    #root { position: absolute; inset: 0; background: #0B0C0F; overflow: hidden; }
+    #__ID__-win { position: absolute; left: 70px; top: 130px; width: 940px; height: 1010px; overflow: hidden; border-radius: 30px;
+      background: #0B0C0F; box-shadow: 0 0 0 3px #2A2D36, 0 40px 80px rgba(0, 0, 0, 0.55); }
+    #__ID__-persp { position: absolute; inset: 0; perspective-origin: 470px 505px; }
+    #__ID__-page { position: absolute; left: 0; top: 0; transform-style: preserve-3d; }
+    #__ID__-page img { position: absolute; left: 0; top: 0; display: block; }
+    #__ID__-box { position: absolute; border: 3px solid #3B5BFF; border-radius: 10px; box-shadow: 0 0 0 2px rgba(59, 91, 255, 0.25); opacity: 0; }
+    #__ID__-svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; pointer-events: none; }
+  </style>
+  <div id="root" data-composition-id="__ID__" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div id="__ID__-win" data-layout-ignore>
+      <div id="__ID__-persp">
+        <div id="__ID__-page"><img id="__ID__-img" alt="" /><div id="__ID__-box"></div></div>
+      </div>
+    </div>
+    <svg id="__ID__-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg" data-layout-ignore></svg>
+  </div>
+  <script>
+    (function () {
+      const P = __PROPS__, T = P.text || {}, I = window.Ink;
+      const VW = 940, VH = 1010, PW = Number(T.pageW) || 390;
+      const page = document.getElementById("__ID__-page"), img = document.getElementById("__ID__-img"), box = document.getElementById("__ID__-box");
+      const persp = document.getElementById("__ID__-persp"), svg = document.getElementById("__ID__-svg");
+      img.src = "assets/shots/" + String(T.img || "").replace(/[^\w.-]/g, "");
+      img.style.width = PW + "px";
+      page.style.width = PW + "px";
+      const keys = (P.items || []).map((k, i) => ({ at: i === 0 ? 0 : k.at, cx: k.cx ?? PW / 2, cy: k.cy ?? 300, zoom: k.zoom ?? VW / PW,
+        rotX: k.rotX || 0, rotY: k.rotY || 0, rotZ: k.rotZ || 0, box: Array.isArray(k.box) && k.box.length === 4 ? k.box : null })).sort((a, b) => a.at - b.at);
+      if (!keys.length) keys.push({ at: 0, cx: PW / 2, cy: 300, zoom: VW / PW, rotX: 0, rotY: 0, rotZ: 0, box: null });
+      const MOVE = 0.7;                                          // seconds a glide takes; it ends on the cue, so the arrival is on the word
+      // cubic-bezier(0.33, 0, 0.15, 1): the glide's ease, as in the original
+      const ease = (x) => { let u = x; for (let i = 0; i < 6; i++) { const bx = 3 * (1 - u) * (1 - u) * u * 0.33 + 3 * (1 - u) * u * u * 0.15 + u * u * u; u -= (bx - x) / Math.max(1e-4, 3 * (1 - u) * (1 - u) * 0.33 + 6 * (1 - u) * u * (0.15 - 0.33) + 3 * u * u * (1 - 0.15)); u = Math.max(0, Math.min(1, u)); } return 3 * (1 - u) * u * u + u * u * u; };
+      const mix = (a, b, t) => a + (b - a) * t;
+      function draw(t) {
+        let i = 0;
+        while (i + 1 < keys.length && t >= keys[i + 1].at - MOVE) i++;
+        const a = keys[Math.max(0, i - 1)], b = keys[i];
+        const q = i === 0 ? 1 : ease(I.clamp01((t - (b.at - MOVE)) / MOVE));
+        const drift = Math.sin(t * 0.7) * 0.6;                    // a breath of movement while it holds
+        const cx = mix(a.cx, b.cx, q), cy = mix(a.cy, b.cy, q) + drift * 3, zoom = mix(a.zoom, b.zoom, q);
+        const rx = mix(a.rotX, b.rotX, q), ry = mix(a.rotY, b.rotY, q) + drift, rz = mix(a.rotZ, b.rotZ, q);
+        persp.style.perspective = (1400 * zoom) + "px";
+        page.style.zoom = zoom;                                   // layout-scale zoom keeps the text sharp under the tilt (the original's note)
+        page.style.transformOrigin = `${cx}px ${cy}px`;
+        page.style.transform = `translate(${(VW / 2 / zoom - cx).toFixed(3)}px, ${(VH / 2 / zoom - cy).toFixed(3)}px) rotateY(${ry.toFixed(3)}deg) rotateX(${rx.toFixed(3)}deg) rotateZ(${rz.toFixed(3)}deg)`;
+        const k = [...keys].reverse().find((x) => x.box && t >= x.at && (keys[keys.indexOf(x) + 1] ? t < keys[keys.indexOf(x) + 1].at - MOVE : true));
+        if (k) {
+          const s = I.spring((t - k.at) * 1.5, 2, 6), pad = 6 + (1 - Math.min(1, s)) * 14;
+          box.style.left = (k.box[0] - pad) + "px"; box.style.top = (k.box[1] - pad) + "px";
+          box.style.width = (k.box[2] + pad * 2) + "px"; box.style.height = (k.box[3] + pad * 2) + "px";
+          box.style.opacity = Math.min(1, (t - k.at) / 0.12).toFixed(3);
+        } else box.style.opacity = 0;
+        svg.innerHTML = I.grain(t, "__ID__-grain");
+      }
+      I.scene("__ID__", P.dur, draw);
+    })();
+  </script>
+</template>

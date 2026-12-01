@@ -1,0 +1,29 @@
+{
+ "bed": "ai/inspiration.mp3",
+ "first_beat": 0,
+ "lines": [
+  {
+   "text": "This is the whole start.",
+   "rest": 2
+  },
+  {
+   "text": "Press that. The AI answers at once.",
+   "rest": 2
+  },
+  {
+   "text": "Then a plan lands, one page.",
+   "rest": 2
+  },
+  {
+   "text": "In 48 hours: a first version.",
+   "rest": 2
+  },
+  {
+   "text": "And you pay nothing until you've seen it.",
+   "rest": 1
+  },
+  {
+   "text": "Comment FIRST, and we'll make yours."
+  }
+ ]
+}
