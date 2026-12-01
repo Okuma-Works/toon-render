@@ -1,5 +1,5 @@
 {
- "_help": "The AI reel kit's library: one entry per scene pattern in kit/scenes/. 'shows' is the idea the pattern makes visible; 'not_for' is what it can't show, so a writer knows when nothing fits. The producer picks scenes from here and logs a gap when no entry shows a line (content/lab/scenes.py). A new scene joins by adding its file and its entry in the same change; `python -P ai/catalog_check.py` fails when the two disagree. 'opens' = may be the first scene of a reel. 'fixed' = has a fixed place at the end.",
+ "_help": "The AI reel kit's library: one entry per scene pattern in kit/scenes/. 'shows' is the idea the pattern makes visible; 'not_for' is what it can't show, so a writer knows when nothing fits. The producer picks scenes from here and logs a gap when no entry shows a line (content/lab/scenes.py). A new scene joins by adding its file and its entry in the same change; `python -P ai/catalog_check.py` fails when the two disagree. 'opens' = may be the first scene of a reel. 'fixed' = has a fixed place at the end. A scene with \"status\": \"proposed\" has been built and checked but Matteo has not seen it in a reel: it may be used in a sample, never in a reel that posts. Turning it live = deleting that field. `catalog_check.py --brief` leaves proposed scenes out, so a producer does not plan with them.",
  "scenes": [
   {
    "type": "pile",
@@ -100,7 +100,8 @@
    "not_for": "A line longer than about 30 characters, anything that needs an object or a person to be seen, a line the captions already carry.",
    "text": [],
    "opens": true,
-   "added": "2026-12-01"
+   "added": "2026-12-01",
+   "status": "proposed"
   },
   {
    "type": "look",
@@ -118,7 +119,8 @@
     "accent"
    ],
    "opens": true,
-   "added": "2026-12-01"
+   "added": "2026-12-01",
+   "status": "proposed"
   },
   {
    "type": "turn",
@@ -138,7 +140,8 @@
    ],
    "opens": true,
    "added": "2026-12-01",
-   "engine": "three.js 0.187.0 (kit/vendor). Software WebGL on the runner: measured, see reels/beat-02-turn"
+   "engine": "three.js 0.187.0 (kit/vendor). Software WebGL on the runner: measured, see reels/beat-02-turn",
+   "status": "proposed"
   },
   {
    "type": "zero",
