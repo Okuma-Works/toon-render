@@ -1,0 +1,33 @@
+{
+ "bed": "ai/advertime.mp3",
+ "first_beat": 0,
+ "lines": [
+  {
+   "text": "Who answers",
+   "rest": 1
+  },
+  {
+   "text": "at eleven at night?",
+   "rest": 2
+  },
+  {
+   "text": "One tap on our site.",
+   "rest": 1
+  },
+  {
+   "text": "Our assistant picks up.",
+   "rest": 2
+  },
+  {
+   "text": "Then: plan, frames, first version.",
+   "rest": 2
+  },
+  {
+   "text": "And you pay nothing until you've seen it.",
+   "rest": 1
+  },
+  {
+   "text": "Comment FIRST, and we'll make yours."
+  }
+ ]
+}

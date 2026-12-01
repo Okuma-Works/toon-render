@@ -59,13 +59,18 @@ def problems(scenes):
 def main():
     scenes, used = load(), uses()
     if "--brief" in sys.argv:
+        held = [s["type"] for s in scenes if s.get("status") == "proposed"]
         for s in scenes:
+            if s.get("status") == "proposed":
+                continue                              # built and checked, not yet seen by Matteo: not for a reel that posts
             where = f" [{s['fixed']}]" if s.get("fixed") else (" [can open]" if s.get("opens") else "")
             print(f"{s['type']}: {s['shows']} Not for: {s['not_for']}{where}")
+        if held:
+            print(f"(not listed: {', '.join(held)}. Proposed scenes, for samples only until Matteo turns them live.)")
     else:
         for s in scenes:
             n = len(used.get(s["type"], []))
-            print(f"{s['type']:8} {s['name']:16} used in {n} reel{'s' if n != 1 else ''}, added {s.get('added')}")
+            print(f"{s['type']:8} {s['name']:16} used in {n} reel{'s' if n != 1 else ''}, added {s.get('added')}" + (" [proposed]" if s.get("status") == "proposed" else ""))
             print(f"         shows: {s['shows']}")
     bad = problems(scenes)
     for b in bad:

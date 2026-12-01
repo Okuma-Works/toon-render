@@ -22,7 +22,7 @@ render.json:
 A cue is {"line": i} (the line's first word), {"line": i, "word": "w"} (the first word in line i that starts with
 "w", "n": 2 for the second), {"line": i, "end": true} (the line's last word ends); "offset" adds seconds.
 
-Scene types (kit/scenes/<type>.html): pile, night, call, clock, stack, zero, type, look, cta. Each scene's comment says its cues.
+Scene types (kit/scenes/<type>.html): pile, night, call, clock, stack, zero, type, look, turn, cta. Each scene's comment says its cues.
 
 Sound effects (kit/sfx/, CC0, see CREDITS.md): click, tick, pop, drop, whoosh, swoosh, thud, ding. Each one plays as
 an <audio> clip at its cue time, about 12 LU under the voice (volumes in kit/sfx/sfx.json). The natural hits get one by default (SFX_DEFAULTS below: a
@@ -70,6 +70,7 @@ SFX_DEFAULTS = {                                     # scene type -> cue name ->
     "zero": {"nothing": "thud", "until": "swoosh"},
     "cta": {"hit": "thud"},
     "look": {"in": "pop"},
+    "turn": {"turn": "whoosh", "show": "pop"},
 }
 clean = lambda w: re.sub(r"[^\w'-]", "", w).lower()
 
@@ -184,7 +185,7 @@ def cta_html(text):
     letters = "".join(f"<span>{html.escape(ch)}</span>" for ch in head)
     sub = text.get("sub", ["We'll make the first version", "of your homepage. Free, in 48 hours."])
     subs = "".join(f'\n    <div class="cta-sub" id="cta-sub{i + 1}">{html.escape(s)}</div>' for i, s in enumerate(sub[:2]))
-    return (f'<div id="cta-head">{letters}</div>\n    <div id="cta-kw-wrap"><div id="cta-kw">{html.escape(text.get("keyword", "FIRST"))}'
+    return (f'<div id="cta-head">{letters}</div>\n    <div id="cta-kw-wrap"><div id="cta-kw" data-layout-allow-overflow>{html.escape(text.get("keyword", "FIRST"))}'
             f'<div id="cta-sweep"></div></div></div>{subs}')
 
 
@@ -247,6 +248,11 @@ def main():
     (out / "assets" / "fonts").mkdir(parents=True)
     shutil.copy(KIT / "ink.js", out / "assets" / "ink.js")
     shutil.copy(KIT / "fonts" / "host-grotesk.woff2", out / "assets" / "fonts" / "host-grotesk.woff2")
+    # three.js (kit/vendor, MIT) travels only with a reel whose scenes draw in 3D: a scene file that says window.THREE
+    three = any("window.THREE" in (KIT / "scenes" / f"{s['type']}.html").read_text(encoding="utf-8") for s in scenes)
+    if three:
+        (out / "assets" / "vendor").mkdir(parents=True, exist_ok=True)
+        shutil.copy(KIT / "vendor" / "three.iife.min.js", out / "assets" / "vendor" / "three.iife.min.js")
     looks = any(s.get("type") == "look" for s in scenes)   # the look library and its two faces travel only with a reel that uses them
     if looks:
         shutil.copy(KIT / "looks.js", out / "assets" / "looks.js")
@@ -338,7 +344,7 @@ def main():
     vo_tag = [] if lead else ['      <audio id="vo" class="clip" src="assets/vo.mp3" data-start="0" data-track-index="5" data-volume="1"></audio>']
     audio_block = "\n".join(vo_tag + sfx_html)
     hosts_html = "\n".join(hosts)
-    looks_tag = '\n    <script src="assets/looks.js"></script>' if looks else ""
+    looks_tag = ('\n    <script src="assets/looks.js"></script>' if looks else "") + ('\n    <script src="assets/vendor/three.iife.min.js"></script>' if three else "")
     (out / "index.html").write_text(f"""<!doctype html>
 <html lang="en">
   <head>
