@@ -1,0 +1,270 @@
+{
+ "format": "ai",
+ "caption_style": "pill",
+ "accent": [
+  "order",
+  "asleep",
+  "first",
+  "website",
+  "assistant",
+  "regular",
+  "answers"
+ ],
+ "hook": {
+  "card": [
+   "10 PM MESSAGE"
+  ],
+  "swap": [
+   "ORDER TAKEN"
+  ],
+  "swap_on": {
+   "line": 0,
+   "word": "turn"
+  },
+  "place": "top",
+  "push": 1.08,
+  "sfx": "whoosh"
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "label": "A site that takes the order",
+   "from": {
+    "line": 5
+   },
+   "to": {
+    "line": 6
+   }
+  },
+  {
+   "n": 2,
+   "label": "An assistant at night",
+   "from": {
+    "line": 6
+   },
+   "to": {
+    "line": 8
+   }
+  },
+  {
+   "n": 3,
+   "label": "One message to regulars",
+   "from": {
+    "line": 8
+   },
+   "to": {
+    "line": 10
+   }
+  }
+ ],
+ "scenes": [
+  {
+   "type": "night",
+   "start": {
+    "line": 0
+   },
+   "cues": {
+    "ping": {
+     "line": 0,
+     "word": "ten"
+    },
+    "question": {
+     "line": 1,
+     "word": "someone"
+    },
+    "tomorrow": {
+     "line": 2,
+     "word": "morning"
+    },
+    "reply": {
+     "line": 2,
+     "word": "ordered"
+    }
+   },
+   "text": {
+    "time1": "22:00",
+    "time2": "08:40",
+    "question": [
+     "Flowers for Saturday?",
+     "Can you deliver?"
+    ],
+    "reply": [
+     "Sorry, just saw this!"
+    ],
+    "phone": [
+     "1 new",
+     "message"
+    ],
+    "seen": "Seen 08:40"
+   }
+  },
+  {
+   "type": "type",
+   "start": {
+    "line": 3
+   }
+  },
+  {
+   "type": "turn",
+   "start": {
+    "line": 5
+   },
+   "cues": {
+    "turn": {
+     "line": 5,
+     "word": "website"
+    },
+    "show": {
+     "line": 5,
+     "word": "order"
+    }
+   },
+   "text": {
+    "kind": "phone",
+    "lines": [
+     "Peonies",
+     "Saturday 10:00",
+     "Booked"
+    ],
+    "label": "Ordered at 22:04"
+   }
+  },
+  {
+   "type": "lock",
+   "start": {
+    "line": 6
+   },
+   "cues": {
+    "ping": {
+     "line": 7,
+     "word": "yes"
+    },
+    "tag": {
+     "line": 7,
+     "word": "roses"
+    }
+   },
+   "text": {
+    "time": "22:04",
+    "day": "Thursday",
+    "app": "Fern & Petal",
+    "message": [
+     "Yes, we deliver Saturday.",
+     "Roses or tulips?"
+    ],
+    "tag": "ANSWERED AT NIGHT"
+   }
+  },
+  {
+   "type": "bars",
+   "start": {
+    "line": 8
+   },
+   "cues": {
+    "compose": {
+     "line": 8,
+     "word": "one"
+    },
+    "send": {
+     "line": 9,
+     "word": "last"
+    },
+    "rise": {
+     "line": 9,
+     "word": "six"
+    }
+   },
+   "text": {
+    "title": "This week",
+    "days": [
+     "Mon",
+     "Tue",
+     "Wed",
+     "Thu",
+     "Fri",
+     "Sat",
+     "Sun"
+    ],
+    "heights": [
+     0.5,
+     0.45,
+     0.55,
+     0.7,
+     0.22,
+     1,
+     0.6
+    ],
+    "slow": 4,
+    "slow_tag": "BUCKETS FULL",
+    "after": "SOLD OUT",
+    "head": "To every regular",
+    "message": [
+     "Last tulips of the week,",
+     "until six."
+    ],
+    "button": "Send"
+   }
+  },
+  {
+   "type": "look",
+   "start": {
+    "line": 10
+   },
+   "cues": {
+    "in": {
+     "line": 10,
+     "word": "flower"
+    }
+   },
+   "text": {
+    "look": "chalk",
+    "kicker": "Rule of the shop",
+    "head": [
+     "The one",
+     "that answers"
+    ],
+    "sub": "gets the order"
+   }
+  },
+  {
+   "type": "zero",
+   "start": {
+    "line": 11
+   },
+   "cues": {
+    "nothing": {
+     "line": 11,
+     "word": "nothing"
+    },
+    "until": {
+     "line": 11,
+     "word": "until"
+    },
+    "seen": {
+     "line": 11,
+     "word": "seen"
+    }
+   }
+  },
+  {
+   "type": "cta",
+   "start": {
+    "line": 12
+   },
+   "cues": {
+    "hit": {
+     "line": 12,
+     "word": "first"
+    }
+   },
+   "text": {
+    "keyword": "FIRST",
+    "head": "Comment",
+    "sub": [
+     "We'll make the first version",
+     "of your homepage. Free, in 48 hours."
+    ]
+   }
+  }
+ ]
+}

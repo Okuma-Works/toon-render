@@ -1,0 +1,34 @@
+<template>
+  <!-- the chapter chip: a numbered label pinned at the top for as long as one step of a list lasts ("1  A SITE THAT
+       TAKES THE ORDER"), so a viewer who arrives mid-reel knows where they are and how much is left. Not a scene:
+       ai/build.py places one per entry of render.json "chapters". It slams in, its number pulses once, and it
+       leaves in its last 0.15 s. props: dur, n, label (short, upper case reads best) -->
+  <style>
+    @font-face { font-family: "Host Grotesk"; src: url("assets/fonts/host-grotesk.woff2") format("woff2"); font-weight: 400 700; }
+    #root { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+    #__ID__-svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  </style>
+  <div id="root" data-composition-id="__ID__" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <svg id="__ID__-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg" data-layout-ignore></svg>
+  </div>
+  <script>
+    (function () {
+      const P = __PROPS__, I = window.Ink, DUR = P.dur, svg = document.getElementById("__ID__-svg");
+      const label = String(P.label || "").toUpperCase(), SZ = label.length > 26 ? 30 : 34;
+      const W = Math.min(940, 120 + label.length * SZ * 0.68);
+      function draw(t) {
+        const s = t < 0.22 ? 1.35 - 0.35 * I.eases.out(t / 0.22) : 1, out = I.prog(t, DUR - 0.15, 0.15, "in");
+        const pulse = 1 + 0.25 * Math.exp(-Math.max(0, t - 0.2) * 7) * Math.sin(Math.max(0, t - 0.2) * 20);
+        const blur = t < 0.18 ? (1 - t / 0.18) * 6 : 0;
+        let o = `<g transform="translate(540 236) scale(${s.toFixed(4)})" opacity="${(Math.min(1, t / 0.06) * (1 - out)).toFixed(3)}" ${blur ? `filter="blur(${blur.toFixed(1)}px)"` : ""}>`;
+        o += `<rect x="${-W / 2}" y="-44" width="${W}" height="88" rx="44" fill="#14161C" stroke="${I.STEEL}" stroke-width="3"/>`;
+        o += `<g transform="translate(${-W / 2 + 46} 0) scale(${pulse.toFixed(3)})"><circle r="32" fill="${I.ULTRA}"/>` +
+             `<text y="14" font-family="Host Grotesk" font-weight="700" font-size="40" fill="${I.INK}" text-anchor="middle">${P.n}</text></g>`;
+        o += `<text x="${-W / 2 + 96}" y="${Math.round(SZ * 0.36)}" font-family="Host Grotesk" font-weight="700" font-size="${SZ}" letter-spacing="${(0.08 * SZ).toFixed(1)}" fill="${I.INK}">${label}</text>`;
+        o += `</g>`;
+        svg.innerHTML = o;
+      }
+      I.scene("__ID__", DUR, draw);
+    })();
+  </script>
+</template>

@@ -1,0 +1,983 @@
+{
+"duration": 47.273,
+"lines": [
+{
+"voice": "narrator",
+"text": "If I ran a flower shop, I'd turn every ten p.m. message into an order.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Here's the problem. It's ten at night. Someone needs flowers for Saturday.",
+"beat": false
+},
+{
+"voice": "narrator",
+"text": "You're asleep. By morning, they've ordered somewhere else.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Not because your flowers are worse. Somebody else just answered first.",
+"beat": false
+},
+{
+"voice": "narrator",
+"text": "Here's how I'd fix it.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "One. My website takes the order. The bouquet, the day, the card. Booked.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Two. At night, an assistant answers from my real prices.",
+"beat": false
+},
+{
+"voice": "narrator",
+"text": "Yes, we deliver Saturday. Roses or tulips?",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Three. Friday, the buckets are still full. One message to every regular.",
+"beat": false
+},
+{
+"voice": "narrator",
+"text": "Last tulips of the week, until six.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "A flower shop isn't won by the best bouquet. It's won by the one that answers.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "And you pay nothing until you've seen it.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Comment FIRST, and we'll make yours.",
+"beat": false
+}
+],
+"words": [
+{
+"w": "If",
+"s": 0.0,
+"e": 0.13,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "I",
+"s": 0.195,
+"e": 0.26,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "ran",
+"s": 0.325,
+"e": 0.455,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 0.487,
+"e": 0.52,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "flower",
+"s": 0.585,
+"e": 0.845,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "shop,",
+"s": 0.91,
+"e": 1.3,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "I'd",
+"s": 1.365,
+"e": 1.495,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "turn",
+"s": 1.657,
+"e": 1.82,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "every",
+"s": 1.982,
+"e": 2.145,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "ten",
+"s": 2.242,
+"e": 2.34,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "p.m.",
+"s": 2.405,
+"e": 2.6,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "message",
+"s": 2.665,
+"e": 2.989,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "into",
+"s": 3.054,
+"e": 3.249,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "an",
+"s": 3.314,
+"e": 3.444,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "order.",
+"s": 3.509,
+"e": 4.029,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "Here's",
+"s": 4.136,
+"e": 4.396,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 4.461,
+"e": 4.526,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "problem.",
+"s": 4.753,
+"e": 5.305,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "It's",
+"s": 5.37,
+"e": 5.565,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "ten",
+"s": 5.663,
+"e": 5.76,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "at",
+"s": 5.825,
+"e": 5.89,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "night.",
+"s": 5.955,
+"e": 6.638,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Someone",
+"s": 6.67,
+"e": 6.865,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "needs",
+"s": 6.995,
+"e": 7.125,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "flowers",
+"s": 7.32,
+"e": 7.515,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "for",
+"s": 7.58,
+"e": 7.645,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Saturday.",
+"s": 7.71,
+"e": 8.49,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "You're",
+"s": 8.611,
+"e": 8.806,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "asleep.",
+"s": 8.903,
+"e": 9.651,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "By",
+"s": 9.716,
+"e": 9.846,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "morning,",
+"s": 9.911,
+"e": 10.366,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "they've",
+"s": 10.398,
+"e": 10.561,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "ordered",
+"s": 10.626,
+"e": 10.82,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "somewhere",
+"s": 10.885,
+"e": 11.145,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "else.",
+"s": 11.21,
+"e": 11.795,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "Not",
+"s": 11.898,
+"e": 12.028,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "because",
+"s": 12.093,
+"e": 12.353,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "your",
+"s": 12.418,
+"e": 12.483,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "flowers",
+"s": 12.548,
+"e": 12.872,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "are",
+"s": 12.937,
+"e": 13.002,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "worse.",
+"s": 13.035,
+"e": 13.782,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "Somebody",
+"s": 13.88,
+"e": 14.107,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "else",
+"s": 14.172,
+"e": 14.432,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "just",
+"s": 14.497,
+"e": 14.692,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "answered",
+"s": 14.757,
+"e": 15.082,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "first.",
+"s": 15.147,
+"e": 15.732,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "Here's",
+"s": 15.842,
+"e": 16.102,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "how",
+"s": 16.2,
+"e": 16.297,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "I'd",
+"s": 16.427,
+"e": 16.557,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "fix",
+"s": 16.622,
+"e": 16.817,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "it.",
+"s": 16.915,
+"e": 17.272,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "One.",
+"s": 17.389,
+"e": 18.104,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "My",
+"s": 18.201,
+"e": 18.299,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "website",
+"s": 18.526,
+"e": 18.754,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "takes",
+"s": 18.819,
+"e": 19.014,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 19.079,
+"e": 19.144,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "order.",
+"s": 19.274,
+"e": 19.729,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "The",
+"s": 19.761,
+"e": 19.794,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "bouquet,",
+"s": 19.859,
+"e": 20.444,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 20.509,
+"e": 20.574,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "day,",
+"s": 20.833,
+"e": 21.115,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 21.136,
+"e": 21.158,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "card.",
+"s": 21.223,
+"e": 21.841,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "Booked.",
+"s": 21.873,
+"e": 22.393,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "Two.",
+"s": 22.501,
+"e": 23.281,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "At",
+"s": 23.346,
+"e": 23.411,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "night,",
+"s": 23.476,
+"e": 23.996,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "an",
+"s": 24.028,
+"e": 24.061,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "assistant",
+"s": 24.126,
+"e": 24.516,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "answers",
+"s": 24.646,
+"e": 24.971,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "from",
+"s": 25.036,
+"e": 25.101,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "my",
+"s": 25.166,
+"e": 25.296,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "real",
+"s": 25.426,
+"e": 25.686,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "prices.",
+"s": 25.751,
+"e": 26.465,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "Yes,",
+"s": 26.573,
+"e": 27.093,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "we",
+"s": 27.158,
+"e": 27.223,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "deliver",
+"s": 27.288,
+"e": 27.548,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "Saturday.",
+"s": 27.775,
+"e": 28.392,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "Roses",
+"s": 28.425,
+"e": 28.847,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "or",
+"s": 28.912,
+"e": 29.042,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "tulips?",
+"s": 29.107,
+"e": 29.822,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "Three.",
+"s": 29.945,
+"e": 30.855,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "Friday,",
+"s": 31.082,
+"e": 31.634,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 31.699,
+"e": 31.764,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "buckets",
+"s": 31.959,
+"e": 32.154,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "are",
+"s": 32.252,
+"e": 32.349,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "still",
+"s": 32.479,
+"e": 32.609,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "full.",
+"s": 32.674,
+"e": 33.389,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "One",
+"s": 33.454,
+"e": 33.584,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "message",
+"s": 33.649,
+"e": 34.039,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "to",
+"s": 34.136,
+"e": 34.234,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "every",
+"s": 34.299,
+"e": 34.559,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "regular.",
+"s": 34.754,
+"e": 35.339,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "Last",
+"s": 35.46,
+"e": 35.72,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "tulips",
+"s": 35.785,
+"e": 36.11,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 36.175,
+"e": 36.24,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 36.272,
+"e": 36.305,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "week,",
+"s": 36.37,
+"e": 36.89,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "until",
+"s": 37.052,
+"e": 37.214,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "six.",
+"s": 37.409,
+"e": 37.864,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "A",
+"s": 37.983,
+"e": 38.048,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "flower",
+"s": 38.113,
+"e": 38.373,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "shop",
+"s": 38.503,
+"e": 38.633,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "isn't",
+"s": 38.698,
+"e": 38.958,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "won",
+"s": 39.023,
+"e": 39.218,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "by",
+"s": 39.283,
+"e": 39.348,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 39.445,
+"e": 39.543,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "best",
+"s": 39.673,
+"e": 39.803,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "bouquet.",
+"s": 39.835,
+"e": 40.615,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "It's",
+"s": 40.647,
+"e": 40.842,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "won",
+"s": 41.005,
+"e": 41.167,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "by",
+"s": 41.232,
+"e": 41.297,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 41.362,
+"e": 41.427,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "one",
+"s": 41.492,
+"e": 41.622,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "that",
+"s": 41.687,
+"e": 41.817,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "answers.",
+"s": 41.882,
+"e": 42.727,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "And",
+"s": 42.84,
+"e": 43.035,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "you",
+"s": 43.1,
+"e": 43.165,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "pay",
+"s": 43.295,
+"e": 43.425,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "nothing",
+"s": 43.49,
+"e": 43.88,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "until",
+"s": 43.945,
+"e": 44.205,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "you've",
+"s": 44.27,
+"e": 44.4,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "seen",
+"s": 44.465,
+"e": 44.595,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "it.",
+"s": 44.66,
+"e": 45.05,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "Comment",
+"s": 45.172,
+"e": 45.432,
+"line": 12,
+"voice": "narrator"
+},
+{
+"w": "FIRST,",
+"s": 45.562,
+"e": 46.082,
+"line": 12,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 46.147,
+"e": 46.212,
+"line": 12,
+"voice": "narrator"
+},
+{
+"w": "we'll",
+"s": 46.277,
+"e": 46.472,
+"line": 12,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 46.569,
+"e": 46.667,
+"line": 12,
+"voice": "narrator"
+},
+{
+"w": "yours.",
+"s": 46.732,
+"e": 47.317,
+"line": 12,
+"voice": "narrator"
+}
+],
+"tempo": 1.231
+}

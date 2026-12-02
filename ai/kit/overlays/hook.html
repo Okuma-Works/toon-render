@@ -1,0 +1,59 @@
+<template>
+  <!-- the hook card: the words a muted viewer reads on frame 0, laid over the first scene. Not a scene: ai/build.py
+       places it from render.json "hook" (content/lab/HOOKS.md says why). It is already there, whole and readable, on
+       frame 0 (Instagram shows that frame first), lands with a kick, breathes while the hook is spoken, and on the
+       swap cue the old words are struck through and the card flips to the new words on the accent: the promise or the
+       loss changing in front of the viewer. It leaves upward at the end of its clip.
+       props: dur, lines [1-2 short lines], swap [1-2 lines] or null, swap_at (s), place "top" | "middle" | "low" -->
+  <style>
+    @font-face { font-family: "Host Grotesk"; src: url("assets/fonts/host-grotesk.woff2") format("woff2"); font-weight: 400 700; }
+    #root { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+    #__ID__-svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  </style>
+  <div id="root" data-composition-id="__ID__" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <svg id="__ID__-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg" data-layout-ignore></svg>
+  </div>
+  <script>
+    (function () {
+      const P = __PROPS__, I = window.Ink, DUR = P.dur, svg = document.getElementById("__ID__-svg");
+      const A = (P.lines || []).slice(0, 2), S = P.swap ? P.swap.slice(0, 2) : null, SW = P.swap_at ?? null;
+      const CY = { top: 510, middle: 860, low: 1020 }[P.place || "top"] || 470;
+      // one size for both faces, as large as the longest line allows (the card is at most 900 px wide)
+      const longest = Math.max(...[...A, ...(S || [])].map((l) => l.length), 4);
+      const SIZE = Math.round(Math.max(84, Math.min(150, 860 / (longest * 0.56))));
+      const B = (x, y, s, size, fill) =>
+        `<text x="${x}" y="${y}" font-family="Host Grotesk" font-weight="700" font-size="${size}" letter-spacing="${(-0.045 * size).toFixed(1)}" fill="${fill}" text-anchor="middle">${s}</text>`;
+      function face(t, lines, fill, ink, seed) {
+        const k = I.tick(t) * 5 + seed, lh = SIZE * 1.02, h = lines.length * lh + 70;
+        const w = Math.min(960, Math.max(...lines.map((l) => l.length)) * SIZE * 0.56 + 110);
+        let o = `<path d="${I.poly(I.jitter(I.rect(-w / 2 + 10, -h / 2 + 14, w, h, 5), k + 3, 1.4), true)}" fill="${I.BLACK}"/>`;
+        o += `<path d="${I.poly(I.jitter(I.rect(-w / 2, -h / 2, w, h, 5), k, 1.8), true)}" fill="${fill}" stroke="${fill}" stroke-width="6" stroke-linejoin="round"/>`;
+        lines.forEach((l, i) => { o += B(0, -h / 2 + 35 + lh * (i + 0.82), l, SIZE, ink); });
+        return { o, w, h };
+      }
+      function draw(t) {
+        const o = [];
+        const land = 1 + 0.09 * Math.exp(-t * 9) * Math.cos(t * 30);          // already whole on frame 0, landing
+        const breathe = 1 + 0.025 * Math.sin(t * 2.4);
+        const out = I.prog(t, DUR - 0.22, 0.22, "in");
+        let flip = 1, showSwap = false;
+        if (S && SW !== null && t > SW + 0.14) {
+          const d = t - SW - 0.14;
+          flip = d < 0.12 ? 1 - d / 0.12 : Math.min(1, I.spring(d - 0.12, 1.6, 7));
+          showSwap = d >= 0.12;
+        }
+        const sc = land * breathe, rot = showSwap ? 2 : -2.5;
+        o.push(`<g transform="translate(540 ${(CY - out * 120).toFixed(1)}) rotate(${rot}) scale(${sc.toFixed(4)} ${(sc * Math.max(0.02, flip)).toFixed(4)})" opacity="${(1 - out).toFixed(3)}">`);
+        const f = showSwap ? face(t, S, I.ULTRA, I.INK, 21) : face(t, A, I.INK, I.BLACK, 7);
+        o.push(f.o);
+        if (!showSwap && S && SW !== null && t > SW) {                         // the strike, drawn across in 0.14 s
+          const p = I.prog(t, SW, 0.14, "out"), x0 = -f.w / 2 + 30, x1 = x0 + (f.w - 60) * p;
+          o.push(`<path d="M${x0},8 L${x1.toFixed(1)},${(8 - 16 * p).toFixed(1)}" stroke="${I.ULTRA}" stroke-width="${Math.round(SIZE * 0.16)}" stroke-linecap="round"/>`);
+        }
+        o.push(`</g>`);
+        svg.innerHTML = o.join("");
+      }
+      I.scene("__ID__", DUR, draw);
+    })();
+  </script>
+</template>

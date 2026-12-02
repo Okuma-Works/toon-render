@@ -22,7 +22,22 @@ render.json:
 A cue is {"line": i} (the line's first word), {"line": i, "word": "w"} (the first word in line i that starts with
 "w", "n": 2 for the second), {"line": i, "end": true} (the line's last word ends); "offset" adds seconds.
 
-Scene types (kit/scenes/<type>.html): pile, night, call, clock, stack, zero, type, look, turn, pixel, page, drop, clip, painted, cta. Each scene's comment says its cues.
+Scene types (kit/scenes/<type>.html): pile, night, call, clock, stack, zero, type, look, turn, pixel, page, drop, clip, painted,
+lock, bars, cta. Each scene's comment says its cues.
+
+The hook and the chapters (overlays laid over the scenes; content/lab/HOOKS.md says why):
+  "hook": {"card": ["CLOSED AT 10 PM"],            the words a muted viewer reads on frame 0 (1-2 short lines)
+           "swap": ["ORDER TAKEN"], "swap_on": cue,  optional: on that word the card is struck and flips to these
+           "until": cue,                             when the card leaves (default: the end of line 0 + 0.3 s, and
+                                                     at least 1 s after the swap; kept between 1.5 and 4.8 s)
+           "place": "top" | "middle" | "low",        where the card sits (default top: plan the first scene around it)
+           "push": 1.08,                             the first scene's camera push while the hook runs (1 = none)
+           "sfx": "whoosh"}                          a hit on frame 0 ("none" for silence); the swap gets "thud"
+  "chapters": [{"n": 1, "label": "A SITE THAT TAKES THE ORDER", "from": cue, "to": cue}, ...]
+                                                   a numbered chip pinned at the top from one cue to the next; each
+                                                   lands with a "pop". "to" defaults to the next chapter's "from".
+  "caption_style": "pill"                          bigger, bolder captions; the word being said sits on an accent
+                                                   pill. Leave it out for the earlier look (light grey, one tint).
 
 Sound effects (kit/sfx/, CC0, see CREDITS.md): click, tick, pop, drop, whoosh, swoosh, thud, ding. Each one plays as
 an <audio> clip at its cue time, about 12 LU under the voice (volumes in kit/sfx/sfx.json). The natural hits get one by default (SFX_DEFAULTS below: a
@@ -79,6 +94,8 @@ SFX_DEFAULTS = {                                     # scene type -> cue name ->
     "drop": {"item": "drop", "sweep": "thud"},
     "clip": {"label": "pop"},
     "painted": {"ping": "ding", "morning": "swoosh", "reply": "pop"},
+    "lock": {"ping": "ding", "tag": "pop"},
+    "bars": {"send": "whoosh", "rise": "pop"},
 }
 WIPES, WIPE_S = ("iris", "pixel-dissolve", "diamond-wipe", "blinds"), 0.9      # "transition" values; seconds a transition lasts
 clean = lambda w: re.sub(r"[^\w'-]", "", w).lower()
@@ -141,8 +158,9 @@ def caption_groups(words):
     return merged
 
 
-def captions_html(words, accent, until, top=CAPTION_TOP, stops=()):
-    """stops: times where a scene that draws its own words begins; a caption never hangs over into one."""
+def captions_html(words, accent, until, top=CAPTION_TOP, stops=(), pill=False):
+    """stops: times where a scene that draws its own words begins; a caption never hangs over into one.
+    pill: the word being said sits on an accent pill and every said word stays bright (render.json caption_style)."""
     words = [w for w in words if w["s"] < until]
     gs = caption_groups(words)
     clips, tw = [], []
@@ -158,6 +176,10 @@ def captions_html(words, accent, until, top=CAPTION_TOP, stops=()):
             spans.append(f'<span id="cap-{gi}-{wi}" class="w{cls}">{html.escape(w["w"].replace(chr(34), ""))}</span>')
             tw.append(f'tl.set("#cap-{gi}-{wi}", {{ opacity: 1 }}, 0);' if w["s"] < 0.05 else
                       f'tl.to("#cap-{gi}-{wi}", {{ opacity: 1, duration: 0.08, ease: "none" }}, {w["s"]:.3f});')
+            if pill:                                     # the pill sits on the word until the next word starts
+                off = g[wi + 1]["s"] if wi + 1 < len(g) else min(w["e"] + 0.25, nxt)
+                tw[-1] += (f' tl.set("#cap-{gi}-{wi}", {{ backgroundColor: "#3B5BFF" }}, {max(0.0, w["s"]):.3f});'   # one line a word:
+                           f' tl.set("#cap-{gi}-{wi}", {{ backgroundColor: "rgba(59,91,255,0)" }}, {max(w["s"] + 0.05, off):.3f});')  # the file stays short
         # each group is shown and hidden by the timeline, not a timed clip of its own (a file with 20+ timed
         # elements fails `check --strict` with timeline_track_too_dense)
         clips.append(f'    <div id="cap-{gi}" class="grp" data-layout-allow-safe-zone><div class="inner" id="cap-in-{gi}">{" ".join(spans)}</div></div>')
@@ -167,7 +189,10 @@ def captions_html(words, accent, until, top=CAPTION_TOP, stops=()):
             tw.append(f'tl.fromTo("#cap-in-{gi}", {{ opacity: 0, filter: "blur(8px)" }}, {{ opacity: 1, filter: "blur(0px)", duration: 0.15, ease: "power4.out" }}, {start:.3f});')
         tw.append(f'tl.to("#cap-in-{gi}", {{ opacity: 0, duration: 0.08, ease: "power2.in" }}, {end - 0.08:.3f});')
     body = "\n".join(clips)
-    script = "\n    ".join(tw)
+    rows = {}                                        # one script line per caption group: a long reel stays under the
+    for x in tw:                                     # check's file-length limit
+        rows.setdefault(re.search(r"#cap-(?:in-)?(\d+)", x).group(1), []).append(x)
+    script = "\n    ".join(" ".join(r) for r in rows.values())
     return f"""<template>
   <style>
     @font-face {{ font-family: "Host Grotesk"; src: url("assets/fonts/host-grotesk.woff2") format("woff2"); font-weight: 400 700; }}
@@ -175,7 +200,7 @@ def captions_html(words, accent, until, top=CAPTION_TOP, stops=()):
     .grp {{ position: absolute; left: 60px; width: 960px; top: {top}px; text-align: center; overflow: visible; visibility: hidden; }}
     .inner {{ font-family: "Host Grotesk", sans-serif; font-weight: 500; font-size: 66px; line-height: 1.12; letter-spacing: -0.04em; color: #F1EFEA; }}
     .w {{ opacity: 0.38; }}
-    .w.acc {{ color: #7C90FF; }}
+    .w.acc {{ color: #7C90FF; }}{PILL_CSS if pill else ""}
   </style>
   <div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
 {body}
@@ -187,6 +212,13 @@ def captions_html(words, accent, until, top=CAPTION_TOP, stops=()):
   </script>
 </template>
 """, len(gs)
+
+
+PILL_CSS = """
+    .inner { font-weight: 700; font-size: 74px; line-height: 1.22; text-shadow: 0 4px 18px rgba(11,12,15,0.85); }
+    .w { opacity: 0.6; padding: 0 0.12em; border-radius: 0.22em; background-color: rgba(59,91,255,0);
+         -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+    .w.acc { color: #F1EFEA; }"""
 
 
 def cta_html(text):
@@ -370,9 +402,51 @@ def main():
             hosts.append(f'      <div id="{wid}" data-composition-id="{wid}" data-composition-src="compositions/{wid}.html" class="clip"\n'
                          f'        data-start="{t0w}" data-duration="{WIPE_S}" data-track-index="3" data-track-kind="graphics" '
                          f'data-width="1080" data-height="1920" style="z-index:4"></div>')
+    main_tweens = []
+    hk = spec.get("hook")
+    if hk and hk.get("card"):                          # the hook card over the first seconds (kit/overlays/hook.html)
+        line0 = [w for w in W.words if w["line"] == 0]
+        end = W.cue(hk["until"]) if hk.get("until") else (line0[-1]["e"] + 0.3 if line0 else 2.5)
+        swap_at = round(W.cue(hk["swap_on"]), 3) if hk.get("swap") and hk.get("swap_on") else None
+        if swap_at is not None:                        # the new words stay up long enough to be read
+            end = max(end, swap_at + 1.0)
+        hdur = round(min(4.8, max(1.5, end), starts[1] if len(starts) > 1 else total), 3)
+        tpl = (KIT / "overlays" / "hook.html").read_text(encoding="utf-8")
+        hp = {"dur": hdur, "lines": hk["card"], "swap": hk.get("swap"), "swap_at": swap_at, "place": hk.get("place", "top")}
+        (out / "compositions" / "hook.html").write_text(tpl.replace("__PROPS__", json.dumps(hp, ensure_ascii=False)).replace("__ID__", "hook"), encoding="utf-8")
+        hosts.append(f'      <div id="hook" data-composition-id="hook" data-composition-src="compositions/hook.html" class="clip"\n'
+                     f'        data-start="0" data-duration="{hdur}" data-track-index="21" data-track-kind="graphics" '
+                     f'data-width="1080" data-height="1920" style="z-index:4"></div>')
+        if hk.get("sfx", "whoosh") != "none":
+            if hk.get("sfx", "whoosh") not in SFX:
+                sys.exit(f"hook: unknown sfx {hk.get('sfx')!r} (have: {', '.join(SFX)})")
+            hits.append((0.0, hk.get("sfx", "whoosh")))
+        if swap_at is not None:
+            hits.append((swap_at + 0.14, "thud"))
+            cue_times.append(swap_at)
+        cue_times.append(0.0)
+        push = float(hk.get("push", 1.08))
+        first = hosts[0].split('id="', 1)[1].split('"', 1)[0]
+        if push != 1:                                   # the first scene's camera pushes in while the hook is said
+            main_tweens.append(f'window.__timelines["main"].fromTo("#{first}", {{ scale: 1 }}, {{ scale: {push}, duration: {hdur}, '
+                               f'ease: "sine.inOut", transformOrigin: "50% 45%" }}, 0);')
+    chapters = spec.get("chapters") or []
+    for ci, ch in enumerate(chapters):                 # numbered chips pinned at the top (kit/overlays/chip.html)
+        c0 = W.cue(ch["from"])
+        c1 = W.cue(ch["to"]) if ch.get("to") else (W.cue(chapters[ci + 1]["from"]) if ci + 1 < len(chapters) else (cta_start or total))
+        cdur, cid = round(max(0.5, c1 - c0), 3), f"chip{ci + 1}"
+        tpl = (KIT / "overlays" / "chip.html").read_text(encoding="utf-8")
+        cp = {"dur": cdur, "n": ch.get("n", ci + 1), "label": ch.get("label", "")}
+        (out / "compositions" / f"{cid}.html").write_text(tpl.replace("__PROPS__", json.dumps(cp, ensure_ascii=False)).replace("__ID__", cid), encoding="utf-8")
+        hosts.append(f'      <div id="{cid}" data-composition-id="{cid}" data-composition-src="compositions/{cid}.html" class="clip"\n'
+                     f'        data-start="{round(c0, 3)}" data-duration="{cdur}" data-track-index="22" data-track-kind="graphics" '
+                     f'data-width="1080" data-height="1920" style="z-index:4"></div>')
+        hits.append((round(c0, 3), ch.get("sfx", "pop")))
+        cue_times.append(round(c0, 3))
     until = cta_start if cta_start is not None else total
     spoken = [w for w in W.words if not any(a <= w["s"] < b for a, b in typed)] if spec.get("captions", True) else []
-    cap, n = captions_html(spoken, {a.lower() for a in spec.get("accent", [])}, until, stops=[a for a, _ in typed])
+    cap, n = captions_html(spoken, {a.lower() for a in spec.get("accent", [])}, until, stops=[a for a, _ in typed],
+                           pill=spec.get("caption_style") == "pill")
     (out / "compositions" / "captions.html").write_text(cap, encoding="utf-8")
     hosts.append(f'      <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" class="clip"\n'
                  f'        data-start="0" data-duration="{until}" data-track-index="2" data-track-kind="captions" data-width="1080" '
@@ -418,10 +492,11 @@ def main():
     </div>
     <script>
       window.__timelines["main"] = gsap.timeline({{ paused: true }});
+      {{MAIN_TWEENS}}
     </script>
   </body>
 </html>
-""", encoding="utf-8")
+""".replace("{MAIN_TWEENS}", "\n      ".join(main_tweens)), encoding="utf-8")
     (out / "cues.json").write_text(json.dumps(sorted({round(x, 3) for x in cue_times})), encoding="utf-8")  # pace gate
     (out / "music.json").write_text(json.dumps(plan, indent=1), encoding="utf-8")                           # mix.py follows it
     (out / "hyperframes.json").write_text(json.dumps({"$schema": "https://hyperframes.heygen.com/schema/hyperframes.json",

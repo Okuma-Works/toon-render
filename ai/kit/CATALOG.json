@@ -1,5 +1,5 @@
 {
- "_help": "The AI reel kit's library: one entry per scene pattern in kit/scenes/. 'shows' is the idea the pattern makes visible; 'not_for' is what it can't show, so a writer knows when nothing fits. The producer picks scenes from here and logs a gap when no entry shows a line (content/lab/scenes.py). A new scene joins by adding its file and its entry in the same change; `python -P ai/catalog_check.py` fails when the two disagree. 'opens' = may be the first scene of a reel. 'fixed' = has a fixed place at the end. A scene with \"status\": \"proposed\" has been built and checked but Matteo has not seen it in a reel: it may be used in a sample, never in a reel that posts. Turning it live = deleting that field. `catalog_check.py --brief` leaves proposed scenes out, so a producer does not plan with them.",
+ "_help": "The AI reel kit's library: one entry per scene pattern in kit/scenes/. 'shows' is the idea the pattern makes visible; 'not_for' is what it can't show, so a writer knows when nothing fits. The producer picks scenes from here and logs a gap when no entry shows a line (content/lab/scenes.py). A new scene joins by adding its file and its entry in the same change; `python -P ai/catalog_check.py` fails when the two disagree. 'opens' = may be the first scene of a reel. 'fixed' = has a fixed place at the end. A scene with \"status\": \"proposed\" has been built and checked but Matteo has not seen it in a reel: it may be used in a sample, never in a reel that posts. Turning it live = deleting that field. `catalog_check.py --brief` leaves proposed scenes out, so a producer does not plan with them. Overlays (kit/overlays: the hook card, the chapter chips, the pixel transitions) are not scenes and are not listed here; build.py's docstring describes them.",
  "scenes": [
   {
    "type": "pile",
@@ -249,6 +249,50 @@
    "opens": false,
    "fixed": "second to last, when the script has the pay line",
    "added": "2026-11-30"
+  },
+  {
+   "type": "lock",
+   "name": "Message on the lock screen",
+   "shows": "A phone's lock screen, big in frame, and one message landing on it from a business: a reminder, a birthday, a reply at night. The viewer reads exactly what the customer reads; a tag under it can say how it got there (SENT AUTOMATICALLY), and confetti can make it a happy one.",
+   "not_for": "A conversation (more than one message), a call, anything the owner does by hand on screen, a long message (three short lines at most).",
+   "cues": [
+    "ping",
+    "tag"
+   ],
+   "text": [
+    "time",
+    "day",
+    "app",
+    "message",
+    "tag",
+    "confetti"
+   ],
+   "opens": true,
+   "added": "2026-12-02"
+  },
+  {
+   "type": "bars",
+   "name": "Slow day, filled",
+   "shows": "The owner's week as bars, one slow day tagged; a message to the regulars is written and sent, copies fly out, and the slow day's bar shoots up past the others. Quiet time turned busy by one message.",
+   "not_for": "Real figures (the bars are a shape, never numbers), more than one slow day, anything about money, a chart that has to be read.",
+   "cues": [
+    "compose",
+    "send",
+    "rise"
+   ],
+   "text": [
+    "title",
+    "days",
+    "heights",
+    "slow",
+    "slow_tag",
+    "after",
+    "head",
+    "message",
+    "button"
+   ],
+   "opens": true,
+   "added": "2026-12-02"
   },
   {
    "type": "cta",
