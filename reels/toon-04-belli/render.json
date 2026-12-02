@@ -1,0 +1,8 @@
+{
+ "scene": "toon_04_belli",
+ "sfx_cues": [
+  {"line": 2, "word": "fires", "sfx": "thud"},
+  {"line": 5, "word": "brings", "offset": 0.6, "sfx": "drop"},
+  {"line": 7, "word": "king", "sfx": "ding"}
+ ]
+}

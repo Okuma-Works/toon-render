@@ -1,0 +1,998 @@
+{
+"duration": 53.66,
+"lines": [
+{
+"voice": "narrator",
+"text": "A lawyer in San Francisco tells the whole street every time he wins.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Melvin Belli has just won another case.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "So up on his roof goes a Jolly Roger, and the cannon fires.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "The flag and the cannon announce the verdict, and the party after it.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Early on, an injured cable car gripman comes to him.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Belli doesn't only describe the accident. He brings a huge model of the intersection into court.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "The jury can see exactly what happened.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Life magazine calls him the King of Torts.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "A flag, a cannon, a model. He makes sure people can see the work.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Good work that nobody sees gets nobody hired.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "We work the same way. Before you pay a thing, we make the first version of your homepage.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Comment FIRST, and we'll make yours.",
+"beat": false
+}
+],
+"words": [
+{
+"w": "A",
+"s": 0.0,
+"e": 0.16,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "lawyer",
+"s": 0.24,
+"e": 0.48,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "in",
+"s": 0.56,
+"e": 0.64,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "San",
+"s": 0.72,
+"e": 0.88,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "Francisco",
+"s": 0.96,
+"e": 1.6,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "tells",
+"s": 1.68,
+"e": 1.92,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 2.0,
+"e": 2.16,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "whole",
+"s": 2.24,
+"e": 2.48,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "street",
+"s": 2.64,
+"e": 3.12,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "every",
+"s": 3.28,
+"e": 3.6,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "time",
+"s": 3.72,
+"e": 3.84,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "he",
+"s": 3.92,
+"e": 4.0,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "wins.",
+"s": 4.08,
+"e": 4.88,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "Melvin",
+"s": 4.98,
+"e": 5.38,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Belli",
+"s": 5.54,
+"e": 5.94,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "has",
+"s": 6.1,
+"e": 6.26,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "just",
+"s": 6.34,
+"e": 6.58,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "won",
+"s": 6.66,
+"e": 6.9,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "another",
+"s": 6.98,
+"e": 7.54,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "case.",
+"s": 7.78,
+"e": 8.34,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "So",
+"s": 8.44,
+"e": 8.76,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "up",
+"s": 8.84,
+"e": 8.92,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "on",
+"s": 9.0,
+"e": 9.08,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 9.2,
+"e": 9.32,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "roof",
+"s": 9.48,
+"e": 9.64,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "goes",
+"s": 9.72,
+"e": 9.88,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 9.96,
+"e": 10.12,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "Jolly",
+"s": 10.2,
+"e": 10.44,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "Roger,",
+"s": 10.52,
+"e": 11.293,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 11.347,
+"e": 11.4,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 11.48,
+"e": 11.56,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "cannon",
+"s": 11.64,
+"e": 12.12,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "fires.",
+"s": 12.2,
+"e": 13.24,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "The",
+"s": 13.34,
+"e": 13.5,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "flag",
+"s": 13.58,
+"e": 13.98,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 14.06,
+"e": 14.14,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 14.18,
+"e": 14.22,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "cannon",
+"s": 14.3,
+"e": 14.7,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "announce",
+"s": 14.78,
+"e": 15.26,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 15.34,
+"e": 15.42,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "verdict,",
+"s": 15.5,
+"e": 16.3,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 16.38,
+"e": 16.46,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 16.5,
+"e": 16.54,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "party",
+"s": 16.62,
+"e": 17.1,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "after",
+"s": 17.18,
+"e": 17.5,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "it.",
+"s": 17.58,
+"e": 18.14,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "Early",
+"s": 18.24,
+"e": 18.56,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "on,",
+"s": 18.64,
+"e": 19.12,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "an",
+"s": 19.2,
+"e": 19.28,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "injured",
+"s": 19.36,
+"e": 19.68,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "cable",
+"s": 19.76,
+"e": 20.08,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "car",
+"s": 20.16,
+"e": 20.4,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "gripman",
+"s": 20.48,
+"e": 20.96,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "comes",
+"s": 21.04,
+"e": 21.28,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "to",
+"s": 21.36,
+"e": 21.44,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "him.",
+"s": 21.56,
+"e": 21.92,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "Belli",
+"s": 22.02,
+"e": 22.42,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "doesn't",
+"s": 22.54,
+"e": 22.82,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "only",
+"s": 22.9,
+"e": 23.14,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "describe",
+"s": 23.22,
+"e": 23.7,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 23.78,
+"e": 23.86,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "accident.",
+"s": 23.98,
+"e": 24.82,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 24.9,
+"e": 24.98,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "brings",
+"s": 25.06,
+"e": 25.3,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 25.38,
+"e": 25.54,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "huge",
+"s": 25.62,
+"e": 25.94,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "model",
+"s": 26.1,
+"e": 26.42,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 26.46,
+"e": 26.5,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 26.58,
+"e": 26.66,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "intersection",
+"s": 26.74,
+"e": 27.46,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "into",
+"s": 27.58,
+"e": 27.7,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "court.",
+"s": 27.78,
+"e": 28.5,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "The",
+"s": 28.6,
+"e": 28.68,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "jury",
+"s": 28.84,
+"e": 29.16,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "can",
+"s": 29.28,
+"e": 29.4,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "see",
+"s": 29.48,
+"e": 29.72,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "exactly",
+"s": 29.8,
+"e": 30.52,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "what",
+"s": 30.6,
+"e": 30.68,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "happened.",
+"s": 30.76,
+"e": 31.64,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "Life",
+"s": 31.74,
+"e": 32.06,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "magazine",
+"s": 32.14,
+"e": 32.7,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "calls",
+"s": 32.86,
+"e": 33.02,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "him",
+"s": 33.1,
+"e": 33.34,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 33.42,
+"e": 33.58,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "King",
+"s": 33.66,
+"e": 33.9,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 34.02,
+"e": 34.14,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "Torts.",
+"s": 34.18,
+"e": 35.1,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "A",
+"s": 35.28,
+"e": 35.36,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "flag,",
+"s": 35.44,
+"e": 36.16,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 36.2,
+"e": 36.24,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "cannon,",
+"s": 36.32,
+"e": 37.04,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 37.08,
+"e": 37.12,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "model.",
+"s": 37.2,
+"e": 38.08,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 38.16,
+"e": 38.24,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "makes",
+"s": 38.32,
+"e": 38.56,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "sure",
+"s": 38.64,
+"e": 38.96,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "people",
+"s": 39.04,
+"e": 39.28,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "can",
+"s": 39.36,
+"e": 39.6,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "see",
+"s": 39.68,
+"e": 39.84,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 39.92,
+"e": 40.0,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "work.",
+"s": 40.2,
+"e": 40.8,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "Good",
+"s": 40.9,
+"e": 41.14,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "work",
+"s": 41.22,
+"e": 41.46,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "that",
+"s": 41.58,
+"e": 41.7,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "nobody",
+"s": 41.78,
+"e": 42.18,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "sees",
+"s": 42.26,
+"e": 42.82,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "gets",
+"s": 42.9,
+"e": 43.22,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "nobody",
+"s": 43.3,
+"e": 43.7,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "hired.",
+"s": 43.78,
+"e": 44.66,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "We",
+"s": 44.76,
+"e": 45.0,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "work",
+"s": 45.12,
+"e": 45.24,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 45.32,
+"e": 45.48,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "same",
+"s": 45.64,
+"e": 45.8,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "way.",
+"s": 46.16,
+"e": 46.653,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "Before",
+"s": 46.787,
+"e": 46.92,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "you",
+"s": 47.0,
+"e": 47.08,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "pay",
+"s": 47.16,
+"e": 47.24,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 47.32,
+"e": 47.4,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "thing,",
+"s": 47.48,
+"e": 48.12,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "we",
+"s": 48.2,
+"e": 48.36,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 48.44,
+"e": 48.52,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 48.6,
+"e": 48.76,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "first",
+"s": 48.84,
+"e": 49.16,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "version",
+"s": 49.24,
+"e": 49.56,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 49.64,
+"e": 49.72,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "your",
+"s": 49.8,
+"e": 49.88,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "homepage.",
+"s": 50.4,
+"e": 51.0,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "Comment",
+"s": 51.1,
+"e": 51.5,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "FIRST,",
+"s": 51.58,
+"e": 52.22,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 52.3,
+"e": 52.38,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "we'll",
+"s": 52.46,
+"e": 52.62,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 52.7,
+"e": 52.86,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "yours.",
+"s": 52.94,
+"e": 53.74,
+"line": 11,
+"voice": "narrator"
+}
+]
+}

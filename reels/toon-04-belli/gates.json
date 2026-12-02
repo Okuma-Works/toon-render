@@ -1,0 +1,41 @@
+{
+ "loudness": {
+  "ok": true,
+  "before_lufs": -21.97,
+  "before_tp": -5.52,
+  "after_lufs": -14.11,
+  "after_tp": -0.59
+ },
+ "pace": {
+  "ok": true,
+  "cuts": 25,
+  "cues": 0,
+  "duration": 55.2,
+  "gaps": [],
+  "longest_still": 2.97,
+  "still_at": 52.2
+ },
+ "voice": {
+  "ok": true,
+  "words": 133,
+  "seconds": 53.66,
+  "talking": 47.11,
+  "wps": 2.82,
+  "onsets_per_s": 4.73,
+  "longest_pause": 0.51,
+  "pauses_over_0.4": 4
+ },
+ "beat": {
+  "ok": null,
+  "bed": "toon/managing-mischief.mp3",
+  "title": "Managing Mischief",
+  "offset": 0.15,
+  "mode": "under",
+  "beat": "free",
+  "bpm": 117.5,
+  "events": 11,
+  "on_beat": 0.364,
+  "before": 0.273,
+  "of": "the first word of each spoken line"
+ }
+}
