@@ -1,0 +1,22 @@
+{
+  "format": "ai",
+  "beat": "grid",
+  "accent": ["message", "last", "assistant", "budget", "plan", "two", "salon", "nothing"],
+  "hold": 3.3,
+  "scenes": [
+    {"type": "stack", "start": {"line": 0},
+     "items": [
+       {"label": "Enquiry", "glyph": "chat", "cue": {"line": 0, "offset": 0.1}},
+       {"label": "Hands full", "glyph": "ad", "cue": {"line": 0, "word": "message"}},
+       {"label": "After closing", "glyph": "calendar", "cue": {"line": 1, "word": "last"}}
+     ]},
+    {"type": "call", "start": {"line": 2},
+     "cues": {"tap": {"line": 2, "word": "talk", "offset": 0.06}, "pick": {"line": 3, "word": "answers"}, "readback": {"line": 4, "word": "says"}}},
+    {"type": "clock", "start": {"line": 5},
+     "cues": {"plan": {"line": 5, "word": "plan"}, "h48": {"line": 6, "word": "two"}, "work": {"line": 6, "word": "first"}, "biz": {"line": 6, "word": "salon"}}},
+    {"type": "zero", "start": {"line": 7},
+     "cues": {"nothing": {"line": 7, "word": "nothing"}, "until": {"line": 7, "word": "until"}, "seen": {"line": 7, "word": "seen"}}},
+    {"type": "cta", "start": {"line": 8}, "cues": {"hit": {"line": 8, "word": "first"}},
+     "text": {"keyword": "FIRST", "head": "Comment", "sub": ["We'll make the first version", "of your homepage. Free, in 48 hours."]}}
+  ]
+}
