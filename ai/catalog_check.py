@@ -2,6 +2,8 @@
 
     python -P ai/catalog_check.py            every scene with what it shows and how often reels have used it
     python -P ai/catalog_check.py --brief    one line per scene (what a writer reads before planning)
+    ... --brief --live <file>                also the proposed scenes a brand has made live (its lab's live-formats.json,
+                                             key live_scenes): each brand decides for itself, the kit stays shared
 
 Exit 1 when a scene file has no entry, an entry has no file, an entry misses a required field, or an entry names a
 cue its file never reads. Counts come from reels/*/render.json; nothing is stored, so they can't go stale.
@@ -59,9 +61,15 @@ def problems(scenes):
 def main():
     scenes, used = load(), uses()
     if "--brief" in sys.argv:
-        held = [s["type"] for s in scenes if s.get("status") == "proposed"]
+        live = set()
+        if "--live" in sys.argv:
+            try:
+                live = set(json.loads(pathlib.Path(sys.argv[sys.argv.index("--live") + 1]).read_text(encoding="utf-8")).get("live_scenes", []))
+            except (IndexError, FileNotFoundError, ValueError):
+                live = set()                          # no decisions yet: nothing proposed is listed
+        held = [s["type"] for s in scenes if s.get("status") == "proposed" and s["type"] not in live]
         for s in scenes:
-            if s.get("status") == "proposed":
+            if s.get("status") == "proposed" and s["type"] not in live:
                 continue                              # built and checked, not yet seen by Matteo: not for a reel that posts
             where = f" [{s['fixed']}]" if s.get("fixed") else (" [can open]" if s.get("opens") else "")
             print(f"{s['type']}: {s['shows']} Not for: {s['not_for']}{where}")
