@@ -46,7 +46,7 @@ jobs:
           case "$SCRIPT" in *[!a-z0-9_-]*|"") echo "bad script name"; exit 1;; esac
           test -f "blender/$SCRIPT.py"
           bash blender/cloud.sh install
-          sudo apt-get install -y -qq ffmpeg > /dev/null
+          command -v ffmpeg > /dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null; }
 
       - name: Preview (always first)
         run: |
