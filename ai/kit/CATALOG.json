@@ -101,7 +101,7 @@
    "text": [],
    "opens": true,
    "added": "2026-12-01",
-   "status": "proposed"
+   "status": "tool"
   },
   {
    "type": "look",
@@ -120,7 +120,7 @@
    ],
    "opens": true,
    "added": "2026-12-01",
-   "status": "proposed"
+   "status": "tool"
   },
   {
    "type": "turn",
@@ -141,7 +141,7 @@
    "opens": true,
    "added": "2026-12-01",
    "engine": "three.js 0.187.0 (kit/vendor). Software WebGL on the runner: measured, see reels/beat-02-turn",
-   "status": "proposed"
+   "status": "tool"
   },
   {
    "type": "pixel",
@@ -161,7 +161,7 @@
    ],
    "opens": true,
    "added": "2026-12-01",
-   "status": "proposed",
+   "status": "tool",
    "engine": "pixelfx 0.3.1 (kit/vendor), 135 x 240 pixels enlarged eight times"
   },
   {
@@ -176,7 +176,7 @@
    ],
    "opens": true,
    "added": "2026-12-01",
-   "status": "proposed",
+   "status": "tool",
    "engine": "CSS 3D in the page itself; adapted from video-shotcraft's PageCam (Apache-2.0)"
   },
   {
@@ -194,7 +194,7 @@
    ],
    "opens": true,
    "added": "2026-12-01",
-   "status": "proposed",
+   "status": "tool",
    "engine": "React Three Fiber + @react-three/rapier + @react-three/postprocessing (kit/vendor/r3f-drop.iife.min.js); the simulation is recorded at setup"
   },
   {
@@ -211,7 +211,7 @@
    ],
    "opens": true,
    "added": "2026-12-01",
-   "status": "proposed",
+   "status": "tool",
    "engine": "Blender 5.2 (EEVEE) from a script, blender/plates.py; rendered on the PC, not on the runner"
   },
   {
@@ -227,7 +227,7 @@
    "text": [],
    "opens": true,
    "added": "2026-12-02",
-   "status": "proposed",
+   "status": "tool",
    "engine": "p5.js 2.3.3 + p5.brush 2.2.3, driven by kit/painted/ (engine adapted from ClaudeAnimationBase, MIT; character and story ours)"
   },
   {

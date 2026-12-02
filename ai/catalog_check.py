@@ -2,6 +2,7 @@
 
     python -P ai/catalog_check.py            every scene with what it shows and how often reels have used it
     python -P ai/catalog_check.py --brief    one line per scene (what a writer reads before planning)
+    (scenes with "status": "tool" are listed apart: used only when a reel needs one)
     ... --brief --live <file>                also the proposed scenes a brand has made live (its lab's live-formats.json,
                                              key live_scenes): each brand decides for itself, the kit stays shared
 
@@ -68,17 +69,21 @@ def main():
             except (IndexError, FileNotFoundError, ValueError):
                 live = set()                          # no decisions yet: nothing proposed is listed
         held = [s["type"] for s in scenes if s.get("status") == "proposed" and s["type"] not in live]
+        line = lambda s: f"{s['type']}: {s['shows']} Not for: {s['not_for']}" + (f" [{s['fixed']}]" if s.get("fixed") else (" [can open]" if s.get("opens") else ""))
         for s in scenes:
-            if s.get("status") == "proposed" and s["type"] not in live:
-                continue                              # built and checked, not yet seen by Matteo: not for a reel that posts
-            where = f" [{s['fixed']}]" if s.get("fixed") else (" [can open]" if s.get("opens") else "")
-            print(f"{s['type']}: {s['shows']} Not for: {s['not_for']}{where}")
+            if not s.get("status") or s["type"] in live:
+                print(line(s))
+        tools = [s for s in scenes if s.get("status") == "tool" and s["type"] not in live]
+        if tools:
+            print("\nTools: only when this reel's idea needs exactly what one shows, at most one per reel, never because it is new.")
+            for s in tools:
+                print(line(s))
         if held:
             print(f"(not listed: {', '.join(held)}. Proposed scenes, for samples only until Matteo turns them live.)")
     else:
         for s in scenes:
             n = len(used.get(s["type"], []))
-            print(f"{s['type']:8} {s['name']:16} used in {n} reel{'s' if n != 1 else ''}, added {s.get('added')}" + (" [proposed]" if s.get("status") == "proposed" else ""))
+            print(f"{s['type']:8} {s['name']:16} used in {n} reel{'s' if n != 1 else ''}, added {s.get('added')}" + (f" [{s['status']}]" if s.get("status") else ""))
             print(f"         shows: {s['shows']}")
     bad = problems(scenes)
     for b in bad:
