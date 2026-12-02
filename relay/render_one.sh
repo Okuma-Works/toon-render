@@ -13,12 +13,23 @@ if [[ "$id" == toon-* ]]; then
   scene=$(python -c "import json;print(json.load(open('$r/render.json'))['scene'])")
   (cd toon && TOON_WORKERS="$workers" python -P "scenes/$scene.py" video)
   at=9
+elif [[ "$id" == pis-* ]]; then
+  # Premium Investment's reels (client-pis reel/build.mjs): a finished HyperFrames project, checked here, then rendered.
+  # Rendered on this public relay by Matteo's decision (2026-12-02). Their own brand: no kit, no voice.
+  (cd "$r/hf" && npx --yes hyperframes@0.10.2 check --json --safe-zone reels > ../check.json) || { echo "::error::$id failed hyperframes check"; cat "$r/check.json" | head -c 3000; exit 1; }
+  (cd "$r/hf" && npx --yes hyperframes@0.10.2 render -q standard -o ../out.mp4)
+  d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$r/out.mp4")
+  ffmpeg -v error -y -i "$r/out.mp4" -vf "fps=12/$d,scale=270:-1,tile=6x2" -frames:v 1 "$r/contact.jpg"
+  at=$(python -c "import json;print(json.load(open('$r/render.json')).get('cover_at', 1.6))")
 else
   bash ai/render.sh "$id" standard
   at=0.4
 fi
-# music: a public-domain bed (music/library.json, FreePD CC0) ducked under the voice, before the loudness gate
-python -P music/mix.py "$r/out.mp4" "$id" || echo "music bed skipped for $id"
+# music: a public-domain bed (music/library.json, FreePD CC0) ducked under the voice, before the loudness gate.
+# A pis reel gets music only when its spec named a bed (hf/music.json); never the Okuma rotation.
+if [[ "$id" != pis-* || -f "$r/hf/music.json" ]]; then
+  python -P music/mix.py "$r/out.mp4" "$id" || echo "music bed skipped for $id"
+fi
 # gates: post.mp4 at -14 LUFS / -1 dBTP plus a pace report; they flag, never block (fallback: the plain encode)
 python -P gates/render_gates.py "$r" || ffmpeg -v error -y -i "$r/out.mp4" -c:v libx264 -crf 22 -preset slow -pix_fmt yuv420p -c:a aac -b:a 160k -movflags +faststart "$r/post.mp4"
 ffmpeg -v error -y -ss "$at" -i "$r/out.mp4" -frames:v 1 -q:v 2 "$r/cover.jpg"
