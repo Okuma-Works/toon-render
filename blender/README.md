@@ -20,26 +20,47 @@ Then in the reel's render.json: `{"type": "clip", "start": {...}, "text": {"clip
 
 - **Preview before the long render**, every time, and look at the frames. The first preview of `plates.py` showed the
   top faces burnt out; the lights were turned down before a single full frame was spent.
-- **Where it renders.** On the PC it is free. The GitHub runner has no Blender and no GPU; a Blender render there
-  is not set up. A bigger scene goes to Colab or Runpod by the existing render rules: preview first, the cost quoted
-  and capped before anything is spent, small spend only with Matteo's OK.
+- **Where it renders.** On the PC it is free and has a graphics card (about 6 s a full-size frame). In the cloud
+  (see below) there is no graphics card: a quarter-size preview frame takes about 5 s, a full-size frame was not
+  measured and will be many times that. So: preview anywhere, the full clip on the PC, or by the Colab/Runpod
+  render rules for a bigger scene (preview first, the cost quoted and capped, small spend only with Matteo's OK).
 - **A clip's timing is fixed when it is rendered.** Write the reel's lines to the clip.
 - **Version notes go in the script.** Anything that differs between Blender versions is wrapped so the script says
   what it could not set (`PLATES NOTE: ...`) instead of stopping. Written and run on 5.2.3 LTS only.
 
-## Designing a scene by hand: mcp-for-blender (not installed)
+## In the cloud, with nobody's PC (`blender/cloud.sh`, `.github/workflows/blender.yml`)
 
-`ahujasid/mcp-for-blender` (GPL-3.0, commit `76da658ff1de`, read 2026-12-01: readme, terms, installer) lets Claude
-drive a live Blender on this PC, which is the way to *design* a set piece together with Matteo before it is written
-down as a script like the one above. It is **not installed**: installing on the PC waits for Matteo's word.
+    bash blender/cloud.sh install                         Blender 5.2.3 and a virtual screen, on any Linux machine
+    bash blender/cloud.sh render plates out --preview     a set piece script, no window
+    bash blender/cloud.sh bridge                          Blender with the mcp-for-blender add-on on localhost:9876
+    python3 blender/bridge_check.py                       proves Claude's bridge really reaches that Blender
 
-What installing it means, from its own files:
-- The website's one-line installer is a script piped into PowerShell. It installs `uv` if missing (already on this
-  PC) and runs `uvx mcp-for-blender@latest setup`, which configures the MCP clients and the Blender add-on. Use
-  `uvx mcp-for-blender setup` directly, and pin the version (2.4.0 is the wheel in the repository) instead of
-  `@latest`.
-- It sends a small anonymous usage record by default (an install id, the tool used, whether it worked, versions).
-  `DISABLE_TELEMETRY=true` in the server's environment turns that off; set it. Sending scene content, prompts and
-  screenshots is opt-in and stays off: never turn it on, above all with a client's scene open.
+- **A run on GitHub**: Actions, `blender`, Run workflow (script `plates`; tick "full" for the whole clip, "bridge"
+  for the bridge check). The result is an artifact: the frames, a contact sheet, the measurements. Measured
+  2026-12-02 (run 46808505944, 4 cores, no graphics card): 12 preview frames in 1 min 9 s, 2.1 GB peak; the bridge
+  check passed (Claude's server listed its tools, read the scene, made a cube and read it back).
+- **A Claude cloud session** with this repository attached: `.mcp.json` declares the `blender` server (pinned,
+  telemetry off). Run `bash blender/cloud.sh bridge` first, then Claude can look at and change the scene. Proven
+  on a GitHub cloud machine; **not yet tried inside a claude.ai cloud session**, whose network rules may refuse
+  the Blender download (then: allow `download.blender.org` in that environment).
+- The bridge listens on localhost only. Never open it to the network: its `execute_blender_code` tool runs any
+  Python inside Blender.
+
+## Designing a scene with Claude: mcp-for-blender (installed on the PC 2026-12-02, on Matteo's word)
+
+`ahujasid/mcp-for-blender` (GPL-3.0; version 2.4.0 pinned; repository read at commit `76da658ff1de`) lets Claude
+drive a live Blender. On the PC: the add-on is in Blender 5.2's add-ons folder and enabled, and Claude Code has
+the server for every project (`claude mcp get blender`): `uvx mcp-for-blender@2.4.0` with
+`DISABLE_TELEMETRY=true`. To use it: open Blender (the add-on starts its listener by itself), then ask Claude in
+any session on the PC. Remove with `claude mcp remove blender -s user`.
+
+How it was installed, and why not with its own `setup`: `setup` would have added an unpinned copy to four apps
+(Claude Desktop, Claude Code, VS Code, Antigravity) with telemetry on. So: `install-addon`, the add-on enabled
+once from the command line, and one `claude mcp add` with the version and the telemetry switch.
+
+- The add-on's own "Allow Telemetry" (prompts, code, screenshots) is off by default and stays off: never turn it
+  on, above all with a client's scene open.
 - Its `execute_blender_code` tool runs any Python inside Blender. Save first; never with a client's only copy open.
+- A scene designed this way is written down as a script like `plates.py` before it is used in a reel, so it can
+  be rendered again by anyone, anywhere.
 - GPL-3.0 covers the add-on and server. Scripts we write and clips we render are ours; we do not ship its code.
