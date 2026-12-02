@@ -1,0 +1,20 @@
+{
+  "format": "ai",
+  "accent": ["website", "joiner", "assistant", "plan", "frames", "forty-eight", "homepage", "fixed", "nothing"],
+  "hold": 3.3,
+  "scenes": [
+    {"type": "clock", "start": {"line": 0},
+     "cues": {"biz": {"line": 1, "word": "ours"}, "plan": {"line": 3, "word": "plan"}, "h24": {"line": 4, "word": "midway"},
+              "frames": {"line": 4, "word": "first"}, "h48": {"line": 5, "word": "forty"}, "work": {"line": 5, "word": "first"}},
+     "text": {"unit": "Nothing due yet", "plan": "The plan", "tag": "Made for you"}},
+    {"type": "stack", "start": {"line": 6},
+     "items": [
+       {"label": "Homepage", "glyph": "browser", "cue": {"line": 6, "word": "homepage"}},
+       {"label": "Reel", "glyph": "reel", "cue": {"line": 6, "word": "reel"}}
+     ]},
+    {"type": "zero", "start": {"line": 7},
+     "cues": {"nothing": {"line": 8, "word": "nothing"}, "until": {"line": 8, "word": "until"}, "seen": {"line": 8, "word": "seen"}}},
+    {"type": "cta", "start": {"line": 9}, "cues": {"hit": {"line": 9, "word": "first"}},
+     "text": {"keyword": "FIRST", "head": "Comment", "sub": ["We'll make the first version", "of your homepage. Free, in 48 hours."]}}
+  ]
+}

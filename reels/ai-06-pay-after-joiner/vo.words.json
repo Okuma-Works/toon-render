@@ -1,0 +1,568 @@
+{
+"duration": 31.7,
+"lines": [
+{
+"voice": "narrator",
+"text": "Pay for a website you haven't seen?",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "A joiner tried ours instead.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "He pressed \"Talk to us now\". The assistant read his business back.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Then a one-page plan, his to change.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Midway, his first frames.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Then, within forty-eight hours, his first version.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "His was a homepage. Yours could be a reel.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "If he wants it, the price is fixed.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "And you pay nothing until you've seen it.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Comment FIRST, and we'll make yours.",
+"beat": false
+}
+],
+"words": [
+{
+"w": "Pay",
+"s": 0.0,
+"e": 0.24,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "for",
+"s": 0.32,
+"e": 0.4,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 0.48,
+"e": 0.56,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "website",
+"s": 0.64,
+"e": 1.12,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "you",
+"s": 1.2,
+"e": 1.36,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "haven't",
+"s": 1.44,
+"e": 1.68,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "seen?",
+"s": 1.84,
+"e": 2.48,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "A",
+"s": 2.58,
+"e": 2.66,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "joiner",
+"s": 2.74,
+"e": 3.14,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "tried",
+"s": 3.22,
+"e": 3.54,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "ours",
+"s": 3.62,
+"e": 3.94,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "instead.",
+"s": 4.02,
+"e": 4.9,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 5.0,
+"e": 5.16,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "pressed",
+"s": 5.36,
+"e": 5.56,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "\"Talk",
+"s": 5.8,
+"e": 6.04,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "to",
+"s": 6.12,
+"e": 6.2,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "us",
+"s": 6.28,
+"e": 6.44,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "now\".",
+"s": 6.52,
+"e": 7.4,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "The",
+"s": 7.44,
+"e": 7.48,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "assistant",
+"s": 7.56,
+"e": 8.12,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "read",
+"s": 8.2,
+"e": 8.44,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 8.52,
+"e": 8.68,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "business",
+"s": 8.88,
+"e": 9.08,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "back.",
+"s": 9.16,
+"e": 9.72,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "Then",
+"s": 9.82,
+"e": 9.98,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 10.06,
+"e": 10.22,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "one-page",
+"s": 10.3,
+"e": 10.86,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "plan,",
+"s": 10.94,
+"e": 11.62,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 11.66,
+"e": 12.06,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "to",
+"s": 12.14,
+"e": 12.22,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "change.",
+"s": 12.3,
+"e": 13.18,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "Midway,",
+"s": 13.28,
+"e": 14.16,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 14.28,
+"e": 14.4,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "first",
+"s": 14.48,
+"e": 14.8,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "frames.",
+"s": 14.88,
+"e": 15.76,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "Then,",
+"s": 15.86,
+"e": 16.5,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "within",
+"s": 16.7,
+"e": 16.9,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "forty-eight",
+"s": 16.98,
+"e": 17.46,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "hours,",
+"s": 17.62,
+"e": 18.18,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 18.26,
+"e": 18.42,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "first",
+"s": 18.5,
+"e": 18.82,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "version.",
+"s": 18.9,
+"e": 19.62,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "His",
+"s": 19.72,
+"e": 20.04,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "was",
+"s": 20.12,
+"e": 20.2,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 20.28,
+"e": 20.36,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "homepage.",
+"s": 20.72,
+"e": 21.48,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "Yours",
+"s": 21.52,
+"e": 21.88,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "could",
+"s": 21.96,
+"e": 22.12,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "be",
+"s": 22.16,
+"e": 22.2,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 22.28,
+"e": 22.36,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "reel.",
+"s": 22.44,
+"e": 23.08,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "If",
+"s": 23.18,
+"e": 23.34,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "he",
+"s": 23.42,
+"e": 23.5,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "wants",
+"s": 23.58,
+"e": 23.82,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "it,",
+"s": 23.9,
+"e": 24.34,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 24.38,
+"e": 24.46,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "price",
+"s": 24.54,
+"e": 24.86,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "is",
+"s": 25.02,
+"e": 25.18,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "fixed.",
+"s": 25.26,
+"e": 26.06,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "And",
+"s": 26.16,
+"e": 26.4,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "you",
+"s": 26.48,
+"e": 26.56,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "pay",
+"s": 26.64,
+"e": 26.88,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "nothing",
+"s": 26.96,
+"e": 27.44,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "until",
+"s": 27.52,
+"e": 27.84,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "you've",
+"s": 27.92,
+"e": 28.08,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "seen",
+"s": 28.16,
+"e": 28.32,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "it.",
+"s": 28.4,
+"e": 28.96,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "Comment",
+"s": 29.06,
+"e": 29.46,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "FIRST,",
+"s": 29.54,
+"e": 30.18,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 30.26,
+"e": 30.34,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "we'll",
+"s": 30.42,
+"e": 30.66,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 30.78,
+"e": 30.9,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "yours.",
+"s": 30.98,
+"e": 31.78,
+"line": 9,
+"voice": "narrator"
+}
+]
+}
