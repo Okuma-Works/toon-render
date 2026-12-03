@@ -1,0 +1,20 @@
+{
+  "format": "ai",
+  "accent": ["marketing", "asleep", "nine", "assistant", "page", "forty-eight", "first", "nothing"],
+  "hold": 3.3,
+  "scenes": [
+    {"type": "night", "start": {"line": 0},
+     "cues": {"ping": {"line": 0}, "question": {"line": 0}, "tomorrow": {"line": 2, "word": "answered"}, "reply": {"line": 2, "word": "nine"}},
+     "text": {"time1": "23:00", "time2": "09:00", "question": ["Boiler's gone.", "Can you come Friday?"], "reply": ["Sorry, just saw this!"],
+              "phone": ["1 new", "message"], "seen": "Seen 09:00"}},
+    {"type": "call", "start": {"line": 3},
+     "cues": {"tap": {"line": 3, "word": "now", "offset": 0.06}, "pick": {"line": 3, "word": "assistant"}, "readback": {"line": 4, "word": "repeats"}}},
+    {"type": "clock", "start": {"line": 5},
+     "cues": {"plan": {"line": 5, "word": "page"}, "h48": {"line": 6, "word": "forty"}, "work": {"line": 6, "word": "first"},
+              "biz": {"line": 6, "word": "ready"}}},
+    {"type": "zero", "start": {"line": 7},
+     "cues": {"nothing": {"line": 7, "word": "nothing"}, "until": {"line": 7, "word": "until"}, "seen": {"line": 7, "word": "seen"}}},
+    {"type": "cta", "start": {"line": 8}, "cues": {"hit": {"line": 8, "word": "first"}},
+     "text": {"keyword": "FIRST", "head": "Comment", "sub": ["We'll make the first version", "of your homepage. Free, in 48 hours."]}}
+  ]
+}
