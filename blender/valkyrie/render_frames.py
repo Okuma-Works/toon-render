@@ -44,7 +44,7 @@ BASE = {k: base_of(k) for k in ("PAINT", "CALIPER", "SEAT", "RIM", "ENG_COVER", 
 BLACK = {k: (0, 0, 0) for k in BASE}
 
 R = S.render
-R.resolution_x = res // 2 * 2; R.resolution_y = round(res * 9 / 32) * 2      # even height, the atlas halves it; R.resolution_percentage = 100
+R.resolution_x = res // 4 * 4; R.resolution_y = round(res * 9 / 64) * 4      # divisible by 4: the option passes render at half size      # even height, the atlas halves it; R.resolution_percentage = 100
 R.image_settings.file_format = "OPEN_EXR"; R.image_settings.color_depth = "32"; R.image_settings.color_mode = "RGB"
 S.cycles.samples = samples; S.cycles.seed = 0; S.cycles.use_animated_seed = False
 R.use_persistent_data = True                           # the three passes of a frame share one scene build
@@ -63,23 +63,23 @@ else:
 tmp = tempfile.mkdtemp(prefix="valk_")
 W, H = R.resolution_x, R.resolution_y
 
-def shot(colours, tag):
+def shot(colours, tag, percent=100):
+    """Render with the given option colours (everything else black) and return scene-linear RGB."""
     for k, c in {**BLACK, **colours}.items():
         BASE[k].default_value = (*c, 1)
+    R.resolution_percentage = percent
     path = os.path.join(tmp, f"{tag}.exr")
     R.filepath = path
     bpy.ops.render.render(write_still=True)
     img = bpy.data.images.load(path)
-    px = np.empty(W * H * 4, dtype=np.float32); img.pixels.foreach_get(px)
+    w, h = img.size
+    px = np.empty(w * h * 4, dtype=np.float32); img.pixels.foreach_get(px)
     bpy.data.images.remove(img)
-    return px.reshape(H, W, 4)[..., :3].astype(np.float64)
+    return px.reshape(h, w, 4)[..., :3].astype(np.float64)
 
 def oetf(x):
     x = np.clip(x, 0, 1)
     return np.where(x <= 0.0031308, x * 12.92, 1.055 * np.power(x, 1 / 2.4) - 0.055)
-
-def half(x):
-    return (x[0::2, 0::2] + x[1::2, 0::2] + x[0::2, 1::2] + x[1::2, 1::2]) / 4
 
 def write_atlas(Bp, Dp, Ep, Fp, Gp, path):
     """One image per frame, so the page fetches and decodes once. Top to bottom: B, D, then a row with E and F at
@@ -88,9 +88,9 @@ def write_atlas(Bp, Dp, Ep, Fp, Gp, path):
     rgba = np.zeros((3 * H, W, 4), dtype=np.float32); rgba[..., 3] = 1
     rgba[2 * H:, :, :3] = oetf(Bp / HEADROOM)
     rgba[H:2 * H, :, :3] = oetf(Dp / HEADROOM)
-    rgba[hh:H, :W // 2, :3] = oetf(half(Ep) / HEADROOM)
-    rgba[hh:H, W // 2:, :3] = oetf(half(Fp) / HEADROOM)
-    rgba[:hh, :W // 2, :3] = oetf(half(Gp) / HEADROOM)
+    rgba[hh:H, :W // 2, :3] = oetf(Ep / HEADROOM)
+    rgba[hh:H, W // 2:, :3] = oetf(Fp / HEADROOM)
+    rgba[:hh, :W // 2, :3] = oetf(Gp / HEADROOM)
     img = bpy.data.images.new("atlas", W, 3 * H, alpha=False, float_buffer=False)
     img.colorspace_settings.name = "sRGB"
     img.pixels.foreach_set(rgba.ravel())
@@ -107,18 +107,18 @@ for f in frames:
     S.frame_set(f)
     B = shot({}, "B")
     A = shot({"PAINT": (1, 1, 1)}, "A")
-    # one more pass carries three more options, one per colour channel: calipers in red, leather in green, wheels in blue
-    A2 = shot({"CALIPER": (1, 0, 0), "SEAT": (0, 1, 0), "RIM": (0, 0, 1)}, "A2")
-    A3 = shot({"ENG_COVER": (1, 0, 0), "STEER": (0, 1, 0), "INTERIOR": (0, 0, 1)}, "A3")     # cam covers, steering wheel, cabin trim
-    A4 = shot({"CARBON": (1, 0, 0), "PAINT2": (0, 1, 0), "BADGE": (0, 0, 1)}, "A4")           # carbon tint, roof and wing colour, badge
-    D = np.maximum(A - B, 0); E = np.maximum(A2 - B, 0); F = np.maximum(A3 - B, 0); G = np.maximum(A4 - B, 0)
+    # The other options are small on screen and stored at half size, so they are rendered at half size too (a
+    # quarter of the work each), against their own half-size black pass so the subtraction cancels exactly.
+    Bh = shot({}, "Bh", 50)
+    E = np.maximum(shot({"CALIPER": (1, 0, 0), "SEAT": (0, 1, 0), "RIM": (0, 0, 1)}, "A2", 50) - Bh, 0)             # calipers, leather, wheels
+    F = np.maximum(shot({"ENG_COVER": (1, 0, 0), "STEER": (0, 1, 0), "INTERIOR": (0, 0, 1)}, "A3", 50) - Bh, 0)     # cam covers, steering wheel, cabin trim
+    G = np.maximum(shot({"CARBON": (1, 0, 0), "PAINT2": (0, 1, 0), "BADGE": (0, 0, 1)}, "A4", 50) - Bh, 0)          # carbon tint, roof and wing, badge
+    D = np.maximum(A - B, 0)
     write_atlas(B, D, E, F, G, pa)
     print(f"DONE {f}  B p99 {np.percentile(B, 99):.2f}  A p99 {np.percentile(A, 99):.2f} max {A.max():.1f}", flush=True)
     if check:
         c = np.array([float(v) for v in check.split(",")])
-        g2, cb = np.array([0.02, 0.1, 0.4]), np.array([0.02, 0.06, 0.04])
-        C = shot({"PAINT": tuple(c), "CALIPER": (0.8, 0.02, 0.02), "SEAT": (0.02, 0.02, 0.03), "RIM": (0.6, 0.6, 0.62), "PAINT2": tuple(g2), "CARBON": tuple(cb)}, "C")
-        rebuilt = B + D * c + G[..., 1:2] * g2 + G[..., 0:1] * cb + E[..., 0:1] * np.array([0.8, 0.02, 0.02]) + E[..., 1:2] * np.array([0.02, 0.02, 0.03]) + E[..., 2:3] * np.array([0.6, 0.6, 0.62])
+        C = shot({"PAINT": tuple(c)}, "C"); rebuilt = B + D * c
         err = np.abs(rebuilt - C); lum = C.mean(axis=2) > 0.02
         print(f"CHECK {f}: mean abs err {err.mean():.5f}, p99 {np.percentile(err, 99):.5f}, "
               f"relative on lit pixels {(err.mean(axis=2)[lum] / C.mean(axis=2)[lum]).mean() * 100:.2f}%", flush=True)

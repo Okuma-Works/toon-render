@@ -22,8 +22,8 @@ on:
         description: "Render every Nth timeline frame (1 = all 644)"
         default: "1"
       chunks:
-        description: "How many chunks to split the film into (12 run at a time)"
-        default: "24"
+        description: "How many chunks to split the film into (16 run at a time)"
+        default: "32"
 
 permissions:
   contents: read
@@ -49,7 +49,7 @@ jobs:
     timeout-minutes: 350
     strategy:
       fail-fast: false
-      max-parallel: 12        # leaves runners free for the content relay and reel renders in this repo
+      max-parallel: 16        # leaves runners free for the content relay and reel renders in this repo
       matrix:
         chunk: ${{ fromJson(needs.plan.outputs.matrix) }}
     env:
