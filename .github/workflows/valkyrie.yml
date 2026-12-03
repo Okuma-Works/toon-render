@@ -1,0 +1,89 @@
+# Valkyrie scroll film: renders the frames for the landing page (five passes packed into one image each) on free
+# runners, split into chunks.
+# The scene file comes from this repo's "valkyrie-assets" release; the scripts live in blender/valkyrie/.
+# No graphics card here, so Cycles runs on the CPU. Always run with `probe: true` first: it renders two frames
+# and reports the time per frame, so the full run can be sized before it is started.
+name: valkyrie
+
+on:
+  workflow_dispatch:
+    inputs:
+      probe:
+        description: "Time two frames only (do this first)"
+        type: boolean
+        default: true
+      res:
+        description: "Frame width in pixels (height is 16:9)"
+        default: "1920"
+      samples:
+        description: "Cycles samples per pass"
+        default: "48"
+      step:
+        description: "Render every Nth timeline frame (1 = all 644)"
+        default: "1"
+      chunks:
+        description: "How many chunks to split the film into (12 run at a time)"
+        default: "24"
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - id: m
+        env:
+          PROBE: ${{ inputs.probe }}
+          CHUNKS: ${{ inputs.chunks }}
+        run: |
+          case "$CHUNKS" in *[!0-9]*|"") echo "bad chunks"; exit 1;; esac
+          n=$CHUNKS; [ "$PROBE" = "true" ] && n=1
+          echo "matrix=$(seq 0 $((n-1)) | jq -cs .)" >> "$GITHUB_OUTPUT"
+
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 12        # leaves runners free for the content relay and reel renders in this repo
+      matrix:
+        chunk: ${{ fromJson(needs.plan.outputs.matrix) }}
+    env:
+      RES: ${{ inputs.res }}
+      SAMPLES: ${{ inputs.samples }}
+      STEP: ${{ inputs.step }}
+      CHUNKS: ${{ inputs.chunks }}
+      PROBE: ${{ inputs.probe }}
+      CHUNK: ${{ matrix.chunk }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/okuma-blender
+          key: blender-5.2.3-linux-x64
+      - name: Blender and the scene
+        run: |
+          for v in "$RES" "$SAMPLES" "$STEP" "$CHUNKS"; do case "$v" in *[!0-9]*|"") echo "bad input"; exit 1;; esac; done
+          bash blender/cloud.sh install
+          curl -fsSL --retry 3 -o valkyrie.blend "https://github.com/${GITHUB_REPOSITORY}/releases/download/valkyrie-assets/valkyrie.blend"
+      - name: Render
+        run: |
+          BL="$HOME/.cache/okuma-blender/blender-5.2.3-linux-x64/blender"
+          if [ "$PROBE" = "true" ]; then range="--start 215 --end 516 --step 301"; else range="--step $STEP --seq --chunk $CHUNK/$CHUNKS"; fi
+          /usr/bin/time -v -o time.txt xvfb-run -a "$BL" -b valkyrie.blend --python blender/valkyrie/render_frames.py -- \
+            --out out --res "$RES" --samples "$SAMPLES" --device CPU --fmt webp --quality 84 $range | grep -E "DONE|Error|Traceback" | tee log.txt
+          n=$(ls out | wc -l)
+          { echo "chunk $CHUNK: $n frames in $(grep 'Elapsed (wall clock)' time.txt | awk '{print $NF}') on $(nproc) cores"; \
+            echo "peak memory: $(( $(grep 'Maximum resident' time.txt | awk '{print $NF}') / 1024 )) MB"; } | tee -a "$GITHUB_STEP_SUMMARY"
+          test "$n" -gt 0
+      - uses: actions/upload-artifact@v4
+        with:
+          name: valkyrie-frames-${{ matrix.chunk }}
+          path: out
+          retention-days: 14
