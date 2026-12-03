@@ -1,0 +1,25 @@
+{
+  "format": "ai",
+  "beat": "grid",
+  "accent": ["homepage", "kickoff", "catch-up", "assistant", "plan", "frames", "two days", "nothing"],
+  "hold": 3.3,
+  "scenes": [
+    {"type": "pile", "start": {"line": 0},
+     "items": [
+       {"kind": "site", "head": ["Fern &", "Petal"], "tag": "First version", "cue": {"line": 0, "word": "homepage"}},
+       {"kind": "note", "tab": "TUE 3PM", "lines": ["Kickoff", "meeting"], "cue": {"line": 1, "word": "kickoff"}},
+       {"kind": "phone", "lines": ["Catch-up", "call"], "cue": {"line": 1, "word": "then"}},
+       {"kind": "note", "tab": "AGAIN", "lines": ["Another", "meeting"], "bury": true, "cue": {"line": 1, "word": "catch"}}
+     ],
+     "punch": {"cue": {"line": 1, "end": true, "offset": -0.45}, "tag": "First version"}},
+    {"type": "call", "start": {"line": 2},
+     "cues": {"tap": {"line": 2, "word": "talk", "offset": 0.06}, "pick": {"line": 2, "word": "assistant"}, "readback": {"line": 3, "word": "says"}}},
+    {"type": "clock", "start": {"line": 4},
+     "cues": {"plan": {"line": 4, "word": "plan"}, "h24": {"line": 5, "word": "halfway"}, "frames": {"line": 5, "word": "frames"},
+              "h48": {"line": 5, "word": "two"}, "work": {"line": 5, "word": "version"}, "biz": {"line": 5, "word": "made"}}},
+    {"type": "zero", "start": {"line": 6},
+     "cues": {"nothing": {"line": 6, "word": "nothing"}, "until": {"line": 6, "word": "until"}, "seen": {"line": 6, "word": "seen"}}},
+    {"type": "cta", "start": {"line": 7, "offset": 0.4}, "cues": {"hit": {"line": 7, "word": "first"}},
+     "text": {"keyword": "FIRST", "head": "Comment", "sub": ["We'll make the first version", "of your homepage. Free, in 48 hours."]}}
+  ]
+}

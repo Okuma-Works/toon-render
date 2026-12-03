@@ -1,0 +1,48 @@
+{
+ "loudness": {
+  "ok": true,
+  "before_lufs": -19.69,
+  "before_tp": -3.49,
+  "after_lufs": -14.23,
+  "after_tp": -0.88
+ },
+ "pace": {
+  "ok": false,
+  "cuts": 1,
+  "cues": 23,
+  "duration": 39.2,
+  "gaps": [
+   [
+    13.48,
+    19.49
+   ]
+  ],
+  "longest_still": 4.8,
+  "still_at": 34.37
+ },
+ "voice": {
+  "ok": true,
+  "words": 76,
+  "seconds": 35.9,
+  "talking": 29.79,
+  "wps": 2.55,
+  "onsets_per_s": 5.04,
+  "longest_pause": 0.46,
+  "pauses_over_0.4": 3
+ },
+ "beat": {
+  "ok": null,
+  "bed": "ai/chronos.mp3",
+  "title": "Chronos",
+  "offset": 0.34,
+  "mode": "under",
+  "beat": "grid",
+  "bpm": 117.5,
+  "events": 22,
+  "on_beat": 0.591,
+  "on_half": 1.0,
+  "starts_on_beat": 0.75,
+  "before": 0.273,
+  "of": "scene starts and cues"
+ }
+}
