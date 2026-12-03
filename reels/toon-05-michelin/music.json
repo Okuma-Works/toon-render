@@ -1,0 +1,12 @@
+{
+ "bed": "toon/spring-chicken.mp3",
+ "title": "Spring Chicken",
+ "offset": 0.0,
+ "mode": "under",
+ "beat": "free",
+ "bpm": 86.1,
+ "events": 11,
+ "on_beat": 0.364,
+ "before": 0.364,
+ "of": "the first word of each spoken line"
+}

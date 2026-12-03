@@ -1,0 +1,1026 @@
+{
+"duration": 55.98,
+"lines": [
+{
+"voice": "narrator",
+"text": "A tyre dealer props up his workbench with a stack of free books.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "The story goes that Andr\u00e9 Michelin walks in and finds his own guide holding it up.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Twenty years earlier, he and \u00c9douard hand that guide out free.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "France, 1900. They make tyres, and they want people driving more.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "So they print about thirty-five thousand copies, with maps, mechanics, and hotels.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "More driving wears out more tyres.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "For twenty years, the guide stays free for everyone.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Then Andr\u00e9 sees it under that bench, and decides people only respect what they pay for.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "So he puts a price on it: seven francs.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "He gave first, until the gift was worth paying for.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "We work the same way. Before you pay a thing, we make the first version of your homepage.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Comment FIRST, and we'll make yours.",
+"beat": false
+}
+],
+"words": [
+{
+"w": "A",
+"s": 0.0,
+"e": 0.08,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "tyre",
+"s": 0.16,
+"e": 0.48,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "dealer",
+"s": 0.56,
+"e": 0.96,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "props",
+"s": 1.04,
+"e": 1.36,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "up",
+"s": 1.44,
+"e": 1.52,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 1.6,
+"e": 1.68,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "workbench",
+"s": 1.76,
+"e": 2.32,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "with",
+"s": 2.4,
+"e": 2.48,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 2.56,
+"e": 2.64,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "stack",
+"s": 2.84,
+"e": 3.04,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 3.12,
+"e": 3.2,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "free",
+"s": 3.28,
+"e": 3.52,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "books.",
+"s": 3.6,
+"e": 4.32,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "The",
+"s": 4.42,
+"e": 4.58,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "story",
+"s": 4.78,
+"e": 4.98,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "goes",
+"s": 5.06,
+"e": 5.46,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "that",
+"s": 5.58,
+"e": 5.7,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Andr\u00e9",
+"s": 5.78,
+"e": 6.1,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Michelin",
+"s": 6.22,
+"e": 6.74,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "walks",
+"s": 6.82,
+"e": 7.14,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "in",
+"s": 7.22,
+"e": 7.46,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 7.54,
+"e": 7.7,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "finds",
+"s": 7.78,
+"e": 8.1,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 8.18,
+"e": 8.26,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "own",
+"s": 8.34,
+"e": 8.58,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "guide",
+"s": 8.78,
+"e": 8.98,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "holding",
+"s": 9.14,
+"e": 9.3,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "it",
+"s": 9.38,
+"e": 9.46,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "up.",
+"s": 9.54,
+"e": 10.02,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Twenty",
+"s": 10.12,
+"e": 10.36,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "years",
+"s": 10.52,
+"e": 10.76,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "earlier,",
+"s": 10.84,
+"e": 11.56,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "he",
+"s": 11.64,
+"e": 11.88,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 11.96,
+"e": 12.12,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "\u00c9douard",
+"s": 12.16,
+"e": 12.76,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "hand",
+"s": 12.84,
+"e": 13.08,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "that",
+"s": 13.16,
+"e": 13.32,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "guide",
+"s": 13.4,
+"e": 13.64,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "out",
+"s": 13.76,
+"e": 13.88,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "free.",
+"s": 13.96,
+"e": 14.6,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "France,",
+"s": 14.7,
+"e": 15.5,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "1900.",
+"s": 15.58,
+"e": 17.02,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "They",
+"s": 17.1,
+"e": 17.18,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 17.26,
+"e": 17.5,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "tyres,",
+"s": 17.66,
+"e": 18.3,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 18.34,
+"e": 18.38,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "they",
+"s": 18.46,
+"e": 18.54,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "want",
+"s": 18.62,
+"e": 18.78,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "people",
+"s": 18.86,
+"e": 19.18,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "driving",
+"s": 19.26,
+"e": 19.74,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "more.",
+"s": 19.9,
+"e": 20.38,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "So",
+"s": 20.48,
+"e": 20.72,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "they",
+"s": 20.8,
+"e": 20.88,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "print",
+"s": 21.0,
+"e": 21.12,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "about",
+"s": 21.2,
+"e": 21.52,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "thirty-five",
+"s": 21.6,
+"e": 22.4,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "thousand",
+"s": 22.48,
+"e": 22.88,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "copies,",
+"s": 22.96,
+"e": 23.72,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "with",
+"s": 23.76,
+"e": 23.92,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "maps,",
+"s": 24.0,
+"e": 24.52,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "mechanics,",
+"s": 24.56,
+"e": 25.333,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 25.387,
+"e": 25.44,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "hotels.",
+"s": 25.6,
+"e": 26.56,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "More",
+"s": 26.66,
+"e": 26.9,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "driving",
+"s": 26.98,
+"e": 27.54,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "wears",
+"s": 27.7,
+"e": 28.02,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "out",
+"s": 28.1,
+"e": 28.34,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "more",
+"s": 28.42,
+"e": 28.66,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "tyres.",
+"s": 28.74,
+"e": 29.62,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "For",
+"s": 29.72,
+"e": 29.96,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "twenty",
+"s": 30.04,
+"e": 30.36,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "years,",
+"s": 30.52,
+"e": 31.16,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 31.24,
+"e": 31.32,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "guide",
+"s": 31.48,
+"e": 31.64,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "stays",
+"s": 31.72,
+"e": 32.04,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "free",
+"s": 32.12,
+"e": 32.44,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "for",
+"s": 32.56,
+"e": 32.68,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "everyone.",
+"s": 32.76,
+"e": 33.56,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "Then",
+"s": 33.66,
+"e": 33.9,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "Andr\u00e9",
+"s": 34.06,
+"e": 34.54,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "sees",
+"s": 34.62,
+"e": 34.86,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "it",
+"s": 34.94,
+"e": 35.1,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "under",
+"s": 35.34,
+"e": 35.5,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "that",
+"s": 35.62,
+"e": 35.74,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "bench,",
+"s": 35.98,
+"e": 36.54,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 36.62,
+"e": 36.7,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "decides",
+"s": 36.82,
+"e": 37.26,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "people",
+"s": 37.46,
+"e": 37.66,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "only",
+"s": 37.74,
+"e": 38.06,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "respect",
+"s": 38.38,
+"e": 38.7,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "what",
+"s": 38.78,
+"e": 38.94,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "they",
+"s": 39.02,
+"e": 39.1,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "pay",
+"s": 39.18,
+"e": 39.42,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "for.",
+"s": 39.5,
+"e": 39.98,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "So",
+"s": 40.08,
+"e": 40.24,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "he",
+"s": 40.32,
+"e": 40.4,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "puts",
+"s": 40.52,
+"e": 40.64,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 40.72,
+"e": 40.8,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "price",
+"s": 41.0,
+"e": 41.2,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "on",
+"s": 41.24,
+"e": 41.28,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "it:",
+"s": 41.36,
+"e": 42.0,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "seven",
+"s": 42.08,
+"e": 42.4,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "francs.",
+"s": 42.48,
+"e": 43.28,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 43.38,
+"e": 43.54,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "gave",
+"s": 43.58,
+"e": 43.86,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "first,",
+"s": 43.94,
+"e": 44.66,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "until",
+"s": 44.82,
+"e": 44.98,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 45.06,
+"e": 45.14,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "gift",
+"s": 45.3,
+"e": 45.46,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "was",
+"s": 45.54,
+"e": 45.78,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "worth",
+"s": 45.94,
+"e": 46.1,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "paying",
+"s": 46.18,
+"e": 46.5,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "for.",
+"s": 46.58,
+"e": 47.14,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "We",
+"s": 47.24,
+"e": 47.4,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "work",
+"s": 47.48,
+"e": 47.72,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 47.8,
+"e": 47.88,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "same",
+"s": 47.96,
+"e": 48.2,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "way.",
+"s": 48.28,
+"e": 49.0,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "Before",
+"s": 49.16,
+"e": 49.32,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "you",
+"s": 49.4,
+"e": 49.48,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "pay",
+"s": 49.56,
+"e": 49.64,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 49.72,
+"e": 49.88,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "thing,",
+"s": 50.2,
+"e": 50.6,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "we",
+"s": 50.68,
+"e": 50.76,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 50.84,
+"e": 51.0,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 51.08,
+"e": 51.24,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "first",
+"s": 51.32,
+"e": 51.56,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "version",
+"s": 51.64,
+"e": 51.96,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 52.0,
+"e": 52.04,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "your",
+"s": 52.12,
+"e": 52.2,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "homepage.",
+"s": 52.28,
+"e": 53.32,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "Comment",
+"s": 53.42,
+"e": 53.82,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "FIRST,",
+"s": 53.9,
+"e": 54.54,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 54.62,
+"e": 54.78,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "we'll",
+"s": 54.82,
+"e": 55.02,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 55.14,
+"e": 55.26,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "yours.",
+"s": 55.34,
+"e": 56.06,
+"line": 11,
+"voice": "narrator"
+}
+]
+}

@@ -1,0 +1,7 @@
+{
+ "scene": "toon_05_michelin",
+ "sfx_cues": [
+  {"line": 0, "word": "stack", "sfx": "drop"},
+  {"line": 8, "word": "francs", "sfx": "ding"}
+ ]
+}
