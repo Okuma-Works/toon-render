@@ -1,0 +1,12 @@
+{
+ "bed": "toon/maple-leaf-rag.mp3",
+ "title": "Maple Leaf Rag",
+ "offset": 0.13,
+ "mode": "under",
+ "beat": "free",
+ "bpm": 99.4,
+ "events": 9,
+ "on_beat": 0.444,
+ "before": 0.222,
+ "of": "the first word of each spoken line"
+}

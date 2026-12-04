@@ -1,0 +1,41 @@
+{
+ "loudness": {
+  "ok": true,
+  "before_lufs": -22.16,
+  "before_tp": -5.97,
+  "after_lufs": -14.05,
+  "after_tp": -0.85
+ },
+ "pace": {
+  "ok": true,
+  "cuts": 21,
+  "cues": 0,
+  "duration": 57.97,
+  "gaps": [],
+  "longest_still": 2.97,
+  "still_at": 54.97
+ },
+ "voice": {
+  "ok": true,
+  "words": 141,
+  "seconds": 56.34,
+  "talking": 48.62,
+  "wps": 2.9,
+  "onsets_per_s": 5.14,
+  "longest_pause": 0.79,
+  "pauses_over_0.4": 7
+ },
+ "beat": {
+  "ok": null,
+  "bed": "toon/maple-leaf-rag.mp3",
+  "title": "Maple Leaf Rag",
+  "offset": 0.13,
+  "mode": "under",
+  "beat": "free",
+  "bpm": 99.4,
+  "events": 9,
+  "on_beat": 0.444,
+  "before": 0.222,
+  "of": "the first word of each spoken line"
+ }
+}

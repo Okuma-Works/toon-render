@@ -1,0 +1,1044 @@
+{
+"duration": 56.34,
+"lines": [
+{
+"voice": "narrator",
+"text": "Why does a young man set the bones of a human foot on a shoe shop counter?",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Chicago, 1904. The manager looks at the skeleton, then at the man holding it.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "He is William Scholl. He sells shoes at Ruppert's, on Madison Street.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "There he watches customers with sore feet, and invents a small arch support.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Customers like it. But a metal plate in a box can't explain itself.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "So he stops describing the problem, and shows it. He points at the bones, and where the weight falls.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Later he goes bigger: ads in national magazines, and a Foot Comfort Week of his own.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Good work nobody sees stays on the shelf. He made the problem visible.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "We work the same way. Before you pay a thing, we make the first version of your homepage.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Comment FIRST, and we'll make yours.",
+"beat": false
+}
+],
+"words": [
+{
+"w": "Why",
+"s": 0.0,
+"e": 0.32,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "does",
+"s": 0.4,
+"e": 0.48,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 0.56,
+"e": 0.64,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "young",
+"s": 0.72,
+"e": 0.88,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "man",
+"s": 0.96,
+"e": 1.28,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "set",
+"s": 1.36,
+"e": 1.52,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 1.6,
+"e": 1.68,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "bones",
+"s": 1.76,
+"e": 2.08,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 2.12,
+"e": 2.16,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 2.24,
+"e": 2.32,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "human",
+"s": 2.4,
+"e": 2.72,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "foot",
+"s": 2.96,
+"e": 3.28,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "on",
+"s": 3.36,
+"e": 3.44,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 3.52,
+"e": 3.68,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "shoe",
+"s": 3.72,
+"e": 3.84,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "shop",
+"s": 3.92,
+"e": 4.16,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "counter?",
+"s": 4.24,
+"e": 5.04,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "Chicago,",
+"s": 5.14,
+"e": 6.1,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "1904.",
+"s": 6.18,
+"e": 7.94,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "The",
+"s": 7.98,
+"e": 8.02,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "manager",
+"s": 8.1,
+"e": 8.58,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "looks",
+"s": 8.66,
+"e": 8.9,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "at",
+"s": 8.94,
+"e": 8.98,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 9.06,
+"e": 9.14,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "skeleton,",
+"s": 9.22,
+"e": 10.1,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "then",
+"s": 10.18,
+"e": 10.5,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "at",
+"s": 10.58,
+"e": 10.74,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 10.78,
+"e": 10.82,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "man",
+"s": 10.9,
+"e": 11.14,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "holding",
+"s": 11.22,
+"e": 11.54,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "it.",
+"s": 11.62,
+"e": 12.1,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 12.2,
+"e": 12.36,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "is",
+"s": 12.44,
+"e": 12.6,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "William",
+"s": 12.68,
+"e": 13.08,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "Scholl.",
+"s": 13.16,
+"e": 14.12,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 14.2,
+"e": 14.28,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "sells",
+"s": 14.32,
+"e": 14.6,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "shoes",
+"s": 14.68,
+"e": 15.0,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "at",
+"s": 15.08,
+"e": 15.16,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "Ruppert's,",
+"s": 15.2,
+"e": 16.0,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "on",
+"s": 16.04,
+"e": 16.12,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "Madison",
+"s": 16.2,
+"e": 16.52,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "Street.",
+"s": 16.6,
+"e": 17.4,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "There",
+"s": 17.5,
+"e": 17.9,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "he",
+"s": 18.06,
+"e": 18.22,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "watches",
+"s": 18.26,
+"e": 18.62,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "customers",
+"s": 18.7,
+"e": 19.26,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "with",
+"s": 19.34,
+"e": 19.5,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "sore",
+"s": 19.66,
+"e": 19.98,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "feet,",
+"s": 20.06,
+"e": 20.7,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 20.74,
+"e": 20.78,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "invents",
+"s": 20.86,
+"e": 21.34,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 21.42,
+"e": 21.58,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "small",
+"s": 21.78,
+"e": 21.98,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "arch",
+"s": 22.06,
+"e": 22.3,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "support.",
+"s": 22.38,
+"e": 23.18,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "Customers",
+"s": 23.28,
+"e": 23.76,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "like",
+"s": 23.92,
+"e": 24.16,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "it.",
+"s": 24.28,
+"e": 24.88,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "But",
+"s": 24.96,
+"e": 25.04,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 25.08,
+"e": 25.12,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "metal",
+"s": 25.2,
+"e": 25.44,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "plate",
+"s": 25.52,
+"e": 25.84,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "in",
+"s": 25.88,
+"e": 25.92,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 26.0,
+"e": 26.08,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "box",
+"s": 26.16,
+"e": 26.64,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "can't",
+"s": 26.72,
+"e": 26.96,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "explain",
+"s": 27.04,
+"e": 27.44,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "itself.",
+"s": 27.52,
+"e": 28.32,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "So",
+"s": 28.42,
+"e": 28.58,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "he",
+"s": 28.7,
+"e": 28.82,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "stops",
+"s": 29.02,
+"e": 29.22,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "describing",
+"s": 29.34,
+"e": 29.86,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 29.94,
+"e": 30.02,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "problem,",
+"s": 30.34,
+"e": 30.74,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 30.82,
+"e": 30.9,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "shows",
+"s": 30.98,
+"e": 31.3,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "it.",
+"s": 31.38,
+"e": 32.1,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 32.18,
+"e": 32.26,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "points",
+"s": 32.42,
+"e": 32.58,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "at",
+"s": 32.62,
+"e": 32.66,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 32.74,
+"e": 32.82,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "bones,",
+"s": 32.9,
+"e": 33.5,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 33.54,
+"e": 33.78,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "where",
+"s": 33.86,
+"e": 33.94,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 34.02,
+"e": 34.1,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "weight",
+"s": 34.26,
+"e": 34.42,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "falls.",
+"s": 34.86,
+"e": 35.38,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "Later",
+"s": 35.48,
+"e": 35.88,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "he",
+"s": 36.12,
+"e": 36.2,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "goes",
+"s": 36.28,
+"e": 36.6,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "bigger:",
+"s": 36.68,
+"e": 37.56,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "ads",
+"s": 37.72,
+"e": 37.88,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "in",
+"s": 38.0,
+"e": 38.12,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "national",
+"s": 38.32,
+"e": 38.52,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "magazines,",
+"s": 38.6,
+"e": 39.4,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 39.44,
+"e": 39.48,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 39.56,
+"e": 39.72,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "Foot",
+"s": 39.8,
+"e": 39.88,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "Comfort",
+"s": 40.04,
+"e": 40.36,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "Week",
+"s": 40.44,
+"e": 40.68,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 40.76,
+"e": 40.84,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 40.96,
+"e": 41.08,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "own.",
+"s": 41.16,
+"e": 41.72,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "Good",
+"s": 41.82,
+"e": 42.06,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "work",
+"s": 42.14,
+"e": 42.38,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "nobody",
+"s": 42.54,
+"e": 42.94,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "sees",
+"s": 43.1,
+"e": 43.58,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "stays",
+"s": 43.74,
+"e": 44.06,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "on",
+"s": 44.14,
+"e": 44.22,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 44.26,
+"e": 44.3,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "shelf.",
+"s": 44.38,
+"e": 45.26,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 45.38,
+"e": 45.5,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "made",
+"s": 45.62,
+"e": 45.74,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 45.82,
+"e": 45.9,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "problem",
+"s": 46.18,
+"e": 46.46,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "visible.",
+"s": 46.9,
+"e": 47.42,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "We",
+"s": 47.52,
+"e": 47.76,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "work",
+"s": 47.88,
+"e": 48.0,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 48.08,
+"e": 48.24,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "same",
+"s": 48.32,
+"e": 48.56,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "way.",
+"s": 48.64,
+"e": 49.36,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "Before",
+"s": 49.56,
+"e": 49.76,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "you",
+"s": 49.8,
+"e": 49.84,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "pay",
+"s": 49.92,
+"e": 50.08,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 50.16,
+"e": 50.24,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "thing,",
+"s": 50.32,
+"e": 50.92,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "we",
+"s": 50.96,
+"e": 51.12,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 51.24,
+"e": 51.36,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 51.44,
+"e": 51.6,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "first",
+"s": 51.76,
+"e": 51.92,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "version",
+"s": 52.0,
+"e": 52.32,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 52.4,
+"e": 52.48,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "your",
+"s": 52.56,
+"e": 52.64,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "homepage.",
+"s": 53.16,
+"e": 53.76,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "Comment",
+"s": 53.86,
+"e": 54.18,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "FIRST,",
+"s": 54.34,
+"e": 54.98,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 55.06,
+"e": 55.14,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "we'll",
+"s": 55.22,
+"e": 55.38,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 55.46,
+"e": 55.62,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "yours.",
+"s": 55.7,
+"e": 56.42,
+"line": 9,
+"voice": "narrator"
+}
+]
+}

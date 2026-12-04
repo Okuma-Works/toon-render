@@ -1,0 +1,7 @@
+{
+ "scene": "toon_08_scholl",
+ "sfx_cues": [
+  {"line": 0, "word": "set", "sfx": "drop"},
+  {"line": 3, "word": "arch", "sfx": "pop"}
+ ]
+}
