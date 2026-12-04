@@ -1,0 +1,48 @@
+{
+ "loudness": {
+  "ok": true,
+  "before_lufs": -19.29,
+  "before_tp": -2.66,
+  "after_lufs": -14.11,
+  "after_tp": -0.6
+ },
+ "pace": {
+  "ok": false,
+  "cuts": 0,
+  "cues": 20,
+  "duration": 39.0,
+  "gaps": [
+   [
+    0.0,
+    6.57
+   ]
+  ],
+  "longest_still": 4.77,
+  "still_at": 34.2
+ },
+ "voice": {
+  "ok": true,
+  "words": 75,
+  "seconds": 35.68,
+  "talking": 29.93,
+  "wps": 2.51,
+  "onsets_per_s": 4.48,
+  "longest_pause": 0.42,
+  "pauses_over_0.4": 1
+ },
+ "beat": {
+  "ok": null,
+  "bed": "ai/motions.mp3",
+  "title": "Motions",
+  "offset": 0.47,
+  "mode": "under",
+  "beat": "grid",
+  "bpm": 123.0,
+  "events": 21,
+  "on_beat": 0.524,
+  "on_half": 0.905,
+  "starts_on_beat": 1.0,
+  "before": 0.238,
+  "of": "scene starts and cues"
+ }
+}
