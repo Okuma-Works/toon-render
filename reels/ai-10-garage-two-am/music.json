@@ -1,0 +1,14 @@
+{
+ "bed": "ai/inspiration.mp3",
+ "title": "Inspiration",
+ "offset": 0.12,
+ "mode": "under",
+ "beat": "free",
+ "bpm": 117.5,
+ "events": 19,
+ "on_beat": 0.421,
+ "on_half": 0.632,
+ "starts_on_beat": 0.75,
+ "before": 0.211,
+ "of": "scene starts and cues"
+}
