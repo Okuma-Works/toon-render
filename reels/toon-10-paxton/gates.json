@@ -1,0 +1,41 @@
+{
+ "loudness": {
+  "ok": true,
+  "before_lufs": -22.51,
+  "before_tp": -5.85,
+  "after_lufs": -14.03,
+  "after_tp": -0.89
+ },
+ "pace": {
+  "ok": true,
+  "cuts": 21,
+  "cues": 0,
+  "duration": 58.87,
+  "gaps": [],
+  "longest_still": 2.93,
+  "still_at": 55.9
+ },
+ "voice": {
+  "ok": true,
+  "words": 123,
+  "seconds": 57.38,
+  "talking": 47.28,
+  "wps": 2.6,
+  "onsets_per_s": 5.22,
+  "longest_pause": 0.58,
+  "pauses_over_0.4": 10
+ },
+ "beat": {
+  "ok": null,
+  "bed": "toon/frogs-legs-rag.mp3",
+  "title": "Frogs Legs Rag",
+  "offset": 0.3,
+  "mode": "under",
+  "beat": "free",
+  "bpm": 95.7,
+  "events": 9,
+  "on_beat": 0.333,
+  "before": 0.111,
+  "of": "the first word of each spoken line"
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "scene": "toon_10_paxton",
+ "sfx_cues": [
+  {"line": 1, "word": "rejects", "sfx": "thud"},
+  {"line": 5, "word": "build", "sfx": "drop"},
+  {"line": 5, "word": "yes", "sfx": "ding"},
+  {"line": 6, "word": "opens", "sfx": "pop"}
+ ]
+}

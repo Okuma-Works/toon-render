@@ -1,0 +1,918 @@
+{
+"duration": 57.38,
+"lines": [
+{
+"voice": "narrator",
+"text": "A gardener draws a palace on pink blotting paper, at a railway meeting.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Derby, June 1850. The exhibition hall has 245 plans, and the committee rejects every one.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "So it draws its own: brick, under an iron dome. Critics say it's too slow.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Paxton does not argue. He draws.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Within three weeks, his plans reach the commission.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Fox, Henderson and Company, builders, bid low to build it. In July, the commission says yes.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "The Crystal Palace opens May 1, 1851, within a year of the sketch.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Hundreds of plans waited. The winner brought a drawing, a price, a builder.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "We work the same way. Before you pay a thing, we make the first version of your homepage.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Comment FIRST, and we'll make yours.",
+"beat": false
+}
+],
+"words": [
+{
+"w": "A",
+"s": 0.0,
+"e": 0.16,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "gardener",
+"s": 0.28,
+"e": 0.64,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "draws",
+"s": 0.76,
+"e": 0.96,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 1.04,
+"e": 1.12,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "palace",
+"s": 1.24,
+"e": 1.68,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "on",
+"s": 1.8,
+"e": 1.92,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "pink",
+"s": 2.04,
+"e": 2.16,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "blotting",
+"s": 2.32,
+"e": 2.64,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "paper,",
+"s": 2.72,
+"e": 3.52,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "at",
+"s": 3.6,
+"e": 3.68,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 3.72,
+"e": 3.76,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "railway",
+"s": 3.84,
+"e": 4.24,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "meeting.",
+"s": 4.32,
+"e": 5.04,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "Derby,",
+"s": 5.14,
+"e": 5.94,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "June",
+"s": 6.02,
+"e": 6.42,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "1850.",
+"s": 6.58,
+"e": 8.02,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "The",
+"s": 8.06,
+"e": 8.1,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "exhibition",
+"s": 8.18,
+"e": 8.74,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "hall",
+"s": 8.82,
+"e": 9.06,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "has",
+"s": 9.14,
+"e": 9.46,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "245",
+"s": 9.54,
+"e": 11.06,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "plans,",
+"s": 11.14,
+"e": 12.02,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 12.1,
+"e": 12.18,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 12.22,
+"e": 12.26,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "committee",
+"s": 12.5,
+"e": 12.74,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "rejects",
+"s": 12.82,
+"e": 13.38,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "every",
+"s": 13.46,
+"e": 13.78,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "one.",
+"s": 13.94,
+"e": 14.58,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "So",
+"s": 14.68,
+"e": 14.92,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "it",
+"s": 15.0,
+"e": 15.08,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "draws",
+"s": 15.2,
+"e": 15.4,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "its",
+"s": 15.52,
+"e": 15.64,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "own:",
+"s": 15.72,
+"e": 16.52,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "brick,",
+"s": 16.6,
+"e": 17.24,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "under",
+"s": 17.32,
+"e": 17.56,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "an",
+"s": 17.64,
+"e": 17.8,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "iron",
+"s": 17.88,
+"e": 18.2,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "dome.",
+"s": 18.28,
+"e": 19.12,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "Critics",
+"s": 19.16,
+"e": 19.56,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "say",
+"s": 19.64,
+"e": 19.88,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "it's",
+"s": 19.96,
+"e": 20.2,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "too",
+"s": 20.32,
+"e": 20.44,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "slow.",
+"s": 20.52,
+"e": 21.4,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "Paxton",
+"s": 21.5,
+"e": 22.06,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "does",
+"s": 22.14,
+"e": 22.38,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "not",
+"s": 22.46,
+"e": 22.7,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "argue.",
+"s": 22.78,
+"e": 23.66,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 23.74,
+"e": 23.82,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "draws.",
+"s": 23.9,
+"e": 24.78,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "Within",
+"s": 24.88,
+"e": 25.28,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "three",
+"s": 25.36,
+"e": 25.6,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "weeks,",
+"s": 25.68,
+"e": 26.24,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 26.36,
+"e": 26.48,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "plans",
+"s": 26.56,
+"e": 26.96,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "reach",
+"s": 27.12,
+"e": 27.36,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 27.4,
+"e": 27.44,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "commission.",
+"s": 27.52,
+"e": 28.24,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "Fox,",
+"s": 28.42,
+"e": 29.06,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "Henderson",
+"s": 29.1,
+"e": 29.54,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 29.62,
+"e": 29.7,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "Company,",
+"s": 29.9,
+"e": 30.42,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "builders,",
+"s": 30.66,
+"e": 31.3,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "bid",
+"s": 31.42,
+"e": 31.54,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "low",
+"s": 31.62,
+"e": 31.94,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "to",
+"s": 32.02,
+"e": 32.1,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "build",
+"s": 32.18,
+"e": 32.34,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "it.",
+"s": 32.42,
+"e": 33.14,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "In",
+"s": 33.22,
+"e": 33.3,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "July,",
+"s": 33.54,
+"e": 34.1,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 34.18,
+"e": 34.26,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "commission",
+"s": 34.54,
+"e": 34.82,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "says",
+"s": 34.9,
+"e": 35.22,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "yes.",
+"s": 35.38,
+"e": 36.18,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "The",
+"s": 36.28,
+"e": 36.36,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "Crystal",
+"s": 36.44,
+"e": 36.76,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "Palace",
+"s": 36.84,
+"e": 37.32,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "opens",
+"s": 37.4,
+"e": 37.72,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "May",
+"s": 37.88,
+"e": 38.12,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "1,",
+"s": 38.2,
+"e": 38.84,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "1851,",
+"s": 38.92,
+"e": 40.48,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "within",
+"s": 40.52,
+"e": 40.76,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 40.84,
+"e": 40.92,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "year",
+"s": 41.0,
+"e": 41.24,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 41.32,
+"e": 41.4,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 41.48,
+"e": 41.56,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "sketch.",
+"s": 41.64,
+"e": 42.52,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "Hundreds",
+"s": 42.62,
+"e": 43.1,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 43.18,
+"e": 43.34,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "plans",
+"s": 43.42,
+"e": 43.82,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "waited.",
+"s": 43.9,
+"e": 44.86,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "The",
+"s": 44.94,
+"e": 45.02,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "winner",
+"s": 45.22,
+"e": 45.42,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "brought",
+"s": 45.5,
+"e": 45.66,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 45.74,
+"e": 45.82,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "drawing,",
+"s": 46.18,
+"e": 46.58,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 46.62,
+"e": 46.7,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "price,",
+"s": 46.78,
+"e": 47.46,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 47.5,
+"e": 47.58,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "builder.",
+"s": 47.66,
+"e": 48.46,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "We",
+"s": 48.56,
+"e": 48.64,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "work",
+"s": 48.72,
+"e": 48.96,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 49.04,
+"e": 49.2,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "same",
+"s": 49.36,
+"e": 49.52,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "way.",
+"s": 49.84,
+"e": 50.293,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "Before",
+"s": 50.427,
+"e": 50.56,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "you",
+"s": 50.64,
+"e": 50.72,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "pay",
+"s": 50.8,
+"e": 50.88,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 50.96,
+"e": 51.12,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "thing,",
+"s": 51.44,
+"e": 51.8,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "we",
+"s": 51.84,
+"e": 52.0,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 52.12,
+"e": 52.24,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 52.32,
+"e": 52.48,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "first",
+"s": 52.56,
+"e": 52.88,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "version",
+"s": 52.96,
+"e": 53.28,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 53.36,
+"e": 53.44,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "your",
+"s": 53.52,
+"e": 53.6,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "homepage.",
+"s": 53.68,
+"e": 54.64,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "Comment",
+"s": 54.74,
+"e": 55.14,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "FIRST,",
+"s": 55.22,
+"e": 55.94,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 56.02,
+"e": 56.1,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "we'll",
+"s": 56.18,
+"e": 56.42,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 56.54,
+"e": 56.66,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "yours.",
+"s": 56.74,
+"e": 57.46,
+"line": 9,
+"voice": "narrator"
+}
+]
+}
