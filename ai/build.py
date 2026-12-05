@@ -165,7 +165,7 @@ def captions_html(words, accent, until, top=CAPTION_TOP, stops=()):
         tw.append(f'tl.set("#cap-{gi}", {{ visibility: "hidden" }}, {end:.3f});')
         if start > 0.05:
             tw.append(f'tl.fromTo("#cap-in-{gi}", {{ opacity: 0, filter: "blur(8px)" }}, {{ opacity: 1, filter: "blur(0px)", duration: 0.15, ease: "power4.out" }}, {start:.3f});')
-        tw.append(f'tl.to("#cap-in-{gi}", {{ opacity: 0, duration: 0.08, ease: "power2.in" }}, {end - 0.08:.3f});')
+        tw.append(f'tl.to("#cap-in-{gi}", {{ opacity: 0, duration: 0.08, ease: "power2.in" }}, {max(end - 0.08, start + 0.15):.3f});')
     body = "\n".join(clips)
     script = "\n    ".join(tw)
     return f"""<template>

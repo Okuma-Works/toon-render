@@ -1,0 +1,48 @@
+{
+ "loudness": {
+  "ok": true,
+  "before_lufs": -19.45,
+  "before_tp": -3.67,
+  "after_lufs": -14.18,
+  "after_tp": -0.95
+ },
+ "pace": {
+  "ok": false,
+  "cuts": 0,
+  "cues": 20,
+  "duration": 38.67,
+  "gaps": [
+   [
+    0.0,
+    7.04
+   ]
+  ],
+  "longest_still": 4.87,
+  "still_at": 33.77
+ },
+ "voice": {
+  "ok": true,
+  "words": 80,
+  "seconds": 35.36,
+  "talking": 30.14,
+  "wps": 2.65,
+  "onsets_per_s": 4.51,
+  "longest_pause": 0.51,
+  "pauses_over_0.4": 1
+ },
+ "beat": {
+  "ok": null,
+  "bed": "ai/screen-saver.mp3",
+  "title": "Screen Saver",
+  "offset": 0.0,
+  "mode": "under",
+  "beat": "grid",
+  "bpm": 117.5,
+  "events": 21,
+  "on_beat": 0.667,
+  "on_half": 1.0,
+  "starts_on_beat": 0.75,
+  "before": 0.286,
+  "of": "scene starts and cues"
+ }
+}
