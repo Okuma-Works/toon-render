@@ -1,0 +1,9 @@
+{
+ "scene": "toon_11_selfridge",
+ "sfx_cues": [
+  {"line": 4, "word": "four", "sfx": "tick"},
+  {"line": 3, "word": "deal", "sfx": "pop"},
+  {"line": 3, "word": "ground", "sfx": "thud"},
+  {"line": 1, "word": "ninety", "sfx": "ding"}
+ ]
+}
