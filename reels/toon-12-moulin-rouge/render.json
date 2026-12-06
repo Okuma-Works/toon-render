@@ -1,0 +1,8 @@
+{
+ "scene": "toon_12_moulin_rouge",
+ "sfx_cues": [
+  {"line": 3, "word": "painted", "sfx": "pop"},
+  {"line": 3, "word": "electric", "sfx": "ding"},
+  {"line": 6, "word": "inside", "sfx": "thud"}
+ ]
+}

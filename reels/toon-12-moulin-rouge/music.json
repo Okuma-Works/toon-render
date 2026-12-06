@@ -1,0 +1,12 @@
+{
+ "bed": "toon/bebop-for-joey.mp3",
+ "title": "BeBop for Joey",
+ "offset": 0.11,
+ "mode": "under",
+ "beat": "free",
+ "bpm": 172.3,
+ "events": 8,
+ "on_beat": 0.875,
+ "before": 0.25,
+ "of": "the first word of each spoken line"
+}
