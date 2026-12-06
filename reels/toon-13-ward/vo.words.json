@@ -1,0 +1,949 @@
+{
+"duration": 57.74,
+"lines": [
+{
+"voice": "narrator",
+"text": "One sheet of paper has storekeepers burning it in the street.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Chicago, 1872. Aaron Montgomery Ward mails farmers a one-page price list.",
+"beat": true
+},
+{
+"voice": "shopkeeper",
+"text": "Don't trust it. Who pays for what they can't see?",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "A year earlier, a fire burned his first stock. Now storekeepers burn his catalogs.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Farmers can't touch a thing before they order. So Ward takes the risk himself.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Satisfaction guaranteed, or your money back.",
+"beat": true
+},
+{
+"voice": "shopkeeper",
+"text": "Money back? Nobody does that.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Farmers order. If the goods disappoint, they send them back.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "By 1883, his catalog runs two hundred and forty pages.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "He doesn't argue. He takes the risk off the customer first.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "We work the same way. Before you pay a thing, we make the first version of your homepage.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Comment FIRST, and we'll make yours.",
+"beat": false
+}
+],
+"words": [
+{
+"w": "One",
+"s": 0.0,
+"e": 0.24,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "sheet",
+"s": 0.32,
+"e": 0.48,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 0.56,
+"e": 0.64,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "paper",
+"s": 0.72,
+"e": 1.12,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "has",
+"s": 1.2,
+"e": 1.36,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "storekeepers",
+"s": 1.44,
+"e": 2.16,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "burning",
+"s": 2.32,
+"e": 2.64,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "it",
+"s": 2.72,
+"e": 2.8,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "in",
+"s": 2.88,
+"e": 2.96,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 3.04,
+"e": 3.12,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "street.",
+"s": 3.36,
+"e": 3.92,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "Chicago,",
+"s": 4.02,
+"e": 4.98,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "1872.",
+"s": 5.1,
+"e": 6.9,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Aaron",
+"s": 7.06,
+"e": 7.22,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Montgomery",
+"s": 7.34,
+"e": 7.78,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Ward",
+"s": 7.94,
+"e": 8.26,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "mails",
+"s": 8.42,
+"e": 8.74,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "farmers",
+"s": 8.82,
+"e": 9.3,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 9.38,
+"e": 9.46,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "one-page",
+"s": 9.62,
+"e": 10.18,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "price",
+"s": 10.26,
+"e": 10.58,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "list.",
+"s": 10.66,
+"e": 11.3,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Don't",
+"s": 11.54,
+"e": 11.86,
+"line": 2,
+"voice": "shopkeeper"
+},
+{
+"w": "trust",
+"s": 11.94,
+"e": 12.26,
+"line": 2,
+"voice": "shopkeeper"
+},
+{
+"w": "it.",
+"s": 12.34,
+"e": 12.78,
+"line": 2,
+"voice": "shopkeeper"
+},
+{
+"w": "Who",
+"s": 13.06,
+"e": 13.22,
+"line": 2,
+"voice": "shopkeeper"
+},
+{
+"w": "pays",
+"s": 13.3,
+"e": 13.62,
+"line": 2,
+"voice": "shopkeeper"
+},
+{
+"w": "for",
+"s": 13.7,
+"e": 13.78,
+"line": 2,
+"voice": "shopkeeper"
+},
+{
+"w": "what",
+"s": 13.86,
+"e": 13.94,
+"line": 2,
+"voice": "shopkeeper"
+},
+{
+"w": "they",
+"s": 14.02,
+"e": 14.1,
+"line": 2,
+"voice": "shopkeeper"
+},
+{
+"w": "can't",
+"s": 14.18,
+"e": 14.42,
+"line": 2,
+"voice": "shopkeeper"
+},
+{
+"w": "see?",
+"s": 14.58,
+"e": 15.14,
+"line": 2,
+"voice": "shopkeeper"
+},
+{
+"w": "A",
+"s": 15.38,
+"e": 15.54,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "year",
+"s": 15.66,
+"e": 15.78,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "earlier,",
+"s": 15.86,
+"e": 16.58,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 16.66,
+"e": 16.74,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "fire",
+"s": 16.82,
+"e": 17.14,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "burned",
+"s": 17.3,
+"e": 17.54,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 17.62,
+"e": 17.7,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "first",
+"s": 17.78,
+"e": 18.1,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "stock.",
+"s": 18.18,
+"e": 19.06,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "Now",
+"s": 19.14,
+"e": 19.46,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "storekeepers",
+"s": 19.7,
+"e": 20.42,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "burn",
+"s": 20.5,
+"e": 20.74,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 20.82,
+"e": 20.9,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "catalogs.",
+"s": 20.98,
+"e": 22.02,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "Farmers",
+"s": 22.12,
+"e": 22.6,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "can't",
+"s": 22.68,
+"e": 23.0,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "touch",
+"s": 23.12,
+"e": 23.24,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 23.32,
+"e": 23.48,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "thing",
+"s": 23.64,
+"e": 23.8,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "before",
+"s": 23.96,
+"e": 24.12,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "they",
+"s": 24.2,
+"e": 24.28,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "order.",
+"s": 24.36,
+"e": 25.16,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "So",
+"s": 25.24,
+"e": 25.64,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "Ward",
+"s": 25.72,
+"e": 25.96,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "takes",
+"s": 26.04,
+"e": 26.28,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 26.36,
+"e": 26.44,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "risk",
+"s": 26.6,
+"e": 26.76,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "himself.",
+"s": 26.84,
+"e": 27.8,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "Satisfaction",
+"s": 27.9,
+"e": 28.78,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "guaranteed,",
+"s": 28.94,
+"e": 29.98,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "or",
+"s": 30.06,
+"e": 30.14,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "your",
+"s": 30.22,
+"e": 30.3,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "money",
+"s": 30.38,
+"e": 30.62,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "back.",
+"s": 30.7,
+"e": 31.26,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "Money",
+"s": 31.58,
+"e": 31.9,
+"line": 6,
+"voice": "shopkeeper"
+},
+{
+"w": "back?",
+"s": 32.06,
+"e": 32.7,
+"line": 6,
+"voice": "shopkeeper"
+},
+{
+"w": "Nobody",
+"s": 32.94,
+"e": 33.34,
+"line": 6,
+"voice": "shopkeeper"
+},
+{
+"w": "does",
+"s": 33.46,
+"e": 33.58,
+"line": 6,
+"voice": "shopkeeper"
+},
+{
+"w": "that.",
+"s": 33.66,
+"e": 34.3,
+"line": 6,
+"voice": "shopkeeper"
+},
+{
+"w": "Farmers",
+"s": 34.54,
+"e": 35.1,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "order.",
+"s": 35.18,
+"e": 35.66,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "If",
+"s": 36.06,
+"e": 36.14,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 36.22,
+"e": 36.26,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "goods",
+"s": 36.3,
+"e": 36.54,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "disappoint,",
+"s": 36.62,
+"e": 37.5,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "they",
+"s": 37.58,
+"e": 37.66,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "send",
+"s": 37.74,
+"e": 37.9,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "them",
+"s": 37.98,
+"e": 38.06,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "back.",
+"s": 38.14,
+"e": 38.78,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "By",
+"s": 38.88,
+"e": 39.12,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "1883,",
+"s": 39.2,
+"e": 40.56,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 40.68,
+"e": 40.8,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "catalog",
+"s": 41.08,
+"e": 41.36,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "runs",
+"s": 41.56,
+"e": 41.76,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "two",
+"s": 41.84,
+"e": 42.08,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "hundred",
+"s": 42.16,
+"e": 42.48,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 42.56,
+"e": 42.8,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "forty",
+"s": 42.88,
+"e": 43.2,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "pages.",
+"s": 43.28,
+"e": 44.32,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 44.42,
+"e": 44.58,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "doesn't",
+"s": 44.7,
+"e": 44.98,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "argue.",
+"s": 45.06,
+"e": 45.86,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 45.94,
+"e": 46.02,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "takes",
+"s": 46.18,
+"e": 46.34,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 46.42,
+"e": 46.5,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "risk",
+"s": 46.7,
+"e": 46.9,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "off",
+"s": 46.98,
+"e": 47.14,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 47.22,
+"e": 47.3,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "customer",
+"s": 47.38,
+"e": 47.86,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "first.",
+"s": 47.94,
+"e": 48.82,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "We",
+"s": 48.92,
+"e": 49.16,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "work",
+"s": 49.32,
+"e": 49.48,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 49.56,
+"e": 49.64,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "same",
+"s": 49.72,
+"e": 49.96,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "way.",
+"s": 50.04,
+"e": 50.76,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "Before",
+"s": 50.92,
+"e": 51.08,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "you",
+"s": 51.16,
+"e": 51.24,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "pay",
+"s": 51.32,
+"e": 51.4,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 51.48,
+"e": 51.64,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "thing,",
+"s": 51.96,
+"e": 52.333,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "we",
+"s": 52.387,
+"e": 52.44,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 52.56,
+"e": 52.68,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 52.8,
+"e": 52.92,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "first",
+"s": 53.08,
+"e": 53.24,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "version",
+"s": 53.32,
+"e": 53.64,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 53.72,
+"e": 53.8,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "your",
+"s": 53.88,
+"e": 53.96,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "homepage.",
+"s": 54.48,
+"e": 55.08,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "Comment",
+"s": 55.18,
+"e": 55.5,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "FIRST,",
+"s": 55.66,
+"e": 56.3,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 56.38,
+"e": 56.46,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "we'll",
+"s": 56.54,
+"e": 56.7,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 56.78,
+"e": 56.94,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "yours.",
+"s": 57.02,
+"e": 57.82,
+"line": 11,
+"voice": "narrator"
+}
+]
+}
