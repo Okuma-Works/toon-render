@@ -1,0 +1,22 @@
+{
+  "format": "ai",
+  "beat": "grid",
+  "accent": ["asleep", "ten", "assistant", "plan", "twenty-four", "forty-eight", "first", "nothing"],
+  "hold": 3.3,
+  "scenes": [
+    {"type": "night", "start": {"line": 0},
+     "cues": {"ping": {"line": 0}, "question": {"line": 0}, "tomorrow": {"line": 1, "word": "hears"}, "reply": {"line": 1, "word": "ten"}},
+     "text": {"time1": "04:30", "time2": "10:00", "question": ["Fuse box dead.", "Come today?"], "reply": ["Sorry, just saw this!"],
+              "phone": ["1 new", "message"], "seen": "Seen 10:00"}},
+    {"type": "call", "start": {"line": 2},
+     "cues": {"tap": {"line": 2, "word": "now", "offset": 0.06}, "pick": {"line": 2, "word": "replies"}, "readback": {"line": 3, "word": "reads"}},
+     "text": {"site": ["Hour 0.", "Start the clock."], "calling": "Hour 0", "notesTitle": "It asked", "notes": ["The work", "The budget"]}},
+    {"type": "clock", "start": {"line": 4},
+     "cues": {"plan": {"line": 4, "word": "plan"}, "h24": {"line": 5, "word": "twenty"}, "frames": {"line": 5, "word": "screen"},
+              "h48": {"line": 6, "word": "Forty"}, "work": {"line": 6, "word": "first"}, "biz": {"line": 6, "word": "yours"}}},
+    {"type": "zero", "start": {"line": 7},
+     "cues": {"nothing": {"line": 7, "word": "nothing"}, "until": {"line": 7, "word": "until"}, "seen": {"line": 7, "word": "seen"}}},
+    {"type": "cta", "start": {"line": 8, "offset": 0.18}, "cues": {"hit": {"line": 8, "word": "first"}},
+     "text": {"keyword": "FIRST", "head": "Comment", "sub": ["We'll make the first version", "of your homepage. Free, in 48 hours."]}}
+  ]
+}
