@@ -1,0 +1,14 @@
+{
+ "bed": "ai/funshine.mp3",
+ "title": "Funshine",
+ "offset": 0.4,
+ "mode": "under",
+ "beat": "free",
+ "bpm": 95.7,
+ "events": 14,
+ "on_beat": 0.5,
+ "on_half": 0.571,
+ "starts_on_beat": 0.333,
+ "before": 0.143,
+ "of": "scene starts and cues"
+}

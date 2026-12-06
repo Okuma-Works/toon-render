@@ -1,0 +1,18 @@
+{
+  "format": "ai",
+  "accent": ["ladder", "ground", "assistant", "budget", "page", "day two", "first", "nothing"],
+  "hold": 3.3,
+  "scenes": [
+    {"type": "call", "start": {"line": 0},
+     "cues": {"tap": {"line": 2, "word": "talk", "offset": 0.06}, "pick": {"line": 2, "word": "assistant"},
+              "readback": {"line": 3, "word": "reads"}},
+     "text": {"site": ["Up a ladder.", "Enquiry waiting."], "calling": "Calling",
+              "notesTitle": "You told us", "notes": ["Your work", "Your buyers", "Your budget"]}},
+    {"type": "clock", "start": {"line": 4},
+     "cues": {"plan": {"line": 4, "word": "page"}, "h48": {"line": 5, "word": "two"}, "work": {"line": 5, "word": "first"}, "biz": {"line": 5, "word": "own"}}},
+    {"type": "zero", "start": {"line": 6},
+     "cues": {"nothing": {"line": 6, "word": "nothing"}, "until": {"line": 6, "word": "until"}, "seen": {"line": 6, "word": "seen"}}},
+    {"type": "cta", "start": {"line": 7}, "cues": {"hit": {"line": 7, "word": "first"}},
+     "text": {"keyword": "FIRST", "head": "Comment", "sub": ["We'll make the first version", "of your homepage. Free, in 48 hours."]}}
+  ]
+}
