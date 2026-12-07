@@ -1,0 +1,946 @@
+{
+"duration": 48.98,
+"lines": [
+{
+"voice": "narrator",
+"text": "A million tiny pickles leave one booth at the 1893 World's Fair.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Chicago. Henry Heinz has a stand upstairs, tucked away, and nobody climbs the stairs to find it.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "So he hires local boys to scatter tags through the fair.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Each tag offers a free souvenir to anyone who comes up to his booth.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "The souvenir is a little pickle charm for a watch chain.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Thousands climb the stairs. The fair has to call police to control the crowd.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "By the end of the fair, about a million pickle charms are gone.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Heinz gave something away first, and the crowd found the stairs.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "We work the same way. Before you pay a thing, we make the first version of your homepage.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Comment FIRST, and we'll make yours.",
+"beat": false
+}
+],
+"words": [
+{
+"w": "A",
+"s": 0.0,
+"e": 0.16,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "million",
+"s": 0.24,
+"e": 0.72,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "tiny",
+"s": 0.8,
+"e": 1.2,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "pickles",
+"s": 1.36,
+"e": 1.84,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "leave",
+"s": 1.92,
+"e": 2.16,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "one",
+"s": 2.24,
+"e": 2.48,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "booth",
+"s": 2.56,
+"e": 2.88,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "at",
+"s": 2.96,
+"e": 3.04,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 3.12,
+"e": 3.2,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "1893",
+"s": 3.28,
+"e": 4.24,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "World's",
+"s": 4.32,
+"e": 4.64,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "Fair.",
+"s": 4.72,
+"e": 5.28,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "Chicago.",
+"s": 5.46,
+"e": 6.66,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Henry",
+"s": 6.82,
+"e": 6.98,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Heinz",
+"s": 7.06,
+"e": 7.46,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "has",
+"s": 7.54,
+"e": 7.62,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 7.7,
+"e": 7.78,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "stand",
+"s": 7.86,
+"e": 8.18,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "upstairs,",
+"s": 8.26,
+"e": 9.3,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "tucked",
+"s": 9.34,
+"e": 9.54,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "away,",
+"s": 9.62,
+"e": 10.38,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 10.42,
+"e": 10.66,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "nobody",
+"s": 10.74,
+"e": 11.14,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "climbs",
+"s": 11.22,
+"e": 11.54,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 11.62,
+"e": 11.7,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "stairs",
+"s": 11.78,
+"e": 12.1,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "to",
+"s": 12.18,
+"e": 12.26,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "find",
+"s": 12.34,
+"e": 12.58,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "it.",
+"s": 12.66,
+"e": 13.22,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "So",
+"s": 13.32,
+"e": 13.48,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "he",
+"s": 13.56,
+"e": 13.72,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "hires",
+"s": 13.76,
+"e": 14.12,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "local",
+"s": 14.2,
+"e": 14.52,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "boys",
+"s": 14.6,
+"e": 15.0,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "to",
+"s": 15.08,
+"e": 15.16,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "scatter",
+"s": 15.24,
+"e": 15.56,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "tags",
+"s": 15.72,
+"e": 16.12,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "through",
+"s": 16.2,
+"e": 16.36,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 16.44,
+"e": 16.52,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "fair.",
+"s": 16.72,
+"e": 17.24,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "Each",
+"s": 17.34,
+"e": 17.58,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "tag",
+"s": 17.66,
+"e": 18.06,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "offers",
+"s": 18.14,
+"e": 18.46,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 18.54,
+"e": 18.62,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "free",
+"s": 18.78,
+"e": 18.94,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "souvenir",
+"s": 18.98,
+"e": 19.5,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "to",
+"s": 19.58,
+"e": 19.82,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "anyone",
+"s": 19.9,
+"e": 20.3,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "who",
+"s": 20.38,
+"e": 20.46,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "comes",
+"s": 20.54,
+"e": 20.78,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "up",
+"s": 20.86,
+"e": 20.94,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "to",
+"s": 20.98,
+"e": 21.02,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 21.1,
+"e": 21.26,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "booth.",
+"s": 21.34,
+"e": 21.98,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "The",
+"s": 22.08,
+"e": 22.16,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "souvenir",
+"s": 22.24,
+"e": 22.88,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "is",
+"s": 22.96,
+"e": 23.04,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 23.12,
+"e": 23.2,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "little",
+"s": 23.36,
+"e": 23.52,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "pickle",
+"s": 23.6,
+"e": 23.92,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "charm",
+"s": 24.0,
+"e": 24.4,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "for",
+"s": 24.48,
+"e": 24.56,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 24.6,
+"e": 24.64,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "watch",
+"s": 24.72,
+"e": 24.96,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "chain.",
+"s": 25.04,
+"e": 25.68,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "Thousands",
+"s": 25.78,
+"e": 26.34,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "climb",
+"s": 26.5,
+"e": 26.9,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 26.94,
+"e": 26.98,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "stairs.",
+"s": 27.06,
+"e": 28.1,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "The",
+"s": 28.18,
+"e": 28.26,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "fair",
+"s": 28.34,
+"e": 28.58,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "has",
+"s": 28.7,
+"e": 28.82,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "to",
+"s": 28.86,
+"e": 28.9,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "call",
+"s": 28.98,
+"e": 29.14,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "police",
+"s": 29.3,
+"e": 29.7,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "to",
+"s": 29.78,
+"e": 29.86,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "control",
+"s": 30.1,
+"e": 30.34,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 30.38,
+"e": 30.42,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "crowd.",
+"s": 30.5,
+"e": 31.22,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "By",
+"s": 31.32,
+"e": 31.48,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 31.56,
+"e": 31.64,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "end",
+"s": 31.72,
+"e": 31.8,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 31.88,
+"e": 31.96,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 32.04,
+"e": 32.12,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "fair,",
+"s": 32.4,
+"e": 32.72,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "about",
+"s": 32.76,
+"e": 33.0,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 33.08,
+"e": 33.32,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "million",
+"s": 33.56,
+"e": 33.8,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "pickle",
+"s": 33.96,
+"e": 34.12,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "charms",
+"s": 34.2,
+"e": 34.6,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "are",
+"s": 34.68,
+"e": 34.76,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "gone.",
+"s": 35.12,
+"e": 35.56,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "Heinz",
+"s": 35.66,
+"e": 36.06,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "gave",
+"s": 36.1,
+"e": 36.3,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "something",
+"s": 36.38,
+"e": 36.7,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "away",
+"s": 36.86,
+"e": 37.02,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "first,",
+"s": 37.1,
+"e": 37.82,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 37.86,
+"e": 37.9,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 37.98,
+"e": 38.06,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "crowd",
+"s": 38.22,
+"e": 38.62,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "found",
+"s": 38.74,
+"e": 38.86,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 38.94,
+"e": 39.02,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "stairs.",
+"s": 39.3,
+"e": 39.98,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "We",
+"s": 40.08,
+"e": 40.24,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "work",
+"s": 40.32,
+"e": 40.56,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 40.64,
+"e": 40.8,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "same",
+"s": 40.96,
+"e": 41.12,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "way.",
+"s": 41.28,
+"e": 41.84,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "Before",
+"s": 42.0,
+"e": 42.16,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "you",
+"s": 42.24,
+"e": 42.32,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "pay",
+"s": 42.4,
+"e": 42.48,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 42.56,
+"e": 42.72,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "thing,",
+"s": 42.8,
+"e": 43.4,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "we",
+"s": 43.44,
+"e": 43.6,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 43.72,
+"e": 43.84,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 43.96,
+"e": 44.08,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "first",
+"s": 44.24,
+"e": 44.4,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "version",
+"s": 44.48,
+"e": 44.8,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 44.88,
+"e": 44.96,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "your",
+"s": 45.04,
+"e": 45.12,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "homepage.",
+"s": 45.64,
+"e": 46.24,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "Comment",
+"s": 46.34,
+"e": 46.74,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "FIRST,",
+"s": 46.82,
+"e": 47.46,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 47.54,
+"e": 47.7,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "we'll",
+"s": 47.74,
+"e": 47.86,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 47.94,
+"e": 48.1,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "yours.",
+"s": 48.18,
+"e": 49.06,
+"line": 9,
+"voice": "narrator"
+}
+]
+}
