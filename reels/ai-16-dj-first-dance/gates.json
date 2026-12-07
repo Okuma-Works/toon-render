@@ -1,0 +1,52 @@
+{
+ "loudness": {
+  "ok": true,
+  "before_lufs": -19.54,
+  "before_tp": -3.19,
+  "after_lufs": -14.16,
+  "after_tp": -0.94
+ },
+ "pace": {
+  "ok": false,
+  "cuts": 0,
+  "cues": 17,
+  "duration": 38.9,
+  "gaps": [
+   [
+    0.0,
+    9.1
+   ],
+   [
+    11.18,
+    18.68
+   ]
+  ],
+  "longest_still": 4.83,
+  "still_at": 34.03
+ },
+ "voice": {
+  "ok": true,
+  "words": 81,
+  "seconds": 35.58,
+  "talking": 30.7,
+  "wps": 2.64,
+  "onsets_per_s": 4.82,
+  "longest_pause": 0.51,
+  "pauses_over_0.4": 4
+ },
+ "beat": {
+  "ok": null,
+  "bed": "ai/hear-what-they-say.mp3",
+  "title": "Hear What They Say",
+  "offset": 0.27,
+  "mode": "under",
+  "beat": "grid",
+  "bpm": 117.5,
+  "events": 16,
+  "on_beat": 0.625,
+  "on_half": 0.938,
+  "starts_on_beat": 1.0,
+  "before": 0.188,
+  "of": "scene starts and cues"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "bed": "ai/hear-what-they-say.mp3",
+ "title": "Hear What They Say",
+ "offset": 0.27,
+ "mode": "under",
+ "beat": "grid",
+ "bpm": 117.5,
+ "events": 16,
+ "on_beat": 0.625,
+ "on_half": 0.938,
+ "starts_on_beat": 1.0,
+ "before": 0.188,
+ "of": "scene starts and cues"
+}
