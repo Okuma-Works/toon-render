@@ -1,0 +1,5 @@
+{"scene": "toon_14_sorabji",
+ "sfx_cues": [{"line": 5, "word": "charges", "sfx": "tick"},
+              {"line": 7, "word": "1904", "sfx": "pop"},
+              {"line": 9, "word": "changes", "sfx": "drop"},
+              {"line": 9, "word": "bar", "sfx": "ding"}]}

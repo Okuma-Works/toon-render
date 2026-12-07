@@ -1,0 +1,1024 @@
+{
+"duration": 54.8,
+"lines": [
+{
+"voice": "narrator",
+"text": "She owns an estate, and she cannot talk to a single lawyer.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Custom keeps these women, the purdahnashin, from men outside the family.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Every lawyer in the courts is a man.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Cornelia Sorabji has studied law at Oxford. The courts still won't let her plead.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "So she goes to them and gives advice.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Sometimes she charges nothing.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Then she asks the government for a post that protects them.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "In 1904 she is made Legal Adviser.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "More than six hundred women and orphans get her help.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "In 1923 the law that kept women out changes. She is called to the bar.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "She did the work long before the law gave her the title.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "We work the same way. Before you pay a thing, we make the first version of your homepage.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Comment FIRST, and we'll make yours.",
+"beat": false
+}
+],
+"words": [
+{
+"w": "She",
+"s": 0.0,
+"e": 0.24,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "owns",
+"s": 0.36,
+"e": 0.48,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "an",
+"s": 0.56,
+"e": 0.64,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "estate,",
+"s": 0.92,
+"e": 1.44,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 1.48,
+"e": 1.52,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "she",
+"s": 1.6,
+"e": 1.76,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "cannot",
+"s": 1.84,
+"e": 2.24,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "talk",
+"s": 2.4,
+"e": 2.56,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "to",
+"s": 2.6,
+"e": 2.64,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 2.72,
+"e": 2.96,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "single",
+"s": 3.16,
+"e": 3.36,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "lawyer.",
+"s": 3.44,
+"e": 4.16,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "Custom",
+"s": 4.26,
+"e": 4.74,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "keeps",
+"s": 4.82,
+"e": 5.14,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "these",
+"s": 5.26,
+"e": 5.38,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "women,",
+"s": 5.58,
+"e": 6.02,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 6.1,
+"e": 6.18,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "purdahnashin,",
+"s": 6.26,
+"e": 7.54,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "from",
+"s": 7.66,
+"e": 7.78,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "men",
+"s": 7.86,
+"e": 8.18,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "outside",
+"s": 8.26,
+"e": 8.74,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 8.78,
+"e": 8.82,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "family.",
+"s": 8.9,
+"e": 9.7,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Every",
+"s": 9.8,
+"e": 10.12,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "lawyer",
+"s": 10.28,
+"e": 10.68,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "in",
+"s": 10.76,
+"e": 10.84,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 10.88,
+"e": 10.92,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "courts",
+"s": 11.0,
+"e": 11.56,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "is",
+"s": 11.64,
+"e": 11.72,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 11.8,
+"e": 11.88,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "man.",
+"s": 12.12,
+"e": 12.68,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "Cornelia",
+"s": 12.78,
+"e": 13.34,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "Sorabji",
+"s": 13.42,
+"e": 14.14,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "has",
+"s": 14.22,
+"e": 14.38,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "studied",
+"s": 14.46,
+"e": 14.78,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "law",
+"s": 14.86,
+"e": 15.1,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "at",
+"s": 15.18,
+"e": 15.34,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "Oxford.",
+"s": 15.42,
+"e": 16.38,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "The",
+"s": 16.46,
+"e": 16.54,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "courts",
+"s": 16.62,
+"e": 17.18,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "still",
+"s": 17.34,
+"e": 17.66,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "won't",
+"s": 17.74,
+"e": 17.9,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "let",
+"s": 17.98,
+"e": 18.06,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "her",
+"s": 18.14,
+"e": 18.3,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "plead.",
+"s": 18.42,
+"e": 19.18,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "So",
+"s": 19.28,
+"e": 19.44,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "she",
+"s": 19.52,
+"e": 19.68,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "goes",
+"s": 19.76,
+"e": 20.0,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "to",
+"s": 20.04,
+"e": 20.08,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "them",
+"s": 20.16,
+"e": 20.48,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 20.56,
+"e": 20.72,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "gives",
+"s": 20.8,
+"e": 20.96,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "advice.",
+"s": 21.04,
+"e": 21.92,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "Sometimes",
+"s": 22.02,
+"e": 22.58,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "she",
+"s": 22.82,
+"e": 22.98,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "charges",
+"s": 23.06,
+"e": 23.46,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "nothing.",
+"s": 23.54,
+"e": 24.34,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "Then",
+"s": 24.44,
+"e": 24.76,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "she",
+"s": 24.88,
+"e": 25.0,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "asks",
+"s": 25.08,
+"e": 25.4,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 25.48,
+"e": 25.56,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "government",
+"s": 25.84,
+"e": 26.12,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "for",
+"s": 26.2,
+"e": 26.28,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 26.36,
+"e": 26.44,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "post",
+"s": 26.64,
+"e": 26.84,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "that",
+"s": 26.92,
+"e": 27.08,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "protects",
+"s": 27.32,
+"e": 27.64,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "them.",
+"s": 27.76,
+"e": 28.12,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "In",
+"s": 28.22,
+"e": 28.38,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "1904",
+"s": 28.46,
+"e": 29.5,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "she",
+"s": 29.58,
+"e": 29.74,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "is",
+"s": 29.82,
+"e": 29.9,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "made",
+"s": 29.98,
+"e": 30.22,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "Legal",
+"s": 30.38,
+"e": 30.62,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "Adviser.",
+"s": 30.7,
+"e": 31.58,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "More",
+"s": 31.68,
+"e": 31.92,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "than",
+"s": 32.04,
+"e": 32.16,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "six",
+"s": 32.32,
+"e": 32.56,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "hundred",
+"s": 32.64,
+"e": 33.04,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "women",
+"s": 33.12,
+"e": 33.52,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 33.6,
+"e": 33.68,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "orphans",
+"s": 33.84,
+"e": 34.4,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "get",
+"s": 34.48,
+"e": 34.56,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "her",
+"s": 34.64,
+"e": 34.8,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "help.",
+"s": 34.88,
+"e": 35.44,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "In",
+"s": 35.54,
+"e": 35.7,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "1923",
+"s": 35.78,
+"e": 37.22,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 37.3,
+"e": 37.38,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "law",
+"s": 37.46,
+"e": 37.7,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "that",
+"s": 37.78,
+"e": 37.86,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "kept",
+"s": 37.94,
+"e": 38.18,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "women",
+"s": 38.34,
+"e": 38.5,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "out",
+"s": 38.66,
+"e": 38.98,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "changes.",
+"s": 39.06,
+"e": 40.14,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "She",
+"s": 40.18,
+"e": 40.26,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "is",
+"s": 40.34,
+"e": 40.5,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "called",
+"s": 40.58,
+"e": 40.9,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "to",
+"s": 40.94,
+"e": 40.98,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 41.06,
+"e": 41.14,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "bar.",
+"s": 41.22,
+"e": 41.94,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "She",
+"s": 42.04,
+"e": 42.28,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "did",
+"s": 42.36,
+"e": 42.44,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 42.52,
+"e": 42.6,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "work",
+"s": 42.68,
+"e": 43.08,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "long",
+"s": 43.24,
+"e": 43.48,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "before",
+"s": 43.56,
+"e": 43.88,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 43.96,
+"e": 44.04,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "law",
+"s": 44.2,
+"e": 44.36,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "gave",
+"s": 44.44,
+"e": 44.6,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "her",
+"s": 44.68,
+"e": 44.76,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 44.84,
+"e": 44.92,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "title.",
+"s": 45.36,
+"e": 45.88,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "We",
+"s": 45.98,
+"e": 46.14,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "work",
+"s": 46.22,
+"e": 46.46,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 46.54,
+"e": 46.62,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "same",
+"s": 46.7,
+"e": 46.94,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "way.",
+"s": 47.02,
+"e": 47.66,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "Before",
+"s": 47.82,
+"e": 47.98,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "you",
+"s": 48.06,
+"e": 48.14,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "pay",
+"s": 48.22,
+"e": 48.3,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 48.38,
+"e": 48.54,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "thing,",
+"s": 48.62,
+"e": 49.22,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "we",
+"s": 49.26,
+"e": 49.42,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 49.5,
+"e": 49.66,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 49.74,
+"e": 49.9,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "first",
+"s": 49.98,
+"e": 50.3,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "version",
+"s": 50.5,
+"e": 50.7,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 50.78,
+"e": 50.86,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "your",
+"s": 50.94,
+"e": 51.02,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "homepage.",
+"s": 51.1,
+"e": 52.14,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "Comment",
+"s": 52.24,
+"e": 52.64,
+"line": 12,
+"voice": "narrator"
+},
+{
+"w": "FIRST,",
+"s": 52.72,
+"e": 53.36,
+"line": 12,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 53.44,
+"e": 53.52,
+"line": 12,
+"voice": "narrator"
+},
+{
+"w": "we'll",
+"s": 53.6,
+"e": 53.84,
+"line": 12,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 53.96,
+"e": 54.08,
+"line": 12,
+"voice": "narrator"
+},
+{
+"w": "yours.",
+"s": 54.16,
+"e": 54.88,
+"line": 12,
+"voice": "narrator"
+}
+]
+}

@@ -1,0 +1,46 @@
+{
+ "loudness": {
+  "ok": true,
+  "before_lufs": -21.98,
+  "before_tp": -4.46,
+  "after_lufs": -14.03,
+  "after_tp": -0.87
+ },
+ "pace": {
+  "ok": false,
+  "cuts": 20,
+  "cues": 0,
+  "duration": 56.37,
+  "gaps": [
+   [
+    4.27,
+    12.8
+   ]
+  ],
+  "longest_still": 2.93,
+  "still_at": 53.4
+ },
+ "voice": {
+  "ok": true,
+  "words": 136,
+  "seconds": 54.8,
+  "talking": 49.32,
+  "wps": 2.76,
+  "onsets_per_s": 4.87,
+  "longest_pause": 0.44,
+  "pauses_over_0.4": 3
+ },
+ "beat": {
+  "ok": null,
+  "bed": "toon/spring-chicken.mp3",
+  "title": "Spring Chicken",
+  "offset": 0.55,
+  "mode": "under",
+  "beat": "free",
+  "bpm": 86.1,
+  "events": 12,
+  "on_beat": 0.417,
+  "before": 0.167,
+  "of": "the first word of each spoken line"
+ }
+}
