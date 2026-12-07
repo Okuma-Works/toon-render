@@ -1,0 +1,43 @@
+{
+ "loudness": {
+  "ok": true,
+  "before_lufs": -19.92,
+  "before_tp": -2.38,
+  "after_lufs": -14.06,
+  "after_tp": -0.93
+ },
+ "pace": {
+  "ok": true,
+  "cuts": 0,
+  "cues": 20,
+  "duration": 39.63,
+  "gaps": [],
+  "longest_still": 4.93,
+  "still_at": 34.67
+ },
+ "voice": {
+  "ok": true,
+  "words": 86,
+  "seconds": 36.32,
+  "talking": 29.49,
+  "wps": 2.92,
+  "onsets_per_s": 4.41,
+  "longest_pause": 0.53,
+  "pauses_over_0.4": 5
+ },
+ "beat": {
+  "ok": null,
+  "bed": "ai/from-page-to-practice.mp3",
+  "title": "From Page to Practice",
+  "offset": 0.17,
+  "mode": "under",
+  "beat": "grid",
+  "bpm": 107.7,
+  "events": 21,
+  "on_beat": 0.667,
+  "on_half": 1.0,
+  "starts_on_beat": 0.75,
+  "before": 0.143,
+  "of": "scene starts and cues"
+ }
+}
