@@ -1,0 +1,43 @@
+{
+ "loudness": {
+  "ok": true,
+  "before_lufs": -19.6,
+  "before_tp": -4.18,
+  "after_lufs": -14.1,
+  "after_tp": -0.93
+ },
+ "pace": {
+  "ok": true,
+  "cuts": 0,
+  "cues": 20,
+  "duration": 38.27,
+  "gaps": [],
+  "longest_still": 4.87,
+  "still_at": 33.37
+ },
+ "voice": {
+  "ok": true,
+  "words": 78,
+  "seconds": 34.96,
+  "talking": 30.46,
+  "wps": 2.56,
+  "onsets_per_s": 4.23,
+  "longest_pause": 0.53,
+  "pauses_over_0.4": 2
+ },
+ "beat": {
+  "ok": null,
+  "bed": "ai/city-sunshine.mp3",
+  "title": "City Sunshine",
+  "offset": 0.3,
+  "mode": "under",
+  "beat": "free",
+  "bpm": 172.3,
+  "events": 21,
+  "on_beat": 0.429,
+  "on_half": 0.857,
+  "starts_on_beat": 0.75,
+  "before": 0.19,
+  "of": "scene starts and cues"
+ }
+}
