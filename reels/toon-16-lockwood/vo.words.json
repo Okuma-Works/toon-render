@@ -1,0 +1,932 @@
+{
+"duration": 52.02,
+"lines": [
+{
+"voice": "narrator",
+"text": "A lawyer talks Congress into changing the law, just so one court will let her in.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Washington, 1876. Belva Lockwood has her law degree and her own practice.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "The Supreme Court turns her away: only men may practise there.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "A law school once held her diploma back, until she wrote to President Grant.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "So now she lobbies Congress for a new law.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "In 1879, Congress passes it. She is sworn in as the first woman at the Supreme Court bar.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "In 1880, she argues a case there. Another first.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "She was qualified all along. She just had to make them look.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "We work the same way. Before you pay a thing, we make the first version of your homepage.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Comment FIRST, and we'll make yours.",
+"beat": false
+}
+],
+"words": [
+{
+"w": "A",
+"s": 0.0,
+"e": 0.16,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "lawyer",
+"s": 0.24,
+"e": 0.56,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "talks",
+"s": 0.64,
+"e": 1.04,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "Congress",
+"s": 1.28,
+"e": 1.52,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "into",
+"s": 1.6,
+"e": 1.76,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "changing",
+"s": 1.92,
+"e": 2.32,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 2.36,
+"e": 2.4,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "law,",
+"s": 2.48,
+"e": 3.2,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "just",
+"s": 3.28,
+"e": 3.44,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "so",
+"s": 3.52,
+"e": 3.76,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "one",
+"s": 3.84,
+"e": 4.08,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "court",
+"s": 4.16,
+"e": 4.56,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "will",
+"s": 4.64,
+"e": 4.72,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "let",
+"s": 4.8,
+"e": 4.88,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "her",
+"s": 4.96,
+"e": 5.12,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "in.",
+"s": 5.2,
+"e": 5.76,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "Washington,",
+"s": 5.86,
+"e": 6.82,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "1876.",
+"s": 6.94,
+"e": 8.74,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Belva",
+"s": 8.86,
+"e": 9.14,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Lockwood",
+"s": 9.22,
+"e": 9.7,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "has",
+"s": 9.78,
+"e": 9.94,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "her",
+"s": 10.02,
+"e": 10.1,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "law",
+"s": 10.18,
+"e": 10.34,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "degree",
+"s": 10.42,
+"e": 10.9,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 11.06,
+"e": 11.22,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "her",
+"s": 11.3,
+"e": 11.46,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "own",
+"s": 11.54,
+"e": 11.7,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "practice.",
+"s": 12.02,
+"e": 12.66,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "The",
+"s": 12.76,
+"e": 12.84,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "Supreme",
+"s": 12.92,
+"e": 13.32,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "Court",
+"s": 13.48,
+"e": 13.8,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "turns",
+"s": 13.96,
+"e": 14.28,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "her",
+"s": 14.36,
+"e": 14.44,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "away:",
+"s": 14.52,
+"e": 15.48,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "only",
+"s": 15.56,
+"e": 15.88,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "men",
+"s": 16.04,
+"e": 16.36,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "may",
+"s": 16.44,
+"e": 16.52,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "practise",
+"s": 16.6,
+"e": 17.0,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "there.",
+"s": 17.08,
+"e": 17.72,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "A",
+"s": 17.82,
+"e": 17.98,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "law",
+"s": 18.1,
+"e": 18.22,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "school",
+"s": 18.3,
+"e": 18.62,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "once",
+"s": 18.7,
+"e": 18.94,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "held",
+"s": 19.02,
+"e": 19.18,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "her",
+"s": 19.26,
+"e": 19.34,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "diploma",
+"s": 19.42,
+"e": 19.9,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "back,",
+"s": 19.98,
+"e": 20.647,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "until",
+"s": 20.753,
+"e": 20.86,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "she",
+"s": 20.94,
+"e": 21.1,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "wrote",
+"s": 21.14,
+"e": 21.42,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "to",
+"s": 21.5,
+"e": 21.58,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "President",
+"s": 21.82,
+"e": 22.06,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "Grant.",
+"s": 22.14,
+"e": 22.94,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "So",
+"s": 23.04,
+"e": 23.28,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "now",
+"s": 23.36,
+"e": 23.6,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "she",
+"s": 23.72,
+"e": 23.84,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "lobbies",
+"s": 23.92,
+"e": 24.24,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "Congress",
+"s": 24.32,
+"e": 24.88,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "for",
+"s": 24.96,
+"e": 25.04,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 25.12,
+"e": 25.2,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "new",
+"s": 25.28,
+"e": 25.44,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "law.",
+"s": 25.52,
+"e": 26.24,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "In",
+"s": 26.34,
+"e": 26.42,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "1879,",
+"s": 26.58,
+"e": 28.1,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "Congress",
+"s": 28.18,
+"e": 28.66,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "passes",
+"s": 28.74,
+"e": 29.14,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "it.",
+"s": 29.22,
+"e": 29.9,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "She",
+"s": 29.94,
+"e": 30.02,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "is",
+"s": 30.1,
+"e": 30.26,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "sworn",
+"s": 30.34,
+"e": 30.66,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "in",
+"s": 30.74,
+"e": 30.9,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "as",
+"s": 30.98,
+"e": 31.14,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 31.26,
+"e": 31.38,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "first",
+"s": 31.46,
+"e": 31.78,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "woman",
+"s": 31.98,
+"e": 32.18,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "at",
+"s": 32.26,
+"e": 32.34,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 32.38,
+"e": 32.42,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "Supreme",
+"s": 32.5,
+"e": 32.98,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "Court",
+"s": 33.06,
+"e": 33.38,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "bar.",
+"s": 33.46,
+"e": 34.18,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "In",
+"s": 34.28,
+"e": 34.44,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "1880,",
+"s": 34.52,
+"e": 35.72,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "she",
+"s": 35.8,
+"e": 35.88,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "argues",
+"s": 35.96,
+"e": 36.28,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 36.44,
+"e": 36.547,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "case",
+"s": 36.653,
+"e": 36.76,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "there.",
+"s": 36.84,
+"e": 37.667,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "Another",
+"s": 37.853,
+"e": 38.04,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "first.",
+"s": 38.12,
+"e": 39.0,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "She",
+"s": 39.1,
+"e": 39.26,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "was",
+"s": 39.38,
+"e": 39.5,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "qualified",
+"s": 39.82,
+"e": 40.14,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "all",
+"s": 40.22,
+"e": 40.38,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "along.",
+"s": 40.46,
+"e": 41.34,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "She",
+"s": 41.42,
+"e": 41.5,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "just",
+"s": 41.58,
+"e": 41.74,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "had",
+"s": 41.82,
+"e": 41.9,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "to",
+"s": 41.98,
+"e": 42.06,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 42.14,
+"e": 42.3,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "them",
+"s": 42.38,
+"e": 42.62,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "look.",
+"s": 42.82,
+"e": 43.42,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "We",
+"s": 43.52,
+"e": 43.68,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "work",
+"s": 43.76,
+"e": 43.92,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 44.0,
+"e": 44.16,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "same",
+"s": 44.32,
+"e": 44.48,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "way.",
+"s": 44.84,
+"e": 45.333,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "Before",
+"s": 45.467,
+"e": 45.6,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "you",
+"s": 45.68,
+"e": 45.76,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "pay",
+"s": 45.84,
+"e": 45.92,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 46.0,
+"e": 46.08,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "thing,",
+"s": 46.16,
+"e": 46.773,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "we",
+"s": 46.827,
+"e": 46.88,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 46.96,
+"e": 47.12,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 47.24,
+"e": 47.36,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "first",
+"s": 47.52,
+"e": 47.68,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "version",
+"s": 47.76,
+"e": 48.08,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 48.12,
+"e": 48.16,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "your",
+"s": 48.24,
+"e": 48.32,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "homepage.",
+"s": 48.4,
+"e": 49.44,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "Comment",
+"s": 49.54,
+"e": 49.86,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "FIRST,",
+"s": 50.02,
+"e": 50.66,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 50.74,
+"e": 50.82,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "we'll",
+"s": 50.9,
+"e": 51.06,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 51.14,
+"e": 51.3,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "yours.",
+"s": 51.38,
+"e": 52.1,
+"line": 9,
+"voice": "narrator"
+}
+]
+}
