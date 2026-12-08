@@ -1,0 +1,18 @@
+{
+  "format": "ai",
+  "accent": ["chalkboard", "fix website", "delivery", "assistant", "one page", "change it", "first", "nothing"],
+  "hold": 3.3,
+  "scenes": [
+    {"type": "call", "start": {"line": 0},
+     "cues": {"tap": {"line": 2, "word": "talk", "offset": 0.06}, "pick": {"line": 3, "word": "assistant"},
+              "readback": {"line": 4, "word": "says"}},
+     "text": {"site": ["On the list", "since spring."], "calling": "Calling",
+              "notesTitle": "You told us", "notes": ["Your shop", "Who buys", "Your budget"]}},
+    {"type": "clock", "start": {"line": 5},
+     "cues": {"plan": {"line": 5, "word": "plan"}, "h48": {"line": 6, "word": "two"}, "work": {"line": 6, "word": "first"}, "biz": {"line": 6, "word": "shop"}}},
+    {"type": "zero", "start": {"line": 7},
+     "cues": {"nothing": {"line": 7, "word": "nothing"}, "until": {"line": 7, "word": "until"}, "seen": {"line": 7, "word": "seen"}}},
+    {"type": "cta", "start": {"line": 8}, "cues": {"hit": {"line": 8, "word": "first"}},
+     "text": {"keyword": "FIRST", "head": "Comment", "sub": ["We'll make the first version", "of your homepage. Free, in 48 hours."]}}
+  ]
+}

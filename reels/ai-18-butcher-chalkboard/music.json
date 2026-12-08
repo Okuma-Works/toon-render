@@ -1,0 +1,14 @@
+{
+ "bed": "ai/advertime.mp3",
+ "title": "Advertime",
+ "offset": 0.32,
+ "mode": "under",
+ "beat": "free",
+ "bpm": 117.5,
+ "events": 14,
+ "on_beat": 0.357,
+ "on_half": 0.429,
+ "starts_on_beat": 0.667,
+ "before": 0.357,
+ "of": "scene starts and cues"
+}
