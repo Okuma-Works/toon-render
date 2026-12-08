@@ -1,0 +1,967 @@
+{
+"duration": 54.9,
+"lines": [
+{
+"voice": "narrator",
+"text": "A potter lays out an empress's dinner set in his London shop, before she has seen one plate.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "London, June 1774. Josiah Wedgwood has laid his showrooms with nearly a thousand pieces, each with a green frog.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Catherine the Great ordered the set, painted with views of Britain. Visitors come to look.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "He has done this before. In 1765, he makes a tea set for Queen Charlotte.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "He calls his cream-coloured pottery Queen's Ware.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "And he puts \"Potter to Her Majesty\" on his invoices.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Then the set goes to Russia. But London has already seen it.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "The plates were good. He made sure people saw them.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "We work the same way. Before you pay a thing, we make the first version of your homepage.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Comment FIRST, and we'll make yours.",
+"beat": false
+}
+],
+"words": [
+{
+"w": "A",
+"s": 0.0,
+"e": 0.16,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "potter",
+"s": 0.24,
+"e": 0.56,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "lays",
+"s": 0.64,
+"e": 0.88,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "out",
+"s": 0.96,
+"e": 1.12,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "an",
+"s": 1.2,
+"e": 1.28,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "empress's",
+"s": 1.36,
+"e": 1.84,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "dinner",
+"s": 1.92,
+"e": 2.16,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "set",
+"s": 2.24,
+"e": 2.48,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "in",
+"s": 2.56,
+"e": 2.64,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 2.72,
+"e": 2.8,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "London",
+"s": 2.88,
+"e": 3.2,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "shop,",
+"s": 3.28,
+"e": 3.92,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "before",
+"s": 4.0,
+"e": 4.32,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "she",
+"s": 4.4,
+"e": 4.56,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "has",
+"s": 4.64,
+"e": 4.72,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "seen",
+"s": 4.8,
+"e": 5.12,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "one",
+"s": 5.2,
+"e": 5.36,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "plate.",
+"s": 5.52,
+"e": 6.24,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "London,",
+"s": 6.34,
+"e": 7.22,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "June",
+"s": 7.3,
+"e": 7.62,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "1774.",
+"s": 7.7,
+"e": 9.78,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Josiah",
+"s": 10.26,
+"e": 10.74,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Wedgwood",
+"s": 10.82,
+"e": 11.3,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "has",
+"s": 11.38,
+"e": 11.54,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "laid",
+"s": 11.62,
+"e": 11.86,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 11.94,
+"e": 12.02,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "showrooms",
+"s": 12.1,
+"e": 12.66,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "with",
+"s": 12.74,
+"e": 12.82,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "nearly",
+"s": 12.9,
+"e": 13.22,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 13.34,
+"e": 13.46,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "thousand",
+"s": 13.54,
+"e": 13.94,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "pieces,",
+"s": 14.1,
+"e": 14.98,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "each",
+"s": 15.06,
+"e": 15.46,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "with",
+"s": 15.54,
+"e": 15.62,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 15.66,
+"e": 15.7,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "green",
+"s": 15.78,
+"e": 16.1,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "frog.",
+"s": 16.18,
+"e": 16.74,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Catherine",
+"s": 16.92,
+"e": 17.32,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 17.4,
+"e": 17.48,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "Great",
+"s": 17.56,
+"e": 17.96,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "ordered",
+"s": 18.04,
+"e": 18.36,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 18.44,
+"e": 18.52,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "set,",
+"s": 18.68,
+"e": 19.16,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "painted",
+"s": 19.24,
+"e": 19.64,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "with",
+"s": 19.72,
+"e": 19.88,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "views",
+"s": 19.96,
+"e": 20.28,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 20.36,
+"e": 20.44,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "Britain.",
+"s": 20.52,
+"e": 21.44,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "Visitors",
+"s": 21.48,
+"e": 22.04,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "come",
+"s": 22.12,
+"e": 22.28,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "to",
+"s": 22.36,
+"e": 22.44,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "look.",
+"s": 22.52,
+"e": 23.24,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 23.34,
+"e": 23.42,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "has",
+"s": 23.5,
+"e": 23.66,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "done",
+"s": 23.74,
+"e": 23.9,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "this",
+"s": 23.98,
+"e": 24.14,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "before.",
+"s": 24.22,
+"e": 25.22,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "In",
+"s": 25.26,
+"e": 25.42,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "1765,",
+"s": 25.5,
+"e": 27.1,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "he",
+"s": 27.14,
+"e": 27.18,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "makes",
+"s": 27.26,
+"e": 27.42,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 27.5,
+"e": 27.58,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "tea",
+"s": 27.66,
+"e": 27.82,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "set",
+"s": 27.9,
+"e": 28.14,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "for",
+"s": 28.22,
+"e": 28.38,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "Queen",
+"s": 28.54,
+"e": 28.7,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "Charlotte.",
+"s": 29.18,
+"e": 29.74,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 29.84,
+"e": 30.0,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "calls",
+"s": 30.16,
+"e": 30.32,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 30.4,
+"e": 30.56,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "cream-coloured",
+"s": 30.64,
+"e": 31.28,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "pottery",
+"s": 31.36,
+"e": 31.84,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "Queen's",
+"s": 32.16,
+"e": 32.56,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "Ware.",
+"s": 32.64,
+"e": 33.2,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "And",
+"s": 33.38,
+"e": 33.54,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "he",
+"s": 33.62,
+"e": 33.7,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "puts",
+"s": 33.94,
+"e": 34.18,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "\"Potter",
+"s": 34.22,
+"e": 34.66,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "to",
+"s": 34.74,
+"e": 34.82,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "Her",
+"s": 34.9,
+"e": 35.06,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "Majesty\"",
+"s": 35.14,
+"e": 35.94,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "on",
+"s": 36.02,
+"e": 36.1,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 36.18,
+"e": 36.26,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "invoices.",
+"s": 36.34,
+"e": 37.38,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "Then",
+"s": 37.48,
+"e": 37.72,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 37.76,
+"e": 37.8,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "set",
+"s": 37.96,
+"e": 38.2,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "goes",
+"s": 38.28,
+"e": 38.52,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "to",
+"s": 38.6,
+"e": 38.76,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "Russia.",
+"s": 39.0,
+"e": 39.72,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "But",
+"s": 39.8,
+"e": 39.88,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "London",
+"s": 39.96,
+"e": 40.36,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "has",
+"s": 40.44,
+"e": 40.68,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "already",
+"s": 40.76,
+"e": 41.24,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "seen",
+"s": 41.36,
+"e": 41.48,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "it.",
+"s": 41.56,
+"e": 42.12,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "The",
+"s": 42.22,
+"e": 42.3,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "plates",
+"s": 42.38,
+"e": 42.7,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "were",
+"s": 42.82,
+"e": 42.94,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "good.",
+"s": 43.14,
+"e": 43.74,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 43.82,
+"e": 43.9,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "made",
+"s": 44.06,
+"e": 44.22,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "sure",
+"s": 44.38,
+"e": 44.54,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "people",
+"s": 44.74,
+"e": 44.94,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "saw",
+"s": 44.98,
+"e": 45.18,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "them.",
+"s": 45.3,
+"e": 45.82,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "We",
+"s": 45.92,
+"e": 46.08,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "work",
+"s": 46.16,
+"e": 46.32,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 46.4,
+"e": 46.56,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "same",
+"s": 46.64,
+"e": 46.88,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "way.",
+"s": 46.96,
+"e": 47.6,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "Before",
+"s": 47.8,
+"e": 48.0,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "you",
+"s": 48.08,
+"e": 48.16,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "pay",
+"s": 48.24,
+"e": 48.32,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 48.48,
+"e": 48.52,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "thing,",
+"s": 48.56,
+"e": 49.24,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "we",
+"s": 49.28,
+"e": 49.44,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 49.56,
+"e": 49.68,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 49.8,
+"e": 49.92,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "first",
+"s": 50.0,
+"e": 50.24,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "version",
+"s": 50.32,
+"e": 50.64,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 50.8,
+"e": 50.88,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "your",
+"s": 50.96,
+"e": 51.04,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "homepage.",
+"s": 51.6,
+"e": 52.24,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "Comment",
+"s": 52.34,
+"e": 52.66,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "FIRST,",
+"s": 52.82,
+"e": 53.46,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 53.54,
+"e": 53.62,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "we'll",
+"s": 53.7,
+"e": 53.86,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 53.94,
+"e": 54.1,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "yours.",
+"s": 54.18,
+"e": 54.98,
+"line": 9,
+"voice": "narrator"
+}
+]
+}
