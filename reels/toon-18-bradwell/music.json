@@ -1,0 +1,12 @@
+{
+ "bed": "toon/frogs-legs-rag.mp3",
+ "title": "Frogs Legs Rag",
+ "offset": 0.57,
+ "mode": "under",
+ "beat": "free",
+ "bpm": 95.7,
+ "events": 10,
+ "on_beat": 0.3,
+ "before": 0.3,
+ "of": "the first word of each spoken line"
+}

@@ -1,0 +1,930 @@
+{
+"duration": 56.44,
+"lines": [
+{
+"voice": "narrator",
+"text": "Illinois won't let her be a lawyer. Its courts accept laws printed in her newspaper.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Chicago, 1868. Myra Bradwell starts the Chicago Legal News.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "It prints court opinions, laws and notices.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "In 1869 she passes the bar exam.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "The Illinois Supreme Court says no, because she's a woman.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "In 1871 the fire destroys her office. The next issue still comes out on schedule.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "The legislature makes her paper a valid place for legal notices, and its printed laws count as evidence.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Years later, the court admits her.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "She didn't wait to be let in. She built something the courts accepted.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "We work the same way. Before you pay a thing, we make the first version of your homepage.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Comment FIRST, and we'll make yours.",
+"beat": false
+}
+],
+"words": [
+{
+"w": "Illinois",
+"s": 0.0,
+"e": 0.64,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "won't",
+"s": 0.8,
+"e": 1.04,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "let",
+"s": 1.12,
+"e": 1.2,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "her",
+"s": 1.28,
+"e": 1.44,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "be",
+"s": 1.48,
+"e": 1.52,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 1.6,
+"e": 1.68,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "lawyer.",
+"s": 1.76,
+"e": 2.24,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "Its",
+"s": 2.64,
+"e": 2.88,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "courts",
+"s": 3.0,
+"e": 3.2,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "accept",
+"s": 3.28,
+"e": 3.6,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "laws",
+"s": 3.68,
+"e": 4.0,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "printed",
+"s": 4.08,
+"e": 4.48,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "in",
+"s": 4.56,
+"e": 4.64,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "her",
+"s": 4.76,
+"e": 4.88,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "newspaper.",
+"s": 5.0,
+"e": 6.0,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "Chicago,",
+"s": 6.1,
+"e": 7.14,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "1868.",
+"s": 7.26,
+"e": 8.98,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Myra",
+"s": 9.06,
+"e": 9.38,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Bradwell",
+"s": 9.46,
+"e": 10.02,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "starts",
+"s": 10.1,
+"e": 10.42,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 10.5,
+"e": 10.58,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Chicago",
+"s": 10.9,
+"e": 11.22,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Legal",
+"s": 11.3,
+"e": 11.62,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "News.",
+"s": 11.78,
+"e": 12.58,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "It",
+"s": 12.68,
+"e": 12.76,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "prints",
+"s": 12.84,
+"e": 13.16,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "court",
+"s": 13.24,
+"e": 13.48,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "opinions,",
+"s": 13.56,
+"e": 14.36,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "laws",
+"s": 14.44,
+"e": 14.92,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 15.0,
+"e": 15.16,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "notices.",
+"s": 15.24,
+"e": 16.28,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "In",
+"s": 16.38,
+"e": 16.62,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "1869",
+"s": 16.74,
+"e": 17.9,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "she",
+"s": 18.06,
+"e": 18.22,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "passes",
+"s": 18.3,
+"e": 18.7,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 18.78,
+"e": 18.86,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "bar",
+"s": 18.98,
+"e": 19.1,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "exam.",
+"s": 19.18,
+"e": 19.9,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "The",
+"s": 20.0,
+"e": 20.16,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "Illinois",
+"s": 20.24,
+"e": 20.64,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "Supreme",
+"s": 20.72,
+"e": 21.12,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "Court",
+"s": 21.28,
+"e": 21.6,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "says",
+"s": 21.76,
+"e": 22.0,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "no,",
+"s": 22.16,
+"e": 22.72,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "because",
+"s": 22.8,
+"e": 23.04,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "she's",
+"s": 23.12,
+"e": 23.28,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 23.32,
+"e": 23.36,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "woman.",
+"s": 23.44,
+"e": 24.16,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "In",
+"s": 24.26,
+"e": 24.42,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "1871",
+"s": 24.5,
+"e": 25.78,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 26.02,
+"e": 26.18,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "fire",
+"s": 26.38,
+"e": 26.58,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "destroys",
+"s": 26.66,
+"e": 27.3,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "her",
+"s": 27.42,
+"e": 27.54,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "office.",
+"s": 27.78,
+"e": 28.58,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "The",
+"s": 28.62,
+"e": 28.66,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "next",
+"s": 28.74,
+"e": 28.98,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "issue",
+"s": 29.06,
+"e": 29.46,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "still",
+"s": 29.54,
+"e": 29.78,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "comes",
+"s": 29.86,
+"e": 30.1,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "out",
+"s": 30.18,
+"e": 30.26,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "on",
+"s": 30.34,
+"e": 30.5,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "schedule.",
+"s": 30.94,
+"e": 31.46,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "The",
+"s": 31.56,
+"e": 31.64,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "legislature",
+"s": 31.72,
+"e": 32.44,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "makes",
+"s": 32.52,
+"e": 32.76,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "her",
+"s": 32.84,
+"e": 32.92,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "paper",
+"s": 33.0,
+"e": 33.4,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 33.48,
+"e": 33.56,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "valid",
+"s": 33.64,
+"e": 33.96,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "place",
+"s": 34.04,
+"e": 34.36,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "for",
+"s": 34.44,
+"e": 34.52,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "legal",
+"s": 34.6,
+"e": 34.84,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "notices,",
+"s": 34.92,
+"e": 35.92,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 35.96,
+"e": 36.04,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "its",
+"s": 36.12,
+"e": 36.28,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "printed",
+"s": 36.36,
+"e": 36.68,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "laws",
+"s": 36.76,
+"e": 37.24,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "count",
+"s": 37.32,
+"e": 37.56,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "as",
+"s": 37.64,
+"e": 37.8,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "evidence.",
+"s": 37.88,
+"e": 38.92,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "Years",
+"s": 39.02,
+"e": 39.42,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "later,",
+"s": 39.66,
+"e": 40.14,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 40.22,
+"e": 40.3,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "court",
+"s": 40.38,
+"e": 40.7,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "admits",
+"s": 40.78,
+"e": 41.18,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "her.",
+"s": 41.34,
+"e": 41.74,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "She",
+"s": 41.84,
+"e": 42.08,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "didn't",
+"s": 42.16,
+"e": 42.4,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "wait",
+"s": 42.48,
+"e": 42.8,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "to",
+"s": 42.84,
+"e": 42.88,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "be",
+"s": 42.96,
+"e": 43.04,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "let",
+"s": 43.12,
+"e": 43.28,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "in.",
+"s": 43.44,
+"e": 44.16,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "She",
+"s": 44.28,
+"e": 44.4,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "built",
+"s": 44.48,
+"e": 44.72,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "something",
+"s": 44.8,
+"e": 45.2,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 45.28,
+"e": 45.44,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "courts",
+"s": 45.56,
+"e": 45.92,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "accepted.",
+"s": 46.0,
+"e": 47.04,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "We",
+"s": 47.14,
+"e": 47.3,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "work",
+"s": 47.38,
+"e": 47.62,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 47.7,
+"e": 47.86,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "same",
+"s": 47.94,
+"e": 48.18,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "way.",
+"s": 48.26,
+"e": 48.98,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "Before",
+"s": 49.18,
+"e": 49.38,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "you",
+"s": 49.46,
+"e": 49.54,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "pay",
+"s": 49.62,
+"e": 49.7,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 49.78,
+"e": 49.94,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "thing,",
+"s": 50.26,
+"e": 50.66,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "we",
+"s": 50.74,
+"e": 50.9,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 51.02,
+"e": 51.14,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 51.26,
+"e": 51.38,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "first",
+"s": 51.54,
+"e": 51.7,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "version",
+"s": 51.78,
+"e": 52.18,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 52.26,
+"e": 52.34,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "your",
+"s": 52.42,
+"e": 52.58,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "homepage.",
+"s": 53.1,
+"e": 53.7,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "Comment",
+"s": 53.8,
+"e": 54.2,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "FIRST,",
+"s": 54.28,
+"e": 54.92,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 55.04,
+"e": 55.16,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "we'll",
+"s": 55.2,
+"e": 55.32,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 55.4,
+"e": 55.56,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "yours.",
+"s": 55.64,
+"e": 56.52,
+"line": 10,
+"voice": "narrator"
+}
+]
+}
