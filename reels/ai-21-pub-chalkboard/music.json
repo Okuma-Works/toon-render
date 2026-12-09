@@ -1,0 +1,14 @@
+{
+ "bed": "ai/city-sunshine.mp3",
+ "title": "City Sunshine",
+ "offset": 0.24,
+ "mode": "under",
+ "beat": "free",
+ "bpm": 172.3,
+ "events": 23,
+ "on_beat": 0.478,
+ "on_half": 0.87,
+ "starts_on_beat": 1.0,
+ "before": 0.435,
+ "of": "scene starts and cues"
+}

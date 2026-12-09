@@ -22,7 +22,7 @@ render.json:
 A cue is {"line": i} (the line's first word), {"line": i, "word": "w"} (the first word in line i that starts with
 "w", "n": 2 for the second), {"line": i, "end": true} (the line's last word ends); "offset" adds seconds.
 
-Scene types (kit/scenes/<type>.html): pile, night, call, clock, stack, zero, type, look, turn, pixel, page, drop, clip, painted, cta. Each scene's comment says its cues.
+Scene types (kit/scenes/<type>.html): pile, night, call, clock, stack, zero, type, look, turn, pixel, page, drop, clip, painted, chalk, cta. Each scene's comment says its cues.
 
 Sound effects (kit/sfx/, CC0, see CREDITS.md): click, tick, pop, drop, whoosh, swoosh, thud, ding. Each one plays as
 an <audio> clip at its cue time, about 12 LU under the voice (volumes in kit/sfx/sfx.json). The natural hits get one by default (SFX_DEFAULTS below: a
@@ -78,6 +78,7 @@ SFX_DEFAULTS = {                                     # scene type -> cue name ->
     "page": {"item": "swoosh"},
     "drop": {"item": "drop", "sweep": "thud"},
     "clip": {"label": "pop"},
+    "chalk": {"write": "click", "rub": "swoosh"},
     "painted": {"ping": "ding", "morning": "swoosh", "reply": "pop"},
 }
 WIPES, WIPE_S = ("iris", "pixel-dissolve", "diamond-wipe", "blinds"), 0.9      # "transition" values; seconds a transition lasts

@@ -1,0 +1,24 @@
+{
+  "format": "ai",
+  "accent": ["first homepage", "chalkboard", "fix website", "assistant", "one-page plan", "first frame", "homepage", "nothing"],
+  "hold": 3.3,
+  "scenes": [
+    {"type": "night", "start": {"line": 0},
+     "cues": {"ping": {"line": 0}, "question": {"line": 0}, "tomorrow": {"line": 1, "word": "answers"}, "reply": {"line": 1, "word": "nine"}},
+     "text": {"time1": "23:30", "time2": "09:00", "question": ["Sunday lunch", "for twelve?"], "reply": ["Sorry, just saw this!"],
+              "phone": ["1 new", "message"], "seen": "Seen 09:00"}},
+    {"type": "chalk", "start": {"line": 2},
+     "cues": {"write": {"line": 2, "word": "chalkboard"}, "rub": {"line": 2, "word": "outlived"}},
+     "text": {"head": "Jobs", "job": "fix website", "old": ["order limes", "ice machine", "mend gate", "quiz night"]}},
+    {"type": "call", "start": {"line": 3},
+     "cues": {"tap": {"line": 3, "word": "now", "offset": 0.06}, "pick": {"line": 3, "word": "AI"}},
+     "text": {"site": ["Hour 0.", "Start the clock."], "calling": "Hour 0"}},
+    {"type": "clock", "start": {"line": 4},
+     "cues": {"plan": {"line": 4, "word": "plan"}, "h24": {"line": 5, "word": "twenty-four"}, "frames": {"line": 5, "word": "first"},
+              "h48": {"line": 6, "word": "forty-eight"}, "work": {"line": 6, "word": "homepage"}, "biz": {"line": 6, "word": "pub"}}},
+    {"type": "zero", "start": {"line": 7},
+     "cues": {"nothing": {"line": 7, "word": "nothing"}, "until": {"line": 7, "word": "until"}, "seen": {"line": 7, "word": "seen"}}},
+    {"type": "cta", "start": {"line": 8}, "cues": {"hit": {"line": 8, "word": "FIRST"}},
+     "text": {"keyword": "FIRST", "head": "Comment", "sub": ["We'll make the first version", "of your homepage. Free, in 48 hours."]}}
+  ]
+}

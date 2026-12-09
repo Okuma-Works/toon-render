@@ -251,6 +251,23 @@
    "added": "2026-11-30"
   },
   {
+   "type": "chalk",
+   "name": "Chalkboard job",
+   "shows": "A shop chalkboard filling the frame: one short job is chalked in by a moving stub on a cue, underlined in ultramarine, while the older jobs around it are rubbed out and leave dust smudges.",
+   "not_for": "More than one job that stays, a person, a long line (two short words at most), any sequence of different boards, something that must read as a real sign.",
+   "cues": [
+    "write",
+    "rub"
+   ],
+   "text": [
+    "head",
+    "job",
+    "old"
+   ],
+   "opens": true,
+   "added": "2026-12-09"
+  },
+  {
    "type": "cta",
    "name": "Comment card",
    "shows": "The closing card: 'Comment' and the keyword, struck on the word as it is spoken, with two sub lines.",
