@@ -1,0 +1,5 @@
+{"scene": "toon_19_lloyd",
+ "sfx_cues": [{"line": 3, "word": "cargoes", "sfx": "drop"},
+              {"line": 4, "word": "pulpit", "sfx": "thud"},
+              {"line": 5, "word": "ship's", "sfx": "ding"},
+              {"line": 6, "word": "paper", "sfx": "pop"}]}

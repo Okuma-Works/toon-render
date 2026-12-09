@@ -1,0 +1,12 @@
+{
+ "bed": "toon/busybody.mp3",
+ "title": "Busybody",
+ "offset": 0.28,
+ "mode": "under",
+ "beat": "free",
+ "bpm": 136.0,
+ "events": 10,
+ "on_beat": 0.7,
+ "before": 0.1,
+ "of": "the first word of each spoken line"
+}

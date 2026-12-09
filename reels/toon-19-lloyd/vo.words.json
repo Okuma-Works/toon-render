@@ -1,0 +1,944 @@
+{
+"duration": 54.76,
+"lines": [
+{
+"voice": "narrator",
+"text": "London, 1688. A merchant bursts into a coffee house and doesn't order coffee.",
+"beat": true
+},
+{
+"voice": "merchant",
+"text": "Is my ship in? Has anyone heard anything?",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Edward Lloyd runs the place. His regulars are sailors, shipowners and merchants.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "So he collects the news: ships arriving, cargoes, ships lost.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "He sets up a pulpit, and the news gets read out to the whole room.",
+"beat": true
+},
+{
+"voice": "merchant",
+"text": "Ship's in. Now I'll have that coffee.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "In 1696 he prints it as a paper, Lloyd's News.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Ship insurers start meeting under his roof. Their market grows into Lloyd's of London.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Lloyd's still carries his name. He answered first, and the room filled up.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "We work the same way. Before you pay a thing, we make the first version of your homepage.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Comment FIRST, and we'll make yours.",
+"beat": false
+}
+],
+"words": [
+{
+"w": "London,",
+"s": 0.0,
+"e": 0.88,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "1688.",
+"s": 0.96,
+"e": 2.56,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "A",
+"s": 2.64,
+"e": 2.72,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "merchant",
+"s": 2.96,
+"e": 3.2,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "bursts",
+"s": 3.36,
+"e": 3.76,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "into",
+"s": 3.88,
+"e": 4.0,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 4.04,
+"e": 4.08,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "coffee",
+"s": 4.16,
+"e": 4.4,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "house",
+"s": 4.48,
+"e": 4.8,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 4.88,
+"e": 5.12,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "doesn't",
+"s": 5.24,
+"e": 5.52,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "order",
+"s": 5.6,
+"e": 5.84,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "coffee.",
+"s": 6.08,
+"e": 6.64,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "Is",
+"s": 6.88,
+"e": 7.04,
+"line": 1,
+"voice": "merchant"
+},
+{
+"w": "my",
+"s": 7.12,
+"e": 7.2,
+"line": 1,
+"voice": "merchant"
+},
+{
+"w": "ship",
+"s": 7.28,
+"e": 7.52,
+"line": 1,
+"voice": "merchant"
+},
+{
+"w": "in?",
+"s": 7.6,
+"e": 8.16,
+"line": 1,
+"voice": "merchant"
+},
+{
+"w": "Has",
+"s": 8.24,
+"e": 8.32,
+"line": 1,
+"voice": "merchant"
+},
+{
+"w": "anyone",
+"s": 8.4,
+"e": 8.64,
+"line": 1,
+"voice": "merchant"
+},
+{
+"w": "heard",
+"s": 8.76,
+"e": 8.88,
+"line": 1,
+"voice": "merchant"
+},
+{
+"w": "anything?",
+"s": 8.96,
+"e": 9.68,
+"line": 1,
+"voice": "merchant"
+},
+{
+"w": "Edward",
+"s": 9.92,
+"e": 10.32,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "Lloyd",
+"s": 10.4,
+"e": 10.72,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "runs",
+"s": 10.8,
+"e": 11.04,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 11.08,
+"e": 11.12,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "place.",
+"s": 11.2,
+"e": 11.76,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "His",
+"s": 11.92,
+"e": 12.08,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "regulars",
+"s": 12.28,
+"e": 12.64,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "are",
+"s": 12.76,
+"e": 12.88,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "sailors,",
+"s": 12.92,
+"e": 13.6,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "shipowners",
+"s": 13.68,
+"e": 14.32,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 14.4,
+"e": 14.56,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "merchants.",
+"s": 14.64,
+"e": 15.6,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "So",
+"s": 15.7,
+"e": 16.02,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "he",
+"s": 16.1,
+"e": 16.26,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "collects",
+"s": 16.42,
+"e": 16.66,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 16.7,
+"e": 16.74,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "news:",
+"s": 16.82,
+"e": 17.7,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "ships",
+"s": 17.78,
+"e": 18.02,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "arriving,",
+"s": 18.14,
+"e": 18.98,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "cargoes,",
+"s": 19.06,
+"e": 20.1,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "ships",
+"s": 20.26,
+"e": 20.42,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "lost.",
+"s": 20.5,
+"e": 21.3,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 21.4,
+"e": 21.48,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "sets",
+"s": 21.56,
+"e": 21.8,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "up",
+"s": 21.88,
+"e": 21.96,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 22.0,
+"e": 22.04,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "pulpit,",
+"s": 22.12,
+"e": 22.92,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 22.96,
+"e": 23.0,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 23.08,
+"e": 23.16,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "news",
+"s": 23.24,
+"e": 23.48,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "gets",
+"s": 23.56,
+"e": 23.8,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "read",
+"s": 23.88,
+"e": 24.04,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "out",
+"s": 24.12,
+"e": 24.36,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "to",
+"s": 24.4,
+"e": 24.44,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 24.52,
+"e": 24.68,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "whole",
+"s": 24.76,
+"e": 25.0,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "room.",
+"s": 25.16,
+"e": 25.88,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "Ship's",
+"s": 26.12,
+"e": 26.44,
+"line": 5,
+"voice": "merchant"
+},
+{
+"w": "in.",
+"s": 26.52,
+"e": 26.76,
+"line": 5,
+"voice": "merchant"
+},
+{
+"w": "Now",
+"s": 27.24,
+"e": 27.48,
+"line": 5,
+"voice": "merchant"
+},
+{
+"w": "I'll",
+"s": 27.72,
+"e": 27.88,
+"line": 5,
+"voice": "merchant"
+},
+{
+"w": "have",
+"s": 27.96,
+"e": 28.04,
+"line": 5,
+"voice": "merchant"
+},
+{
+"w": "that",
+"s": 28.12,
+"e": 28.2,
+"line": 5,
+"voice": "merchant"
+},
+{
+"w": "coffee.",
+"s": 28.36,
+"e": 29.08,
+"line": 5,
+"voice": "merchant"
+},
+{
+"w": "In",
+"s": 29.4,
+"e": 29.56,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "1696",
+"s": 29.64,
+"e": 30.84,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "he",
+"s": 31.0,
+"e": 31.16,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "prints",
+"s": 31.32,
+"e": 31.48,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "it",
+"s": 31.56,
+"e": 31.64,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "as",
+"s": 31.72,
+"e": 31.8,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 31.84,
+"e": 31.88,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "paper,",
+"s": 31.96,
+"e": 32.76,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "Lloyd's",
+"s": 32.84,
+"e": 33.24,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "News.",
+"s": 33.32,
+"e": 34.12,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "Ship",
+"s": 34.22,
+"e": 34.54,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "insurers",
+"s": 34.66,
+"e": 35.18,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "start",
+"s": 35.34,
+"e": 35.5,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "meeting",
+"s": 35.58,
+"e": 35.98,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "under",
+"s": 36.06,
+"e": 36.3,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 36.42,
+"e": 36.54,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "roof.",
+"s": 36.98,
+"e": 37.46,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "Their",
+"s": 37.5,
+"e": 37.66,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "market",
+"s": 37.9,
+"e": 38.14,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "grows",
+"s": 38.18,
+"e": 38.62,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "into",
+"s": 38.78,
+"e": 38.94,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "Lloyd's",
+"s": 38.98,
+"e": 39.34,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 39.42,
+"e": 39.5,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "London.",
+"s": 39.58,
+"e": 40.46,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "Lloyd's",
+"s": 40.56,
+"e": 41.12,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "still",
+"s": 41.28,
+"e": 41.44,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "carries",
+"s": 41.52,
+"e": 41.92,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 42.0,
+"e": 42.08,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "name.",
+"s": 42.16,
+"e": 43.04,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 43.12,
+"e": 43.2,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "answered",
+"s": 43.28,
+"e": 43.6,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "first,",
+"s": 43.68,
+"e": 44.32,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 44.36,
+"e": 44.4,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 44.48,
+"e": 44.56,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "room",
+"s": 44.64,
+"e": 44.96,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "filled",
+"s": 45.04,
+"e": 45.28,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "up.",
+"s": 45.44,
+"e": 45.84,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "We",
+"s": 45.94,
+"e": 46.1,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "work",
+"s": 46.18,
+"e": 46.42,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 46.5,
+"e": 46.58,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "same",
+"s": 46.66,
+"e": 46.9,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "way.",
+"s": 46.98,
+"e": 47.62,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "Before",
+"s": 47.82,
+"e": 48.02,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "you",
+"s": 48.1,
+"e": 48.18,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "pay",
+"s": 48.26,
+"e": 48.34,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 48.42,
+"e": 48.5,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "thing,",
+"s": 48.58,
+"e": 49.193,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "we",
+"s": 49.247,
+"e": 49.3,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 49.38,
+"e": 49.54,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 49.62,
+"e": 49.78,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "first",
+"s": 49.86,
+"e": 50.18,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "version",
+"s": 50.38,
+"e": 50.58,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 50.66,
+"e": 50.74,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "your",
+"s": 50.82,
+"e": 50.9,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "homepage.",
+"s": 51.42,
+"e": 52.02,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "Comment",
+"s": 52.12,
+"e": 52.52,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "FIRST,",
+"s": 52.6,
+"e": 53.24,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 53.32,
+"e": 53.48,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "we'll",
+"s": 53.56,
+"e": 53.72,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 53.8,
+"e": 54.04,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "yours.",
+"s": 54.08,
+"e": 54.84,
+"line": 10,
+"voice": "narrator"
+}
+]
+}
