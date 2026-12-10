@@ -1,0 +1,41 @@
+{
+ "loudness": {
+  "ok": true,
+  "before_lufs": -22.44,
+  "before_tp": -6.31,
+  "after_lufs": -14.1,
+  "after_tp": -0.83
+ },
+ "pace": {
+  "ok": true,
+  "cuts": 24,
+  "cues": 0,
+  "duration": 54.63,
+  "gaps": [],
+  "longest_still": 2.97,
+  "still_at": 51.63
+ },
+ "voice": {
+  "ok": true,
+  "words": 124,
+  "seconds": 53.16,
+  "talking": 46.3,
+  "wps": 2.68,
+  "onsets_per_s": 4.95,
+  "longest_pause": 0.49,
+  "pauses_over_0.4": 5
+ },
+ "beat": {
+  "ok": null,
+  "bed": "toon/bebop-for-joey.mp3",
+  "title": "BeBop for Joey",
+  "offset": 0.24,
+  "mode": "under",
+  "beat": "free",
+  "bpm": 172.3,
+  "events": 10,
+  "on_beat": 0.8,
+  "before": 0.4,
+  "of": "the first word of each spoken line"
+ }
+}
