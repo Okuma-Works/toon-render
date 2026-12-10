@@ -1,0 +1,142 @@
+{
+ "id": "effect-00-restaurant",
+ "format": "effect",
+ "title": "Website effects, part 1",
+ "caption": "Your restaurant's website could ripple like this.\nThree effects, each with its name: liquid distortion, particle portrait, spiral gallery.\nSend it to the restaurant owner who still posts a PDF menu.\n#webdesign #restaurant",
+ "sources": [],
+ "hook": {
+  "text": "This restaurant photo ripples like water",
+  "type": "cold-open-result",
+  "frame0": "Quebec City restaurant interior already rippling under the cursor, hook text in the top third",
+  "candidates": [
+   {
+    "text": "This restaurant photo ripples like water",
+    "type": "cold-open-result"
+   },
+   {
+    "text": "Your restaurant site could do this",
+    "type": "call-out"
+   },
+   {
+    "text": "A cocktail made of dots",
+    "type": "pattern-interrupt"
+   },
+   {
+    "text": "Would your menu page do this?",
+    "type": "open-loop-question"
+   },
+   {
+    "text": "Three effects that fill tables",
+    "type": "bold-claim"
+   }
+  ]
+ },
+ "traits": {
+  "hook_type": "cold-open-result",
+  "theme": "restaurant",
+  "length": "short"
+ },
+ "photos": [
+  {
+   "key": "hero",
+   "id": "Restaurant in Place D'Youville, Quebec City.jpg",
+   "big": true
+  },
+  {
+   "key": "cog",
+   "id": "Cognac glass.jpg",
+   "big": false
+  },
+  {
+   "key": "s1",
+   "id": "Aldea dessert plating.jpg",
+   "big": false
+  },
+  {
+   "key": "s2",
+   "id": "Cooking a paella.jpg",
+   "big": false
+  },
+  {
+   "key": "s3",
+   "id": "Bangladeshi Prawn Curry.jpg",
+   "big": false
+  },
+  {
+   "key": "s4",
+   "id": "Apple cake with vanilla ice cream 2.jpg",
+   "big": false
+  },
+  {
+   "key": "s5",
+   "id": "Cóctel de café en copa martini 2.jpg",
+   "big": false
+  },
+  {
+   "key": "s6",
+   "id": "Two fried eggs.jpg",
+   "big": false
+  },
+  {
+   "key": "s7",
+   "id": "Almond croissant - Workshop Coffee Lab 2025-06-27.jpg",
+   "big": false
+  },
+  {
+   "key": "s8",
+   "id": "Arc-en-ciel comestible.jpg",
+   "big": false
+  }
+ ],
+ "segments": [
+  {
+   "template": "effect",
+   "seconds": 4.5,
+   "warm": 0.9,
+   "params": {
+    "fx": "liquid",
+    "n": "01",
+    "photos": [
+     "hero"
+    ],
+    "hook": "This restaurant photo ripples like water"
+   }
+  },
+  {
+   "template": "effect",
+   "seconds": 4.5,
+   "params": {
+    "fx": "particles",
+    "n": "02",
+    "photos": [
+     "cog"
+    ]
+   }
+  },
+  {
+   "template": "effect",
+   "seconds": 5,
+   "params": {
+    "fx": "spiral",
+    "n": "03",
+    "photos": [
+     "s1",
+     "s2",
+     "s3",
+     "s4",
+     "s5",
+     "s6",
+     "s7",
+     "s8"
+    ]
+   }
+  },
+  {
+   "template": "card",
+   "seconds": 2.5,
+   "params": {
+    "title": "Send this to a restaurant owner who still has a PDF menu."
+   }
+  }
+ ]
+}
