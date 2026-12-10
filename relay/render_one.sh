@@ -6,19 +6,27 @@ set -euo pipefail
 id="$1"; workers="${2:-1}"
 
 curl -fsS -m 120 "$DESK/render/bundle/$id" -o bundle.tgz
-tar -xzf bundle.tgz                          # reels/<id>/..., toon/..., ai/... at their repo paths
+tar -xzf bundle.tgz                          # reels/<id>/..., toon/..., ai/... (reach/ for a reach reel) at their repo paths
 rm bundle.tgz
 r=reels/$id
+reach=""
 if [[ "$id" == toon-* ]]; then
   scene=$(python -c "import json;print(json.load(open('$r/render.json'))['scene'])")
   (cd toon && TOON_WORKERS="$workers" python -P "scenes/$scene.py" video)
   at=9
+elif [[ "$id" =~ ^(effect|fact|transform|yesno)- ]]; then
+  # A reach reel (content reach/, 2026-12-10): the bundle brings the engine (reach/) and the reel with its credited
+  # photos (reels/<id>/). It renders frame-exact in a browser and carries its own CC0 bed at -14 LUFS.
+  reach=1
+  (cd reach && npm install --silent --no-audit --no-fund && npx playwright install --with-deps chromium > /dev/null)
+  node reach/engine/render.mjs "$r" --music music/ai
+  at=0.7
 else
   bash ai/render.sh "$id" standard
   at=0.4
 fi
 # music: a public-domain bed (music/library.json, FreePD CC0) ducked under the voice, before the loudness gate
-python -P music/mix.py "$r/out.mp4" "$id" || echo "music bed skipped for $id"
+[ -n "$reach" ] || python -P music/mix.py "$r/out.mp4" "$id" || echo "music bed skipped for $id"
 # gates: post.mp4 at -14 LUFS / -1 dBTP plus a pace report; they flag, never block (fallback: the plain encode)
 python -P gates/render_gates.py "$r" || ffmpeg -v error -y -i "$r/out.mp4" -c:v libx264 -crf 22 -preset slow -pix_fmt yuv420p -c:a aac -b:a 160k -movflags +faststart "$r/post.mp4"
 ffmpeg -v error -y -ss "$at" -i "$r/out.mp4" -frames:v 1 -q:v 2 "$r/cover.jpg"

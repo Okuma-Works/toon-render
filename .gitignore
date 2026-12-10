@@ -18,3 +18,7 @@ reels/*/check.json
 reels/*/check.err
 reels/*/post.mp4
 reels/*/cover.jpg
+
+# a reach reel brings its engine in the bundle; it is kept in the private content repo, not here
+reach/
+reels/*/frames/
