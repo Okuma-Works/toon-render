@@ -1,0 +1,43 @@
+{
+ "loudness": {
+  "ok": true,
+  "before_lufs": -19.47,
+  "before_tp": -3.83,
+  "after_lufs": -14.2,
+  "after_tp": -0.81
+ },
+ "pace": {
+  "ok": true,
+  "cuts": 0,
+  "cues": 19,
+  "duration": 34.67,
+  "gaps": [],
+  "longest_still": 4.97,
+  "still_at": 29.67
+ },
+ "voice": {
+  "ok": true,
+  "words": 73,
+  "seconds": 31.34,
+  "talking": 26.77,
+  "wps": 2.73,
+  "onsets_per_s": 4.74,
+  "longest_pause": 0.46,
+  "pauses_over_0.4": 2
+ },
+ "beat": {
+  "ok": null,
+  "bed": "ai/inspiration.mp3",
+  "title": "Inspiration",
+  "offset": 0.23,
+  "mode": "under",
+  "beat": "free",
+  "bpm": 117.5,
+  "events": 19,
+  "on_beat": 0.526,
+  "on_half": 0.737,
+  "starts_on_beat": 0.75,
+  "before": 0.263,
+  "of": "scene starts and cues"
+ }
+}
