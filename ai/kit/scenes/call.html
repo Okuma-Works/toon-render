@@ -13,7 +13,7 @@
     (function () {
       const P = __PROPS__, T = P.text || {};
       const I = window.Ink, DUR = P.dur, svg = document.getElementById("__ID__-svg");
-      const PX = 400, PY = 640, PW = 440, PH = 860;           // the phone
+      const PX = 400, PY = T.hook ? 770 : 640, PW = 440, PH = 860;           // the phone
       // cues: tap (the finger presses the button), pick (the assistant picks up)
       const TAP = P.cues.tap, CALL = TAP + 0.33, PICK = Math.max(TAP + 1.3, P.cues.pick), OUT = DUR - 0.52;
       const PULL = P.prev === "pile" && P.prev_punch;     // only when the pile ended on a first-version card
@@ -99,13 +99,14 @@
         o.push(`<g transform="translate(${PX + (540 - PX) * (1 - pb)} ${PY + (960 - PY) * (1 - pb) + rise}) scale(${ps.toFixed(3)})">`);
         o.push(`<path d="${I.smooth(I.jitter(I.rect(-PW / 2, -PH / 2, PW, PH, 6), k, 1.6), true)}" fill="#0B0C0F" stroke="#F1EFEA" stroke-width="8" stroke-linejoin="round"/>`);
         o.push(`<rect x="-40" y="${-PH / 2 + 18}" width="80" height="12" rx="6" fill="#F1EFEA"/>`);
-        o.push(`<defs><clipPath id="call-screen"><rect x="${-PW / 2 + 16}" y="${-PH / 2 + 16}" width="${PW - 32}" height="${PH - 32}" rx="30"/></clipPath>`);
+        o.push(`<defs><clipPath id="__ID__-screen"><rect x="${-PW / 2 + 16}" y="${-PH / 2 + 16}" width="${PW - 32}" height="${PH - 32}" rx="30"/></clipPath>`);
         const iris = I.prog(t, TAP + 0.04, 0.22, "inout") * 1000;
-        o.push(`<clipPath id="call-iris"><circle cx="0" cy="168" r="${iris.toFixed(1)}"/></clipPath></defs>`);
-        o.push(`<g clip-path="url(#call-screen)">${site(t, k)}`);
-        if (iris > 0) o.push(`<g clip-path="url(#call-iris)">${callScreen(t, k)}</g>`);
+        o.push(`<clipPath id="__ID__-iris"><circle cx="0" cy="168" r="${iris.toFixed(1)}"/></clipPath></defs>`);
+        o.push(`<g clip-path="url(#__ID__-screen)">${site(t, k)}`);
+        if (iris > 0) o.push(`<g clip-path="url(#__ID__-iris)">${callScreen(t, k)}</g>`);
         o.push(`</g></g>`);
         o.push(hand(t));
+        if (T.hook) T.hook.forEach((l, i) => o.push(I.text(540, 120 + i * 90, l, 84, I.INK, "middle")));   // optional big hook in the top third, over everything
         if (READ != null && t > READ - 0.2) {            // "it reads it back": a note slides out of the call, ticks fill in
           const sp = I.spring(t - READ + 0.2, 1.4, 6), x = PX + (800 - PX) * sp, y = PY - 60 + (330 - (PY - 60)) * sp;
           let n = I.paper(t, 51, 400, 330, { head: true, lines: 0 }) + I.text(-170, -95, T.notesTitle || "You told us", 46, I.BLACK);

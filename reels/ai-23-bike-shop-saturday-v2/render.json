@@ -1,0 +1,176 @@
+{
+ "format": "ai",
+ "accent": [
+  "website",
+  "tyres",
+  "AI",
+  "customers",
+  "one-page plan",
+  "twenty-four",
+  "first version",
+  "nothing"
+ ],
+ "hold": 4.6,
+ "scenes": [
+  {
+   "type": "call",
+   "start": {
+    "line": 0
+   },
+   "cues": {
+    "tap": {
+     "line": 0,
+     "offset": 0.6
+    },
+    "pick": {
+     "line": 0,
+     "offset": 1.9
+    }
+   },
+   "text": {
+    "hook": [
+     "Bikes fixed.",
+     "Website?"
+    ],
+    "site": [
+     "Bikes fixed.",
+     "Website?"
+    ]
+   }
+  },
+  {
+   "type": "chalk",
+   "start": {
+    "line": 0,
+    "offset": 2.0
+   },
+   "cues": {
+    "write": {
+     "line": 0,
+     "word": "website"
+    },
+    "rub": {
+     "line": 1,
+     "word": "done"
+    }
+   },
+   "text": {
+    "head": "Bikes fixed. Website?",
+    "job": "website",
+    "old": [
+     "new tyres",
+     "true wheel",
+     "brake pads",
+     "oiled chain"
+    ]
+   }
+  },
+  {
+   "type": "call",
+   "start": {
+    "line": 2
+   },
+   "cues": {
+    "tap": {
+     "line": 2,
+     "word": "now",
+     "offset": 0.06
+    },
+    "pick": {
+     "line": 2,
+     "word": "AI"
+    },
+    "readback": {
+     "line": 3,
+     "word": "says"
+    }
+   },
+   "text": {
+    "site": [
+     "Hour 0.",
+     "Start the clock."
+    ],
+    "calling": "Hour 0",
+    "notesTitle": "It asked",
+    "notes": [
+     "His shop",
+     "His customers",
+     "His budget"
+    ]
+   }
+  },
+  {
+   "type": "clock",
+   "start": {
+    "line": 4
+   },
+   "cues": {
+    "plan": {
+     "line": 4,
+     "word": "plan"
+    },
+    "h24": {
+     "line": 5,
+     "word": "twenty-four"
+    },
+    "frames": {
+     "line": 5,
+     "word": "frames"
+    },
+    "h48": {
+     "line": 6,
+     "word": "forty-eight"
+    },
+    "work": {
+     "line": 6,
+     "word": "first"
+    },
+    "biz": {
+     "line": 6,
+     "word": "look"
+    }
+   }
+  },
+  {
+   "type": "zero",
+   "start": {
+    "line": 7
+   },
+   "cues": {
+    "nothing": {
+     "line": 7,
+     "word": "nothing"
+    },
+    "until": {
+     "line": 7,
+     "word": "until"
+    },
+    "seen": {
+     "line": 7,
+     "word": "seen"
+    }
+   }
+  },
+  {
+   "type": "cta",
+   "start": {
+    "line": 8
+   },
+   "cues": {
+    "hit": {
+     "line": 8,
+     "word": "FIRST"
+    }
+   },
+   "text": {
+    "keyword": "FIRST",
+    "head": "Comment",
+    "sub": [
+     "We'll make the first version",
+     "of your homepage. Free, in 48 hours."
+    ],
+    "subSize": 56
+   }
+  }
+ ]
+}
