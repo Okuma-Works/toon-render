@@ -1,0 +1,14 @@
+{
+ "bed": "ai/screen-saver.mp3",
+ "title": "Screen Saver",
+ "offset": 0.11,
+ "mode": "under",
+ "beat": "free",
+ "bpm": 117.5,
+ "events": 19,
+ "on_beat": 0.632,
+ "on_half": 0.737,
+ "starts_on_beat": 0.75,
+ "before": 0.263,
+ "of": "scene starts and cues"
+}
