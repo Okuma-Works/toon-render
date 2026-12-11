@@ -1,0 +1,12 @@
+{
+ "bed": "toon/managing-mischief.mp3",
+ "title": "Managing Mischief",
+ "offset": 0.4,
+ "mode": "under",
+ "beat": "free",
+ "bpm": 117.5,
+ "events": 10,
+ "on_beat": 0.4,
+ "before": 0.3,
+ "of": "the first word of each spoken line"
+}
