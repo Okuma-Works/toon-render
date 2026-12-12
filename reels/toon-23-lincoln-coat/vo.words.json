@@ -1,0 +1,979 @@
+{
+"duration": 57.48,
+"lines": [
+{
+"voice": "narrator",
+"text": "Two big-city lawyers judge Abraham Lincoln by his coat, and never open his brief.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Cincinnati, 1855. A patent fight over a reaping machine. Lincoln is the local lawyer from Illinois.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Harding and Stanton take one look at his rough, ill-fitting clothes, and snub him.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Harding sends Lincoln's written argument back, unopened and unread.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Lincoln stays. He sits in the courtroom and watches Stanton argue.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "His side wins. He has no part in it.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Years later, President Lincoln makes Edwin Stanton his Secretary of War.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Everyone read the coat. Nobody read the work.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "A first look decides it. So make your homepage look as good as your work.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "We work the same way. Before you pay a thing, we make the first version of your homepage.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Comment FIRST, and we'll make yours.",
+"beat": false
+}
+],
+"words": [
+{
+"w": "Two",
+"s": 0.0,
+"e": 0.24,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "big-city",
+"s": 0.4,
+"e": 0.88,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "lawyers",
+"s": 0.96,
+"e": 1.44,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "judge",
+"s": 1.52,
+"e": 1.76,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "Abraham",
+"s": 1.84,
+"e": 2.32,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "Lincoln",
+"s": 2.4,
+"e": 2.8,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "by",
+"s": 2.88,
+"e": 2.96,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 3.04,
+"e": 3.2,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "coat,",
+"s": 3.28,
+"e": 3.92,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 4.0,
+"e": 4.08,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "never",
+"s": 4.24,
+"e": 4.56,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "open",
+"s": 4.72,
+"e": 4.96,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 5.04,
+"e": 5.12,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "brief.",
+"s": 5.2,
+"e": 5.92,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "Cincinnati,",
+"s": 6.02,
+"e": 7.14,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "1855.",
+"s": 7.26,
+"e": 8.9,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "A",
+"s": 8.98,
+"e": 9.06,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "patent",
+"s": 9.14,
+"e": 9.46,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "fight",
+"s": 9.54,
+"e": 9.86,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "over",
+"s": 10.02,
+"e": 10.18,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 10.26,
+"e": 10.34,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "reaping",
+"s": 10.42,
+"e": 10.74,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "machine.",
+"s": 10.82,
+"e": 11.86,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Lincoln",
+"s": 11.94,
+"e": 12.42,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "is",
+"s": 12.5,
+"e": 12.58,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 12.66,
+"e": 12.74,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "local",
+"s": 12.82,
+"e": 13.14,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "lawyer",
+"s": 13.22,
+"e": 13.62,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "from",
+"s": 13.7,
+"e": 13.78,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Illinois.",
+"s": 13.86,
+"e": 14.82,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Harding",
+"s": 14.92,
+"e": 15.32,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 15.4,
+"e": 15.48,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "Stanton",
+"s": 15.56,
+"e": 16.04,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "take",
+"s": 16.12,
+"e": 16.44,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "one",
+"s": 16.52,
+"e": 16.76,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "look",
+"s": 16.84,
+"e": 17.0,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "at",
+"s": 17.08,
+"e": 17.16,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 17.32,
+"e": 17.48,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "rough,",
+"s": 17.56,
+"e": 18.0,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "ill-fitting",
+"s": 18.04,
+"e": 18.6,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "clothes,",
+"s": 18.72,
+"e": 19.48,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 19.56,
+"e": 19.64,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "snub",
+"s": 19.72,
+"e": 19.96,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "him.",
+"s": 20.04,
+"e": 20.68,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "Harding",
+"s": 20.78,
+"e": 21.26,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "sends",
+"s": 21.34,
+"e": 21.58,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "Lincoln's",
+"s": 21.66,
+"e": 22.14,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "written",
+"s": 22.3,
+"e": 22.46,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "argument",
+"s": 22.54,
+"e": 23.02,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "back,",
+"s": 23.1,
+"e": 23.7,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "unopened",
+"s": 23.74,
+"e": 24.46,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 24.54,
+"e": 24.7,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "unread.",
+"s": 24.78,
+"e": 25.74,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "Lincoln",
+"s": 25.84,
+"e": 26.32,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "stays.",
+"s": 26.48,
+"e": 27.52,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 27.64,
+"e": 27.76,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "sits",
+"s": 27.8,
+"e": 28.0,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "in",
+"s": 28.04,
+"e": 28.08,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 28.16,
+"e": 28.24,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "courtroom",
+"s": 28.32,
+"e": 28.88,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 28.96,
+"e": 29.12,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "watches",
+"s": 29.2,
+"e": 29.6,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "Stanton",
+"s": 29.68,
+"e": 30.16,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "argue.",
+"s": 30.24,
+"e": 31.12,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "His",
+"s": 31.22,
+"e": 31.46,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "side",
+"s": 31.66,
+"e": 31.86,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "wins.",
+"s": 31.94,
+"e": 32.82,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 32.9,
+"e": 32.98,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "has",
+"s": 33.06,
+"e": 33.3,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "no",
+"s": 33.38,
+"e": 33.62,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "part",
+"s": 33.7,
+"e": 33.94,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "in",
+"s": 34.02,
+"e": 34.1,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "it.",
+"s": 34.22,
+"e": 34.58,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "Years",
+"s": 34.68,
+"e": 35.0,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "later,",
+"s": 35.08,
+"e": 35.72,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "President",
+"s": 35.8,
+"e": 36.2,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "Lincoln",
+"s": 36.28,
+"e": 36.68,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "makes",
+"s": 36.76,
+"e": 37.08,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "Edwin",
+"s": 37.16,
+"e": 37.4,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "Stanton",
+"s": 37.56,
+"e": 38.12,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 38.24,
+"e": 38.36,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "Secretary",
+"s": 38.68,
+"e": 39.0,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 39.08,
+"e": 39.16,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "War.",
+"s": 39.24,
+"e": 39.8,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "Everyone",
+"s": 39.9,
+"e": 40.38,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "read",
+"s": 40.46,
+"e": 40.62,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 40.7,
+"e": 40.78,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "coat.",
+"s": 40.86,
+"e": 41.74,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "Nobody",
+"s": 41.82,
+"e": 42.3,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "read",
+"s": 42.38,
+"e": 42.46,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 42.54,
+"e": 42.62,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "work.",
+"s": 42.7,
+"e": 43.5,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "A",
+"s": 43.6,
+"e": 43.68,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "first",
+"s": 43.76,
+"e": 44.08,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "look",
+"s": 44.16,
+"e": 44.4,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "decides",
+"s": 44.48,
+"e": 44.96,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "it.",
+"s": 45.04,
+"e": 45.6,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "So",
+"s": 45.68,
+"e": 45.76,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 45.84,
+"e": 46.0,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "your",
+"s": 46.08,
+"e": 46.24,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "homepage",
+"s": 46.56,
+"e": 46.88,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "look",
+"s": 46.96,
+"e": 47.04,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "as",
+"s": 47.16,
+"e": 47.28,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "good",
+"s": 47.36,
+"e": 47.52,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "as",
+"s": 47.6,
+"e": 47.68,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "your",
+"s": 47.76,
+"e": 47.84,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "work.",
+"s": 47.92,
+"e": 48.56,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "We",
+"s": 48.66,
+"e": 48.9,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "work",
+"s": 49.02,
+"e": 49.14,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 49.22,
+"e": 49.38,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "same",
+"s": 49.46,
+"e": 49.7,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "way.",
+"s": 49.78,
+"e": 50.5,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "Before",
+"s": 50.66,
+"e": 50.82,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "you",
+"s": 50.9,
+"e": 50.98,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "pay",
+"s": 51.06,
+"e": 51.22,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 51.3,
+"e": 51.38,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "thing,",
+"s": 51.46,
+"e": 52.06,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "we",
+"s": 52.1,
+"e": 52.26,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 52.38,
+"e": 52.5,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 52.62,
+"e": 52.74,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "first",
+"s": 52.9,
+"e": 53.06,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "version",
+"s": 53.14,
+"e": 53.46,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 53.5,
+"e": 53.54,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "your",
+"s": 53.62,
+"e": 53.78,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "homepage.",
+"s": 54.3,
+"e": 54.9,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "Comment",
+"s": 55.0,
+"e": 55.32,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "FIRST,",
+"s": 55.48,
+"e": 56.12,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 56.2,
+"e": 56.28,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "we'll",
+"s": 56.36,
+"e": 56.52,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 56.6,
+"e": 56.76,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "yours.",
+"s": 56.84,
+"e": 57.56,
+"line": 10,
+"voice": "narrator"
+}
+]
+}

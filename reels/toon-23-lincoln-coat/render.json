@@ -1,0 +1,4 @@
+{"scene": "toon_23_lincoln_coat",
+ "sfx_cues": [{"t": 4.3, "sfx": "drop"},
+              {"t": 32.4, "sfx": "thud"},
+              {"line": 6, "word": "secretary", "sfx": "ding"}]}
