@@ -197,7 +197,8 @@ def cta_html(text):
     size = text.get("subSize")                       # optional: bigger sub lines (px); the second line moves down with it
     st = lambda i: f' style="font-size:{int(size)}px;top:{1086 + i * (int(size) + 14)}px"' if size else ""
     subs = "".join(f'\n    <div class="cta-sub" id="cta-sub{i + 1}"{st(i)}>{html.escape(s)}</div>' for i, s in enumerate(sub[:2]))
-    return (f'<div id="cta-head">{letters}</div>\n    <div id="cta-kw-wrap"><div id="cta-kw" data-layout-allow-overflow>{html.escape(text.get("keyword", "FIRST"))}'
+    send = f'<div class="cta-sub" id="cta-send" style="top:470px;color:#F1EFEA;font-size:54px;padding:0 110px;box-sizing:border-box;width:1080px;line-height:1.1">{html.escape(text["send"]).replace(chr(10), "<br>")}</div>' if text.get("send") else ""   # optional line above the comment ask
+    return (send + f'<div id="cta-head">{letters}</div>\n    <div id="cta-kw-wrap"><div id="cta-kw" data-layout-allow-overflow>{html.escape(text.get("keyword", "FIRST"))}'
             f'<div id="cta-sweep"></div></div></div>{subs}')
 
 
