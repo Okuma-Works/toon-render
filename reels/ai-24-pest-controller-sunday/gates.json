@@ -1,0 +1,52 @@
+{
+ "loudness": {
+  "ok": true,
+  "before_lufs": -19.96,
+  "before_tp": -2.55,
+  "after_lufs": -14.22,
+  "after_tp": -0.91
+ },
+ "pace": {
+  "ok": false,
+  "cuts": 0,
+  "cues": 14,
+  "duration": 36.3,
+  "gaps": [
+   [
+    0.0,
+    8.38
+   ],
+   [
+    10.68,
+    19.82
+   ]
+  ],
+  "longest_still": 4.93,
+  "still_at": 31.33
+ },
+ "voice": {
+  "ok": true,
+  "words": 79,
+  "seconds": 33.0,
+  "talking": 28.37,
+  "wps": 2.78,
+  "onsets_per_s": 4.65,
+  "longest_pause": 0.49,
+  "pauses_over_0.4": 4
+ },
+ "beat": {
+  "ok": null,
+  "bed": "ai/and-just-like-that.mp3",
+  "title": "And Just Like That",
+  "offset": 0.46,
+  "mode": "under",
+  "beat": "free",
+  "bpm": 123.0,
+  "events": 13,
+  "on_beat": 0.615,
+  "on_half": 0.769,
+  "starts_on_beat": 0.667,
+  "before": 0.538,
+  "of": "scene starts and cues"
+ }
+}

@@ -1,0 +1,18 @@
+{
+  "format": "ai",
+  "accent": ["voicemail", "monday", "assistant", "sunday", "questions", "two days", "first", "nothing"],
+  "hold": 3.3,
+  "scenes": [
+    {"type": "call", "start": {"line": 0},
+     "cues": {"tap": {"line": 2, "word": "talk", "offset": 0.06}, "pick": {"line": 2, "word": "assistant"},
+              "readback": {"line": 3, "word": "reads"}},
+     "text": {"site": ["Voicemail full.", "Wasps loose."], "calling": "Calling",
+              "notesTitle": "You told us", "notes": ["Your business", "Your customers", "Your budget"]}},
+    {"type": "clock", "start": {"line": 4},
+     "cues": {"h48": {"line": 4, "word": "days"}, "work": {"line": 4, "word": "first"}, "biz": {"line": 4, "word": "business"}}},
+    {"type": "zero", "start": {"line": 5},
+     "cues": {"nothing": {"line": 5, "word": "nothing"}, "until": {"line": 5, "word": "until"}, "seen": {"line": 5, "word": "seen"}}},
+    {"type": "cta", "start": {"line": 6}, "cues": {"hit": {"line": 6, "word": "first"}},
+     "text": {"keyword": "FIRST", "head": "Comment", "sub": ["We'll make the first version", "of your homepage. Free, in 48 hours."]}}
+  ]
+}
