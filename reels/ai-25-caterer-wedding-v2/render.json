@@ -1,0 +1,227 @@
+{
+ "format": "ai",
+ "accent": [
+  "marketing",
+  "wedding",
+  "seven",
+  "assistant",
+  "plan",
+  "forty-eight",
+  "first",
+  "nothing"
+ ],
+ "hold": 3.3,
+ "scenes": [
+  {
+   "type": "night",
+   "start": {
+    "line": 0
+   },
+   "cues": {
+    "ping": {
+     "line": 0
+    },
+    "question": {
+     "line": 0
+    },
+    "tomorrow": {
+     "line": 2,
+     "word": "wrote",
+     "sfx": "none"
+    }
+   },
+   "text": {
+    "time1": "21:40",
+    "time2": "07:10",
+    "question": [
+     "Can you cater",
+     "ours Saturday?"
+    ],
+    "reply": [
+     "Sorry, just saw this!"
+    ],
+    "phone": [
+     "1 new",
+     "message"
+    ],
+    "seen": "Seen 07:10",
+    "hook": [
+     "He slept.",
+     "The wedding",
+     "went elsewhere."
+    ]
+   }
+  },
+  {
+   "type": "night",
+   "start": {
+    "line": 1
+   },
+   "cues": {
+    "ping": {
+     "line": 0,
+     "sfx": "none"
+    },
+    "question": {
+     "line": 0,
+     "sfx": "none"
+    },
+    "tomorrow": {
+     "line": 2,
+     "word": "wrote",
+     "sfx": "none"
+    }
+   },
+   "text": {
+    "time1": "21:40",
+    "time2": "07:10",
+    "question": [
+     "Can you cater",
+     "ours Saturday?"
+    ],
+    "reply": [
+     "Sorry, just saw this!"
+    ],
+    "phone": [
+     "1 new",
+     "message"
+    ],
+    "seen": "Seen 07:10",
+    "cam": {
+     "x": 760,
+     "y": 1050,
+     "s": 1.7
+    }
+   }
+  },
+  {
+   "type": "night",
+   "start": {
+    "line": 2
+   },
+   "cues": {
+    "ping": {
+     "line": 0,
+     "sfx": "none"
+    },
+    "question": {
+     "line": 0,
+     "sfx": "none"
+    },
+    "tomorrow": {
+     "line": 2,
+     "word": "wrote"
+    },
+    "reply": {
+     "line": 2,
+     "word": "seven"
+    }
+   },
+   "text": {
+    "time1": "21:40",
+    "time2": "07:10",
+    "question": [
+     "Can you cater",
+     "ours Saturday?"
+    ],
+    "reply": [
+     "Sorry, just saw this!"
+    ],
+    "phone": [
+     "1 new",
+     "message"
+    ],
+    "seen": "Seen 07:10"
+   }
+  },
+  {
+   "type": "call",
+   "start": {
+    "line": 4
+   },
+   "cues": {
+    "tap": {
+     "line": 4,
+     "word": "now",
+     "offset": 0.06
+    },
+    "pick": {
+     "line": 4,
+     "word": "assistant"
+    },
+    "readback": {
+     "line": 5,
+     "word": "says"
+    }
+   }
+  },
+  {
+   "type": "clock",
+   "start": {
+    "line": 6
+   },
+   "cues": {
+    "plan": {
+     "line": 6,
+     "word": "plan"
+    },
+    "h48": {
+     "line": 7,
+     "word": "forty"
+    },
+    "work": {
+     "line": 7,
+     "word": "first"
+    },
+    "biz": {
+     "line": 7,
+     "word": "hours"
+    }
+   }
+  },
+  {
+   "type": "zero",
+   "start": {
+    "line": 8
+   },
+   "cues": {
+    "nothing": {
+     "line": 8,
+     "word": "nothing"
+    },
+    "until": {
+     "line": 8,
+     "word": "until"
+    },
+    "seen": {
+     "line": 8,
+     "word": "seen"
+    }
+   }
+  },
+  {
+   "type": "cta",
+   "start": {
+    "line": 9
+   },
+   "cues": {
+    "hit": {
+     "line": 9,
+     "word": "first"
+    }
+   },
+   "text": {
+    "keyword": "FIRST",
+    "head": "Comment",
+    "sub": [
+     "We'll make the first version",
+     "of your homepage. Free, in 48 hours."
+    ]
+   }
+  }
+ ],
+ "caption": {
+  "size": 80,
+  "muted": false
+ }
+}

@@ -40,6 +40,7 @@ music/mix.py would pick for its id, or "bed": "ai/<file>.mp3" (a file in music/l
   on screen moves. The choice goes to hf/music.json, which mix.py follows.
 - "beat": "grid": a scene start within 0.12 s of a beat moves onto it, and a cue within 0.12 s of a beat or the
   half-beat between two moves onto that (never to before its own scene starts). The captions stay on the spoken words.
+- "caption": {"size": 80, "muted": false} makes the captions bigger and drops the dimmed not-yet-spoken words (default 66, dimmed).
 - "transition": "iris" | "pixel-dissolve" | "diamond-wipe" | "blinds" lays a pixel-art screen transition over every
   cut but the one into the comment card (kit/overlays/wipe.html, pixelfx): closed exactly on the cut, 0.9 s in all.
   Leave it out for hard cuts, which is what every reel had before.
@@ -142,7 +143,7 @@ def caption_groups(words):
     return merged
 
 
-def captions_html(words, accent, until, top=CAPTION_TOP, stops=()):
+def captions_html(words, accent, until, top=CAPTION_TOP, stops=(), size=66, muted=True):
     """stops: times where a scene that draws its own words begins; a caption never hangs over into one."""
     words = [w for w in words if w["s"] < until]
     gs = caption_groups(words)
@@ -174,8 +175,8 @@ def captions_html(words, accent, until, top=CAPTION_TOP, stops=()):
     @font-face {{ font-family: "Host Grotesk"; src: url("assets/fonts/host-grotesk.woff2") format("woff2"); font-weight: 400 700; }}
     #root {{ position: absolute; inset: 0; pointer-events: none; }}
     .grp {{ position: absolute; left: 60px; width: 960px; top: {top}px; text-align: center; overflow: visible; visibility: hidden; }}
-    .inner {{ font-family: "Host Grotesk", sans-serif; font-weight: 500; font-size: 66px; line-height: 1.12; letter-spacing: -0.04em; color: #F1EFEA; }}
-    .w {{ opacity: 0.38; }}
+    .inner {{ font-family: "Host Grotesk", sans-serif; font-weight: 500; font-size: {size}px; line-height: 1.12; letter-spacing: -0.04em; color: #F1EFEA; }}
+    .w {{ opacity: {0.38 if muted else 1}; }}
     .w.acc {{ color: #7C90FF; }}
   </style>
   <div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
@@ -376,7 +377,8 @@ def main():
                          f'data-width="1080" data-height="1920" style="z-index:4"></div>')
     until = cta_start if cta_start is not None else total
     spoken = [w for w in W.words if not any(a <= w["s"] < b for a, b in typed)] if spec.get("captions", True) else []
-    cap, n = captions_html(spoken, {a.lower() for a in spec.get("accent", [])}, until, stops=[a for a, _ in typed])
+    cap, n = captions_html(spoken, {a.lower() for a in spec.get("accent", [])}, until, stops=[a for a, _ in typed],
+                         **{k: v for k, v in (("size", spec.get("caption", {}).get("size")), ("muted", spec.get("caption", {}).get("muted"))) if v is not None})
     (out / "compositions" / "captions.html").write_text(cap, encoding="utf-8")
     hosts.append(f'      <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" class="clip"\n'
                  f'        data-start="0" data-duration="{until}" data-track-index="2" data-track-kind="captions" data-width="1080" '

@@ -1,6 +1,8 @@
 <template>
   <!-- night: a customer's question arrives late (cue question; the phone starts buzzing at cue ping) while the owner sleeps at the desk; next morning
        (cue tomorrow) the clock flips, he wakes groggy and answers, far too late.
+       Optional (a redo's picture notes; a scene without them draws as before): text.hook [lines] = the hook, big in the top third from frame 0,
+       with the bubble at full size from frame 0 and the clock small beside it; text.cam {x, y, s} = a camera close on that point.
        text: time1 "23:00", time2 "09:14", question [lines], reply [lines], phone [lines], seen "Seen 09:14" -->
   <style>
     @font-face { font-family: "Host Grotesk"; src: url("assets/fonts/host-grotesk.woff2") format("woff2"); font-weight: 400 700; }
@@ -39,8 +41,10 @@
         }
         return o;
       }
+      const H = T.hook, CAM = T.cam;
       function draw(t) {
-        const o = [clock(t)];
+        const o = [H ? `<g transform="translate(745 505) scale(0.42)">` + clock(t) + `</g>` : clock(t)];
+        if (H) H.forEach((ln, i) => o.push(I.text(540, 250 + i * 112, ln, 104, I.INK, "middle")));
         o.push(owner(t));
         // z's rise from him while he sleeps (his breath, not decoration)
         if (t < TM) for (let j = 0; j < 3; j++) {
@@ -53,9 +57,9 @@
         const bx = on ? 6 * Math.sin(t * 22 * 6.283) : 0;
         o.push(`<g transform="translate(${(880 + bx).toFixed(1)} 1050) scale(0.55)">` + I.phone(t, 0, 0, on ? 2 * Math.sin(t * 19 * 6.283) : 0, on ? 1 : 0, T.phone || ["1 new", "message"]) + `</g>`);
         // the question
-        if (t > Q - 0.05) {
-          const s = I.spring(t - Q + 0.05, 1.5, 6);
-          o.push(`<g transform="translate(80 ${(440 + (1 - s) * 60).toFixed(1)}) scale(${Math.min(1, 0.6 + 0.4 * s).toFixed(3)})">` + I.bubble(t, T.question || ["Hi! Are you free", "next week?"], false, 3, 640) + `</g>`);
+        if (t > Q - 0.05 && !(CAM && CAM.s > 1.3)) {
+          const s = H ? 1 : I.spring(t - Q + 0.05, 1.5, 6);
+          o.push(`<g transform="translate(80 ${((H ? 540 : 440) + (1 - s) * 60).toFixed(1)}) scale(${Math.min(1, 0.6 + 0.4 * s).toFixed(3)})">` + I.bubble(t, T.question || ["Hi! Are you free", "next week?"], false, 3, 640) + `</g>`);
         }
         // the answer, next morning
         if (t > REPLY - 0.05) {
@@ -64,6 +68,7 @@
           if (T.seen) o.push(`<g opacity="${I.prog(t, REPLY + 0.3, 0.2).toFixed(3)}">` + I.text(1000, 600 + 34 + lines.length * 52 + 70, T.seen, 34, I.STEEL, "end") + `</g>`);
         }
         o.push(I.grain(t, "__ID__-grain"));
+        if (CAM) { const k = CAM.s * (1 + 0.05 * t / DUR); o.unshift(`<g transform="translate(540 960) scale(${k.toFixed(4)}) translate(${-CAM.x} ${-CAM.y})">`); o.push(`</g>`); }
         svg.innerHTML = o.join("");
       }
       I.scene("__ID__", DUR, draw);
