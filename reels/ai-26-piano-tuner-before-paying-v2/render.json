@@ -1,0 +1,428 @@
+{
+ "format": "ai",
+ "accent": [
+  "homepage",
+  "unread",
+  "talk",
+  "listened",
+  "plan",
+  "twenty-four",
+  "forty-eight",
+  "nothing"
+ ],
+ "hold": 3.3,
+ "scenes": [
+  {
+   "type": "night",
+   "start": {
+    "line": 0
+   },
+   "cues": {
+    "ping": {
+     "line": 0
+    },
+    "question": {
+     "line": 0
+    },
+    "tomorrow": {
+     "line": 1,
+     "word": "eleven",
+     "sfx": "none"
+    },
+    "reply": {
+     "line": 1,
+     "end": true,
+     "sfx": "none"
+    }
+   },
+   "text": {
+    "time1": "05:20",
+    "time2": "11:05",
+    "question": [
+     "Piano tuned",
+     "by Friday?"
+    ],
+    "reply": [
+     "Sorry, just saw this!"
+    ],
+    "phone": [
+     "1 new",
+     "message"
+    ],
+    "seen": "Seen 11:05",
+    "bubbleScale": 1.3,
+    "hook": [
+     "Saw his homepage.",
+     "Paid nothing yet."
+    ],
+    "cam": {
+     "x": 540,
+     "y": 900,
+     "s": 1.12
+    }
+   }
+  },
+  {
+   "type": "night",
+   "start": {
+    "line": 0,
+    "word": "saw",
+    "offset": 0.38
+   },
+   "cues": {
+    "ping": {
+     "line": 0,
+     "sfx": "none"
+    },
+    "question": {
+     "line": 0,
+     "sfx": "none"
+    },
+    "tomorrow": {
+     "line": 1,
+     "word": "eleven",
+     "sfx": "none"
+    },
+    "reply": {
+     "line": 1,
+     "end": true,
+     "sfx": "none"
+    }
+   },
+   "text": {
+    "time1": "05:20",
+    "time2": "11:05",
+    "question": [
+     "Piano tuned",
+     "by Friday?"
+    ],
+    "reply": [
+     "Sorry, just saw this!"
+    ],
+    "phone": [
+     "1 new",
+     "message"
+    ],
+    "seen": "Seen 11:05",
+    "bubbleScale": 1.3,
+    "cam": {
+     "x": 880,
+     "y": 1050,
+     "s": 1.9
+    }
+   }
+  },
+  {
+   "type": "night",
+   "start": {
+    "line": 0,
+    "word": "paying",
+    "offset": 0.12
+   },
+   "cues": {
+    "ping": {
+     "line": 0,
+     "sfx": "none"
+    },
+    "question": {
+     "line": 0,
+     "sfx": "none"
+    },
+    "tomorrow": {
+     "line": 1,
+     "word": "eleven",
+     "sfx": "none"
+    },
+    "reply": {
+     "line": 1,
+     "end": true,
+     "sfx": "none"
+    }
+   },
+   "text": {
+    "time1": "05:20",
+    "time2": "11:05",
+    "question": [
+     "Piano tuned",
+     "by Friday?"
+    ],
+    "reply": [
+     "Sorry, just saw this!"
+    ],
+    "phone": [
+     "1 new",
+     "message"
+    ],
+    "seen": "Seen 11:05",
+    "bubbleScale": 1.3,
+    "cam": {
+     "x": 290,
+     "y": 275,
+     "s": 2.2
+    }
+   }
+  },
+  {
+   "type": "night",
+   "start": {
+    "line": 1
+   },
+   "cues": {
+    "ping": {
+     "line": 0,
+     "sfx": "none"
+    },
+    "question": {
+     "line": 0,
+     "sfx": "none"
+    },
+    "tomorrow": {
+     "line": 1,
+     "word": "eleven",
+     "sfx": "none"
+    },
+    "reply": {
+     "line": 1,
+     "end": true,
+     "sfx": "none"
+    }
+   },
+   "text": {
+    "time1": "05:20",
+    "time2": "11:05",
+    "question": [
+     "Piano tuned",
+     "by Friday?"
+    ],
+    "reply": [
+     "Sorry, just saw this!"
+    ],
+    "phone": [
+     "1 new",
+     "message"
+    ],
+    "seen": "Seen 11:05",
+    "bubbleScale": 1.3
+   }
+  },
+  {
+   "type": "night",
+   "start": {
+    "line": 1,
+    "word": "message"
+   },
+   "cues": {
+    "ping": {
+     "line": 0,
+     "sfx": "none"
+    },
+    "question": {
+     "line": 0,
+     "sfx": "none"
+    },
+    "tomorrow": {
+     "line": 1,
+     "word": "eleven",
+     "sfx": "none"
+    },
+    "reply": {
+     "line": 1,
+     "end": true,
+     "sfx": "none"
+    }
+   },
+   "text": {
+    "time1": "05:20",
+    "time2": "11:05",
+    "question": [
+     "Piano tuned",
+     "by Friday?"
+    ],
+    "reply": [
+     "Sorry, just saw this!"
+    ],
+    "phone": [
+     "1 new",
+     "message"
+    ],
+    "seen": "Seen 11:05",
+    "bubbleScale": 1.3,
+    "cam": {
+     "x": 420,
+     "y": 560,
+     "s": 1.25
+    }
+   }
+  },
+  {
+   "type": "night",
+   "start": {
+    "line": 1,
+    "word": "till"
+   },
+   "cues": {
+    "ping": {
+     "line": 0,
+     "sfx": "none"
+    },
+    "question": {
+     "line": 0,
+     "sfx": "none"
+    },
+    "tomorrow": {
+     "line": 1,
+     "word": "eleven",
+     "sfx": "none"
+    },
+    "reply": {
+     "line": 1,
+     "end": true,
+     "sfx": "none"
+    }
+   },
+   "text": {
+    "time1": "05:20",
+    "time2": "11:05",
+    "question": [
+     "Piano tuned",
+     "by Friday?"
+    ],
+    "reply": [
+     "Sorry, just saw this!"
+    ],
+    "phone": [
+     "1 new",
+     "message"
+    ],
+    "seen": "Seen 11:05",
+    "bubbleScale": 1.3
+   }
+  },
+  {
+   "type": "call",
+   "start": {
+    "line": 2
+   },
+   "cues": {
+    "tap": {
+     "line": 2,
+     "word": "talk",
+     "offset": 0.06
+    },
+    "pick": {
+     "line": 2,
+     "word": "assistant"
+    },
+    "readback": {
+     "line": 3,
+     "word": "repeated"
+    }
+   },
+   "text": {
+    "calling": "Hour 0",
+    "notesTitle": "It heard",
+    "notes": [
+     "The tuning trade",
+     "His clients"
+    ],
+    "shots": [
+     {
+      "at": 1.9,
+      "x": 470,
+      "y": 930,
+      "s": 1.35
+     },
+     {
+      "at": 4.9,
+      "x": 640,
+      "y": 820,
+      "s": 1.2
+     },
+     {
+      "at": 7.9,
+      "x": 540,
+      "y": 960,
+      "s": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "clock",
+   "start": {
+    "line": 4
+   },
+   "cues": {
+    "plan": {
+     "line": 4,
+     "word": "plan"
+    },
+    "h24": {
+     "line": 5,
+     "word": "twenty-four"
+    },
+    "frames": {
+     "line": 5,
+     "word": "screen"
+    },
+    "h48": {
+     "line": 5,
+     "word": "forty-eight"
+    },
+    "work": {
+     "line": 5,
+     "word": "first"
+    },
+    "biz": {
+     "line": 6,
+     "word": "paid"
+    }
+   }
+  },
+  {
+   "type": "zero",
+   "start": {
+    "line": 7
+   },
+   "cues": {
+    "nothing": {
+     "line": 7,
+     "word": "nothing"
+    },
+    "until": {
+     "line": 7,
+     "word": "until"
+    },
+    "seen": {
+     "line": 7,
+     "word": "seen"
+    }
+   }
+  },
+  {
+   "type": "cta",
+   "start": {
+    "line": 8
+   },
+   "cues": {
+    "hit": {
+     "line": 8,
+     "word": "FIRST"
+    }
+   },
+   "text": {
+    "keyword": "FIRST",
+    "head": "Comment",
+    "sub": [
+     "We'll make the first version",
+     "of your homepage. Free, in 48 hours."
+    ],
+    "send": "Send this to a tradesman\nwho answers messages at night"
+   }
+  }
+ ],
+ "caption": {
+  "size": 92,
+  "muted": false
+ }
+}

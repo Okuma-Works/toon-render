@@ -1,6 +1,6 @@
 <template>
   <!-- the call: the site on a phone, a finger taps the button (cue tap), the call screen rings, the AI assistant picks
-       up (cue pick). prev "pile": pulls back from the zoomed card; next "clock": the avatar ring becomes the dial. -->
+       up (cue pick). optional text.shots [{at,x,y,s}] = hard-cut camera shots (scene seconds). prev "pile": pulls back from the zoomed card; next "clock": the avatar ring becomes the dial. -->
   <style>
     @font-face { font-family: "Host Grotesk"; src: url("assets/fonts/host-grotesk.woff2") format("woff2"); font-weight: 400 700; }
     #root { position: absolute; inset: 0; background: #0B0C0F; overflow: hidden; }
@@ -159,6 +159,10 @@
           o.push(`<path d="${I.smooth(I.jitter(I.ellipse(x, y, r, r, 24), k + 9, 1.6), true)}" fill="none" stroke="#F1EFEA" stroke-width="${7 + 3 * u}"/>`);
         }
         o.push(I.grain(t, "__ID__-grain"));
+        // optional T.shots [{at, x, y, s}]: hard-cut camera, each shot holds from `at` (scene seconds) until the next
+        let cam = null;
+        for (const sh of T.shots || []) if (t >= sh.at) cam = sh;
+        if (cam) { o.unshift(`<g transform="translate(540 960) scale(${cam.s}) translate(${-cam.x} ${-cam.y})">`); o.push(`</g>`); }
         svg.innerHTML = o.join("");
       }
       I.scene("__ID__", DUR, draw);
