@@ -1,0 +1,977 @@
+{
+"duration": 56.18,
+"lines": [
+{
+"voice": "narrator",
+"text": "What do you serve when the snails never arrive?",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "New Orleans, 1899. The snails from France aren't coming, and the dining room is full.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Chef Jules Alciatore cooks at his father's restaurant, Antoine's.",
+"beat": true
+},
+{
+"voice": "waiter",
+"text": "Chef, they keep asking for snails.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "He could say sorry. He looks for an answer instead.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Oysters. The Gulf is full of them.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "He takes the snails' garlic butter, turns it bright green, and bakes the oysters under it.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Now it needs a name. He picks the richest man in America: Rockefeller.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Oysters Rockefeller. Over a century on, Antoine's still keeps the recipe secret.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "He didn't say no. He gave them an answer.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "We work the same way. Before you pay a thing, we make the first version of your homepage.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Comment FIRST, and we'll make yours.",
+"beat": false
+}
+],
+"words": [
+{
+"w": "What",
+"s": 0.0,
+"e": 0.24,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "do",
+"s": 0.28,
+"e": 0.32,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "you",
+"s": 0.4,
+"e": 0.48,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "serve",
+"s": 0.64,
+"e": 1.04,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "when",
+"s": 1.12,
+"e": 1.2,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 1.28,
+"e": 1.36,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "snails",
+"s": 1.44,
+"e": 1.92,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "never",
+"s": 2.16,
+"e": 2.4,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "arrive?",
+"s": 2.48,
+"e": 3.36,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "New",
+"s": 3.54,
+"e": 3.7,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Orleans,",
+"s": 3.78,
+"e": 4.74,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "1899.",
+"s": 4.82,
+"e": 6.58,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "The",
+"s": 6.66,
+"e": 6.74,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "snails",
+"s": 6.82,
+"e": 7.22,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "from",
+"s": 7.34,
+"e": 7.46,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "France",
+"s": 7.54,
+"e": 7.94,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "aren't",
+"s": 8.02,
+"e": 8.26,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "coming,",
+"s": 8.34,
+"e": 9.1,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 9.14,
+"e": 9.22,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 9.3,
+"e": 9.38,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "dining",
+"s": 9.46,
+"e": 9.78,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "room",
+"s": 9.86,
+"e": 10.02,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "is",
+"s": 10.14,
+"e": 10.26,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "full.",
+"s": 10.34,
+"e": 11.14,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Chef",
+"s": 11.24,
+"e": 11.56,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "Jules",
+"s": 11.72,
+"e": 12.04,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "Alciatore",
+"s": 12.12,
+"e": 12.92,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "cooks",
+"s": 13.0,
+"e": 13.24,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "at",
+"s": 13.28,
+"e": 13.32,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 13.4,
+"e": 13.56,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "father's",
+"s": 13.64,
+"e": 14.04,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "restaurant,",
+"s": 14.32,
+"e": 14.84,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "Antoine's.",
+"s": 14.92,
+"e": 15.88,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "Chef,",
+"s": 16.12,
+"e": 16.84,
+"line": 3,
+"voice": "waiter"
+},
+{
+"w": "they",
+"s": 16.92,
+"e": 17.08,
+"line": 3,
+"voice": "waiter"
+},
+{
+"w": "keep",
+"s": 17.16,
+"e": 17.32,
+"line": 3,
+"voice": "waiter"
+},
+{
+"w": "asking",
+"s": 17.4,
+"e": 17.72,
+"line": 3,
+"voice": "waiter"
+},
+{
+"w": "for",
+"s": 17.76,
+"e": 17.8,
+"line": 3,
+"voice": "waiter"
+},
+{
+"w": "snails.",
+"s": 17.96,
+"e": 18.84,
+"line": 3,
+"voice": "waiter"
+},
+{
+"w": "He",
+"s": 19.08,
+"e": 19.24,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "could",
+"s": 19.36,
+"e": 19.48,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "say",
+"s": 19.56,
+"e": 19.64,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "sorry.",
+"s": 19.8,
+"e": 20.36,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 20.84,
+"e": 21.0,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "looks",
+"s": 21.08,
+"e": 21.24,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "for",
+"s": 21.32,
+"e": 21.4,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "an",
+"s": 21.48,
+"e": 21.56,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "answer",
+"s": 21.64,
+"e": 22.04,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "instead.",
+"s": 22.36,
+"e": 23.0,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "Oysters.",
+"s": 23.1,
+"e": 24.22,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "The",
+"s": 24.3,
+"e": 24.38,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "Gulf",
+"s": 24.46,
+"e": 24.78,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "is",
+"s": 24.86,
+"e": 25.1,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "full",
+"s": 25.18,
+"e": 25.34,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 25.42,
+"e": 25.5,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "them.",
+"s": 25.58,
+"e": 26.14,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 26.24,
+"e": 26.32,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "takes",
+"s": 26.4,
+"e": 26.72,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 26.8,
+"e": 26.88,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "snails'",
+"s": 26.96,
+"e": 27.36,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "garlic",
+"s": 27.48,
+"e": 27.76,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "butter,",
+"s": 27.84,
+"e": 28.48,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "turns",
+"s": 28.6,
+"e": 28.76,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "it",
+"s": 28.8,
+"e": 28.96,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "bright",
+"s": 29.04,
+"e": 29.36,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "green,",
+"s": 29.44,
+"e": 30.16,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 30.24,
+"e": 30.32,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "bakes",
+"s": 30.4,
+"e": 30.72,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 30.8,
+"e": 30.88,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "oysters",
+"s": 30.92,
+"e": 31.36,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "under",
+"s": 31.44,
+"e": 31.68,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "it.",
+"s": 31.76,
+"e": 32.16,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "Now",
+"s": 32.26,
+"e": 32.5,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "it",
+"s": 32.58,
+"e": 32.66,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "needs",
+"s": 32.74,
+"e": 32.9,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 32.98,
+"e": 33.06,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "name.",
+"s": 33.14,
+"e": 33.94,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 34.02,
+"e": 34.1,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "picks",
+"s": 34.18,
+"e": 34.42,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 34.5,
+"e": 34.66,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "richest",
+"s": 34.74,
+"e": 35.14,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "man",
+"s": 35.22,
+"e": 35.46,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "in",
+"s": 35.54,
+"e": 35.62,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "America:",
+"s": 36.14,
+"e": 36.7,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "Rockefeller.",
+"s": 36.74,
+"e": 37.78,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "Oysters",
+"s": 37.88,
+"e": 38.44,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "Rockefeller.",
+"s": 38.6,
+"e": 39.8,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "Over",
+"s": 39.88,
+"e": 40.12,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 40.2,
+"e": 40.28,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "century",
+"s": 40.36,
+"e": 40.84,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "on,",
+"s": 40.92,
+"e": 41.44,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "Antoine's",
+"s": 41.48,
+"e": 42.04,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "still",
+"s": 42.12,
+"e": 42.44,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "keeps",
+"s": 42.52,
+"e": 42.76,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 42.84,
+"e": 42.92,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "recipe",
+"s": 43.16,
+"e": 43.4,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "secret.",
+"s": 43.48,
+"e": 44.36,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 44.46,
+"e": 44.62,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "didn't",
+"s": 44.7,
+"e": 44.86,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "say",
+"s": 44.94,
+"e": 45.18,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "no.",
+"s": 45.26,
+"e": 46.02,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 46.06,
+"e": 46.22,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "gave",
+"s": 46.26,
+"e": 46.38,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "them",
+"s": 46.46,
+"e": 46.54,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "an",
+"s": 46.58,
+"e": 46.62,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "answer.",
+"s": 46.7,
+"e": 47.58,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "We",
+"s": 47.68,
+"e": 47.84,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "work",
+"s": 47.92,
+"e": 48.16,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 48.24,
+"e": 48.32,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "same",
+"s": 48.4,
+"e": 48.64,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "way.",
+"s": 48.72,
+"e": 49.36,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "Before",
+"s": 49.52,
+"e": 49.68,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "you",
+"s": 49.76,
+"e": 49.84,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "pay",
+"s": 49.92,
+"e": 50.0,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 50.08,
+"e": 50.24,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "thing,",
+"s": 50.56,
+"e": 50.92,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "we",
+"s": 50.96,
+"e": 51.04,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 51.12,
+"e": 51.28,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 51.36,
+"e": 51.52,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "first",
+"s": 51.68,
+"e": 51.84,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "version",
+"s": 51.92,
+"e": 52.24,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 52.28,
+"e": 52.32,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "your",
+"s": 52.4,
+"e": 52.48,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "homepage.",
+"s": 52.56,
+"e": 53.6,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "Comment",
+"s": 53.7,
+"e": 54.02,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "FIRST,",
+"s": 54.18,
+"e": 54.82,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 54.9,
+"e": 54.98,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "we'll",
+"s": 55.06,
+"e": 55.22,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 55.3,
+"e": 55.46,
+"line": 11,
+"voice": "narrator"
+},
+{
+"w": "yours.",
+"s": 55.54,
+"e": 56.26,
+"line": 11,
+"voice": "narrator"
+}
+]
+}

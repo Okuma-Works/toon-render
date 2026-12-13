@@ -1,0 +1,5 @@
+{"scene": "toon_24_antoines",
+ "sfx_cues": [{"t": 6.4, "sfx": "drop"},
+              {"line": 6, "word": "green", "sfx": "pop"},
+              {"line": 7, "word": "Rockefeller", "sfx": "ding"},
+              {"t": 42.8, "sfx": "thud"}]}
