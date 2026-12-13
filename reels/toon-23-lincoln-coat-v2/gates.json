@@ -1,0 +1,41 @@
+{
+ "loudness": {
+  "ok": true,
+  "before_lufs": -22.41,
+  "before_tp": -6.39,
+  "after_lufs": -14.07,
+  "after_tp": -0.63
+ },
+ "pace": {
+  "ok": true,
+  "cuts": 24,
+  "cues": 0,
+  "duration": 59.1,
+  "gaps": [],
+  "longest_still": 2.97,
+  "still_at": 56.1
+ },
+ "voice": {
+  "ok": true,
+  "words": 131,
+  "seconds": 57.48,
+  "talking": 50.32,
+  "wps": 2.6,
+  "onsets_per_s": 4.49,
+  "longest_pause": 0.6,
+  "pauses_over_0.4": 6
+ },
+ "beat": {
+  "ok": null,
+  "bed": "toon/vintage-party.mp3",
+  "title": "Vintage Party",
+  "offset": 0.04,
+  "mode": "under",
+  "beat": "free",
+  "bpm": 152.0,
+  "events": 10,
+  "on_beat": 0.5,
+  "before": 0.4,
+  "of": "the first word of each spoken line"
+ }
+}

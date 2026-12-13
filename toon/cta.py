@@ -89,7 +89,8 @@ def bubble(size=120) -> Image.Image:
 
 class CTACard:
     def __init__(self, keyword="FIRST", head="Comment", sub=("We'll make the first version", "of your homepage. Free, in 48 hours."),
-                 hit=1.1, length=4.6):
+                 hit=1.1, length=4.6, lead=()):
+        self.lead = tuple(lead)
         self.kw, self.head, self.sub, self.hit, self.len = keyword, head, sub, hit, length
         self.kw_img = keyword_plate(keyword)
         self.bub = bubble()
@@ -126,6 +127,15 @@ class CTACard:
                 y += 0
                 pi = pi.rotate(-3 * math.exp(-max(0, t - t0 - 0.3) * 4) * math.sin(t * 9), resample=Image.BICUBIC)
             layer.alpha_composite(pi, (int(ox), int(y)))
+        # optional lead lines above the headline (a send-to-a-person ask), fading up under the plates
+        tl = t - 0.7
+        if self.lead and tl > 0:
+            al = int(255 * ease(tl / 0.4))
+            y = 765 + (1 - ease(tl / 0.4)) * 24
+            for line in self.lead:
+                lw = brand.tracked_width(line, self.sfont)
+                brand.tracked_text(ImageDraw.Draw(layer), ((W - lw) / 2, y), line, self.sfont, brand.OFFWHITE + (al,))
+                y += 60
         # headline: "Comment", letters staggered up
         hy = 900
         x = (W - brand.tracked_width(self.head, self.hfont)) / 2

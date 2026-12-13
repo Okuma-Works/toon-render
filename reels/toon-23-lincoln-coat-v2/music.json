@@ -1,0 +1,12 @@
+{
+ "bed": "toon/vintage-party.mp3",
+ "title": "Vintage Party",
+ "offset": 0.04,
+ "mode": "under",
+ "beat": "free",
+ "bpm": 152.0,
+ "events": 10,
+ "on_beat": 0.5,
+ "before": 0.4,
+ "of": "the first word of each spoken line"
+}
