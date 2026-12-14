@@ -14,8 +14,8 @@ if [[ "$id" == toon-* ]]; then
   scene=$(python -c "import json;print(json.load(open('$r/render.json'))['scene'])")
   # A retry draws on one worker: two killed runs ("runner lost communication" = starved of memory, 2026-12-14,
   # toon-26-louis-lunch) are not tried a third time at the same load. Slower, but it finishes inside the 150 minutes.
-  n=$(python -c "import json;print(json.load(open('relay/attempts.json')).get('$id',{}).get('n',0))" 2>/dev/null || echo 0)
-  [ "$n" -ge 2 ] && workers=1
+  n=$(python -c "import json;e=json.load(open('relay/attempts.json')).get('$id',{});print(99 if str(e.get('queued','')).startswith('manual-') else e.get('n',0))" 2>/dev/null || echo 0)
+  [ "$n" -ge 2 ] && workers=1       # a manual run is a retry by a person
   (cd toon && TOON_WORKERS="$workers" python -P "scenes/$scene.py" video)
   at=9
 elif [[ "$id" =~ ^(effect|fact|transform|yesno)- ]]; then
