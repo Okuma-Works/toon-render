@@ -1,0 +1,41 @@
+{
+ "loudness": {
+  "ok": true,
+  "before_lufs": -22.38,
+  "before_tp": -6.47,
+  "after_lufs": -14.05,
+  "after_tp": -0.9
+ },
+ "pace": {
+  "ok": true,
+  "cuts": 22,
+  "cues": 0,
+  "duration": 52.97,
+  "gaps": [],
+  "longest_still": 2.9,
+  "still_at": 50.03
+ },
+ "voice": {
+  "ok": true,
+  "words": 131,
+  "seconds": 51.4,
+  "talking": 44.7,
+  "wps": 2.93,
+  "onsets_per_s": 4.92,
+  "longest_pause": 0.63,
+  "pauses_over_0.4": 5
+ },
+ "beat": {
+  "ok": null,
+  "bed": "toon/silly-boy.mp3",
+  "title": "Silly Boy",
+  "offset": 0.05,
+  "mode": "under",
+  "beat": "free",
+  "bpm": 103.4,
+  "events": 10,
+  "on_beat": 0.4,
+  "before": 0.3,
+  "of": "the first word of each spoken line"
+ }
+}

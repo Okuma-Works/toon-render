@@ -1,0 +1,12 @@
+{
+ "bed": "toon/silly-boy.mp3",
+ "title": "Silly Boy",
+ "offset": 0.05,
+ "mode": "under",
+ "beat": "free",
+ "bpm": 103.4,
+ "events": 10,
+ "on_beat": 0.4,
+ "before": 0.3,
+ "of": "the first word of each spoken line"
+}

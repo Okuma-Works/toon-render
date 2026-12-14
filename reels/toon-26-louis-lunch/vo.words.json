@@ -1,0 +1,979 @@
+{
+"duration": 51.4,
+"lines": [
+{
+"voice": "narrator",
+"text": "New Haven, 1900. A man in a rush wants lunch he can eat while he walks.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Louis Lassen runs the lunch spot. He could say no. He doesn't.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "He takes the steak trimmings left from his sandwiches and presses them between two slices of toast.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "The man walks out with his lunch in his hand.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "The Lassen family says that was the first hamburger in America.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Others dispute that, and whether toast counts.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "In 2000, the Library of Congress credited Louis' Lunch with it.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "His family still runs it, and the burger still comes on toast.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "He didn't wait for the perfect answer. He handed over something.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "We work the same way. Before you pay a thing, we make the first version of your homepage.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Comment FIRST, and we'll make yours.",
+"beat": false
+}
+],
+"words": [
+{
+"w": "New",
+"s": 0.0,
+"e": 0.24,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "Haven,",
+"s": 0.32,
+"e": 0.96,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "1900.",
+"s": 1.04,
+"e": 2.48,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "A",
+"s": 2.52,
+"e": 2.56,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "man",
+"s": 2.64,
+"e": 2.88,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "in",
+"s": 2.92,
+"e": 2.96,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 3.04,
+"e": 3.12,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "rush",
+"s": 3.2,
+"e": 3.52,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "wants",
+"s": 3.6,
+"e": 3.84,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "lunch",
+"s": 3.92,
+"e": 4.16,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "he",
+"s": 4.2,
+"e": 4.24,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "can",
+"s": 4.32,
+"e": 4.48,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "eat",
+"s": 4.56,
+"e": 4.8,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "while",
+"s": 4.88,
+"e": 4.96,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "he",
+"s": 5.04,
+"e": 5.2,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "walks.",
+"s": 5.36,
+"e": 6.0,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "Louis",
+"s": 6.1,
+"e": 6.42,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Lassen",
+"s": 6.58,
+"e": 7.06,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "runs",
+"s": 7.14,
+"e": 7.46,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 7.5,
+"e": 7.54,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "lunch",
+"s": 7.62,
+"e": 7.86,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "spot.",
+"s": 7.94,
+"e": 8.66,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 8.78,
+"e": 8.9,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "could",
+"s": 9.02,
+"e": 9.14,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "say",
+"s": 9.22,
+"e": 9.38,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "no.",
+"s": 9.46,
+"e": 10.3,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 10.34,
+"e": 10.42,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "doesn't.",
+"s": 10.5,
+"e": 11.3,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 11.4,
+"e": 11.48,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "takes",
+"s": 11.56,
+"e": 11.88,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 11.96,
+"e": 12.04,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "steak",
+"s": 12.12,
+"e": 12.36,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "trimmings",
+"s": 12.48,
+"e": 12.92,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "left",
+"s": 13.04,
+"e": 13.16,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "from",
+"s": 13.24,
+"e": 13.32,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 13.4,
+"e": 13.56,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "sandwiches",
+"s": 13.68,
+"e": 14.36,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 14.48,
+"e": 14.6,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "presses",
+"s": 14.68,
+"e": 15.08,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "them",
+"s": 15.16,
+"e": 15.24,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "between",
+"s": 15.32,
+"e": 15.8,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "two",
+"s": 15.92,
+"e": 16.04,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "slices",
+"s": 16.12,
+"e": 16.52,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 16.6,
+"e": 16.68,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "toast.",
+"s": 17.12,
+"e": 17.64,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "The",
+"s": 17.74,
+"e": 17.82,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "man",
+"s": 17.9,
+"e": 18.14,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "walks",
+"s": 18.22,
+"e": 18.54,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "out",
+"s": 18.62,
+"e": 18.78,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "with",
+"s": 18.86,
+"e": 18.94,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 19.02,
+"e": 19.18,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "lunch",
+"s": 19.26,
+"e": 19.5,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "in",
+"s": 19.58,
+"e": 19.66,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 19.74,
+"e": 19.82,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "hand.",
+"s": 19.9,
+"e": 20.62,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "The",
+"s": 20.72,
+"e": 20.88,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "Lassen",
+"s": 20.96,
+"e": 21.28,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "family",
+"s": 21.36,
+"e": 21.76,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "says",
+"s": 21.92,
+"e": 22.16,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "that",
+"s": 22.32,
+"e": 22.56,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "was",
+"s": 22.64,
+"e": 22.72,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 22.8,
+"e": 22.96,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "first",
+"s": 23.04,
+"e": 23.36,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "hamburger",
+"s": 23.4,
+"e": 24.0,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "in",
+"s": 24.08,
+"e": 24.16,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "America.",
+"s": 24.48,
+"e": 25.12,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "Others",
+"s": 25.22,
+"e": 25.54,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "dispute",
+"s": 25.62,
+"e": 26.1,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "that,",
+"s": 26.18,
+"e": 26.82,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 27.02,
+"e": 27.22,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "whether",
+"s": 27.46,
+"e": 27.7,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "toast",
+"s": 27.78,
+"e": 28.18,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "counts.",
+"s": 28.26,
+"e": 29.14,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "In",
+"s": 29.24,
+"e": 29.48,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "2000,",
+"s": 29.56,
+"e": 30.44,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 30.52,
+"e": 30.6,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "Library",
+"s": 30.8,
+"e": 31.0,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 31.08,
+"e": 31.16,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "Congress",
+"s": 31.24,
+"e": 31.72,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "credited",
+"s": 31.8,
+"e": 32.28,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "Louis'",
+"s": 32.36,
+"e": 32.76,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "Lunch",
+"s": 32.84,
+"e": 33.08,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "with",
+"s": 33.16,
+"e": 33.24,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "it.",
+"s": 33.32,
+"e": 33.72,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "His",
+"s": 33.82,
+"e": 34.06,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "family",
+"s": 34.3,
+"e": 34.54,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "still",
+"s": 34.7,
+"e": 34.86,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "runs",
+"s": 34.98,
+"e": 35.1,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "it,",
+"s": 35.18,
+"e": 35.62,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 35.66,
+"e": 35.74,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 35.82,
+"e": 35.9,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "burger",
+"s": 36.14,
+"e": 36.38,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "still",
+"s": 36.58,
+"e": 36.78,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "comes",
+"s": 36.9,
+"e": 37.02,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "on",
+"s": 37.1,
+"e": 37.26,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "toast.",
+"s": 37.5,
+"e": 38.14,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 38.24,
+"e": 38.4,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "didn't",
+"s": 38.48,
+"e": 38.72,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "wait",
+"s": 38.8,
+"e": 39.04,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "for",
+"s": 39.12,
+"e": 39.2,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 39.28,
+"e": 39.36,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "perfect",
+"s": 39.44,
+"e": 39.92,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "answer.",
+"s": 40.0,
+"e": 40.76,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 40.8,
+"e": 40.96,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "handed",
+"s": 41.04,
+"e": 41.36,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "over",
+"s": 41.44,
+"e": 41.68,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "something.",
+"s": 42.12,
+"e": 42.64,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "We",
+"s": 42.74,
+"e": 42.9,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "work",
+"s": 42.98,
+"e": 43.22,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 43.3,
+"e": 43.38,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "same",
+"s": 43.46,
+"e": 43.7,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "way.",
+"s": 43.78,
+"e": 44.5,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "Before",
+"s": 44.66,
+"e": 44.82,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "you",
+"s": 44.9,
+"e": 44.98,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "pay",
+"s": 45.06,
+"e": 45.14,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 45.22,
+"e": 45.3,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "thing,",
+"s": 45.38,
+"e": 46.02,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "we",
+"s": 46.1,
+"e": 46.26,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 46.38,
+"e": 46.5,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 46.62,
+"e": 46.74,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "first",
+"s": 46.9,
+"e": 47.06,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "version",
+"s": 47.14,
+"e": 47.46,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 47.54,
+"e": 47.62,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "your",
+"s": 47.7,
+"e": 47.78,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "homepage.",
+"s": 47.86,
+"e": 48.74,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "Comment",
+"s": 48.84,
+"e": 49.16,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "FIRST,",
+"s": 49.32,
+"e": 49.96,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 50.04,
+"e": 50.12,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "we'll",
+"s": 50.2,
+"e": 50.36,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 50.44,
+"e": 50.6,
+"line": 10,
+"voice": "narrator"
+},
+{
+"w": "yours.",
+"s": 50.68,
+"e": 51.48,
+"line": 10,
+"voice": "narrator"
+}
+]
+}

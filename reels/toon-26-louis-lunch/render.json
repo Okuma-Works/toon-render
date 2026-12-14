@@ -1,0 +1,8 @@
+{
+ "scene": "toon_26_louis_lunch",
+ "sfx_cues": [
+  {"line": 2, "word": "presses", "sfx": "thud"},
+  {"line": 3, "word": "The", "sfx": "pop"},
+  {"line": 6, "word": "2000", "sfx": "ding"}
+ ]
+}
