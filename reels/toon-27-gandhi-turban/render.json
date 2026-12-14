@@ -1,0 +1,8 @@
+{
+ "scene": "toon_27_gandhi_turban",
+ "sfx_cues": [
+  {"t": 6.75, "sfx": "thud"},
+  {"line": 5, "word": "The", "sfx": "drop"},
+  {"line": 6, "word": "unexpected", "sfx": "ding"}
+ ]
+}
