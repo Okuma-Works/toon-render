@@ -16,7 +16,7 @@
     (function () {
       const P = __PROPS__, T = P.text || {}, C = P.cues;
       const I = window.Ink, DUR = P.dur, svg = document.getElementById("__ID__-svg");
-      const Q = C.question, PING = C.ping ?? Q, TM = C.tomorrow, REPLY = C.reply ?? TM + 0.7;
+      const Q = C.question, PING = C.ping ?? Q, TM = C.tomorrow ?? 1e9, REPLY = C.reply ?? TM + 0.7;
       const owner = I.owner({
         seed: 14, blinkSeed: 5,
         base: { x: 540, y: 1290, s: 1.2, tilt: 16, lean: 3, lookY: 0.6, aL1: 40, aL2: 70, aR1: 36, aR2: 74 },
@@ -53,7 +53,7 @@
         }
         o.push(I.desk(t));
         // the phone on the desk lights up at the question and keeps buzzing, unanswered
-        const on = t > PING && t < TM && ((t - PING) % 1.4) < 0.42;
+        const on = t >= PING && t < TM && ((t - PING) % 1.4) < 0.42;
         const bx = on ? 6 * Math.sin(t * 22 * 6.283) : 0;
         o.push(`<g transform="translate(${(880 + bx).toFixed(1)} 1050) scale(0.55)">` + I.phone(t, 0, 0, on ? 2 * Math.sin(t * 19 * 6.283) : 0, on ? 1 : 0, T.phone || ["1 new", "message"]) + `</g>`);
         // the question

@@ -1,0 +1,584 @@
+{
+"duration": 33.36,
+"lines": [
+{
+"voice": "narrator",
+"text": "Seven at night, a horse loses a shoe. The farrier's asleep.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "She texts. By morning, another farrier has Saturday.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Hour zero: he taps \"Talk to us now.\"",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "He tells it about the yard, and it reads his answers back.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "A one-page plan. He can change it.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Hour twenty-four: a screen of his own.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Forty-eight hours in, he's looking at his own homepage.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "And you pay nothing until you've seen it.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Comment FIRST, and we'll make yours.",
+"beat": false
+}
+],
+"words": [
+{
+"w": "Seven",
+"s": 0.0,
+"e": 0.4,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "at",
+"s": 0.48,
+"e": 0.56,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "night,",
+"s": 0.64,
+"e": 1.28,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 1.36,
+"e": 1.44,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "horse",
+"s": 1.52,
+"e": 1.92,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "loses",
+"s": 2.0,
+"e": 2.32,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 2.4,
+"e": 2.48,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "shoe.",
+"s": 2.56,
+"e": 3.36,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "The",
+"s": 3.44,
+"e": 3.52,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "farrier's",
+"s": 3.6,
+"e": 4.08,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "asleep.",
+"s": 4.2,
+"e": 4.88,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "She",
+"s": 4.98,
+"e": 5.22,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "texts.",
+"s": 5.54,
+"e": 6.34,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "By",
+"s": 6.42,
+"e": 6.5,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "morning,",
+"s": 6.58,
+"e": 7.22,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "another",
+"s": 7.46,
+"e": 7.7,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "farrier",
+"s": 7.78,
+"e": 8.18,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "has",
+"s": 8.26,
+"e": 8.42,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Saturday.",
+"s": 8.5,
+"e": 9.38,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Hour",
+"s": 9.48,
+"e": 9.8,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "zero:",
+"s": 9.96,
+"e": 10.84,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "he",
+"s": 10.92,
+"e": 11.0,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "taps",
+"s": 11.08,
+"e": 11.48,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "\"Talk",
+"s": 11.8,
+"e": 12.04,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "to",
+"s": 12.12,
+"e": 12.2,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "us",
+"s": 12.28,
+"e": 12.36,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "now.\"",
+"s": 12.52,
+"e": 13.16,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 13.26,
+"e": 13.42,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "tells",
+"s": 13.46,
+"e": 13.74,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "it",
+"s": 13.78,
+"e": 13.82,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "about",
+"s": 13.9,
+"e": 14.14,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 14.18,
+"e": 14.22,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "yard,",
+"s": 14.3,
+"e": 15.02,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 15.06,
+"e": 15.1,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "it",
+"s": 15.18,
+"e": 15.26,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "reads",
+"s": 15.34,
+"e": 15.58,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 15.66,
+"e": 15.74,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "answers",
+"s": 15.82,
+"e": 16.22,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "back.",
+"s": 16.3,
+"e": 16.94,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "A",
+"s": 17.04,
+"e": 17.12,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "one-page",
+"s": 17.28,
+"e": 17.84,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "plan.",
+"s": 17.92,
+"e": 18.853,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 18.907,
+"e": 18.96,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "can",
+"s": 19.04,
+"e": 19.12,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "change",
+"s": 19.2,
+"e": 19.44,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "it.",
+"s": 19.52,
+"e": 20.08,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "Hour",
+"s": 20.18,
+"e": 20.5,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "twenty-four:",
+"s": 20.58,
+"e": 21.94,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 21.98,
+"e": 22.02,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "screen",
+"s": 22.1,
+"e": 22.5,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 22.58,
+"e": 22.66,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 22.74,
+"e": 22.9,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "own.",
+"s": 22.98,
+"e": 23.54,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "Forty-eight",
+"s": 23.72,
+"e": 24.36,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "hours",
+"s": 24.44,
+"e": 24.68,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "in,",
+"s": 24.84,
+"e": 25.32,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "he's",
+"s": 25.4,
+"e": 25.56,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "looking",
+"s": 25.64,
+"e": 25.88,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "at",
+"s": 25.96,
+"e": 26.04,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 26.16,
+"e": 26.28,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "own",
+"s": 26.36,
+"e": 26.6,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "homepage.",
+"s": 26.68,
+"e": 27.8,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "And",
+"s": 27.9,
+"e": 28.06,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "you",
+"s": 28.14,
+"e": 28.22,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "pay",
+"s": 28.38,
+"e": 28.54,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "nothing",
+"s": 28.62,
+"e": 29.1,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "until",
+"s": 29.18,
+"e": 29.5,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "you've",
+"s": 29.58,
+"e": 29.74,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "seen",
+"s": 29.82,
+"e": 29.98,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "it.",
+"s": 30.06,
+"e": 30.62,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "Comment",
+"s": 30.72,
+"e": 31.12,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "FIRST,",
+"s": 31.2,
+"e": 31.84,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 31.92,
+"e": 32.0,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "we'll",
+"s": 32.08,
+"e": 32.32,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 32.44,
+"e": 32.56,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "yours.",
+"s": 32.64,
+"e": 33.44,
+"line": 8,
+"voice": "narrator"
+}
+]
+}
