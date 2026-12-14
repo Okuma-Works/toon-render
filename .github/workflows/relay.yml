@@ -74,7 +74,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           JOBS: ${{ steps.which.outputs.jobs }}       # "id|queued_at" rows: through the environment, never pasted into the script
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          sudo apt-get update -qq || echo "apt update partly failed (a third-party source); installing ffmpeg anyway"
+          sudo apt-get install -y -qq ffmpeg > /dev/null
           pip install -q pillow numpy
           pip install -q "scenedetect==0.7.3" "opencv-python-headless==4.12.0.88" || echo "pace gate unavailable"
           pip install -q "librosa==1.0.1" || echo "voice gate falls back to words per second"     # ISC; music/LICENSE-librosa.md

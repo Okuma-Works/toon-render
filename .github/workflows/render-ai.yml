@@ -57,7 +57,9 @@ jobs:
         with:
           python-version: "3.12"
       - name: Tools
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+        run: |
+          sudo apt-get update -qq || echo "apt update partly failed (a third-party source); installing ffmpeg anyway"
+          sudo apt-get install -y -qq ffmpeg > /dev/null
       - name: Sample (measured, no release)
         if: github.event.inputs.sample == 'true'
         env:
