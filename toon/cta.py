@@ -89,13 +89,17 @@ def bubble(size=120) -> Image.Image:
 
 class CTACard:
     def __init__(self, keyword="FIRST", head="Comment", sub=("We'll make the first version", "of your homepage. Free, in 48 hours."),
-                 hit=1.1, length=4.6, lead=()):
+                 hit=1.1, length=4.6, lead=(), lead_size=None, sub_size=None):
         self.lead = tuple(lead)
         self.kw, self.head, self.sub, self.hit, self.len = keyword, head, sub, hit, length
         self.kw_img = keyword_plate(keyword)
         self.bub = bubble()
         self.hfont = brand.font(150)
         self.sfont = brand.font(50)
+        self.lfont = brand.font(lead_size) if lead_size else self.sfont       # optional larger lead / sub lines
+        self.subfont = brand.font(sub_size) if sub_size else self.sfont
+        self.lh = int((lead_size or 50) * 1.2) if lead_size else 60
+        self.sh = int((sub_size or 50) * 1.2) if sub_size else 64
         self.ffont = brand.font(40)
         self.logo = brand.logo(300)
         self.rng = np.random.default_rng(3)
@@ -131,11 +135,11 @@ class CTACard:
         tl = t - 0.7
         if self.lead and tl > 0:
             al = int(255 * ease(tl / 0.4))
-            y = 765 + (1 - ease(tl / 0.4)) * 24
+            y = (765 if self.lfont is self.sfont else 888 - len(self.lead) * self.lh) + (1 - ease(tl / 0.4)) * 24
             for line in self.lead:
-                lw = brand.tracked_width(line, self.sfont)
-                brand.tracked_text(ImageDraw.Draw(layer), ((W - lw) / 2, y), line, self.sfont, brand.OFFWHITE + (al,))
-                y += 60
+                lw = brand.tracked_width(line, self.lfont)
+                brand.tracked_text(ImageDraw.Draw(layer), ((W - lw) / 2, y), line, self.lfont, brand.OFFWHITE + (al,))
+                y += self.lh
         # headline: "Comment", letters staggered up
         hy = 900
         x = (W - brand.tracked_width(self.head, self.hfont)) / 2
@@ -178,11 +182,11 @@ class CTACard:
         ts = t - self.hit - 0.35
         if ts > 0:
             al = int(255 * ease(ts / 0.4))
-            y = 1420 + (1 - ease(ts / 0.4)) * 30
+            y = (1420 if self.subfont is self.sfont else 1395) + (1 - ease(ts / 0.4)) * 30
             for line in self.sub:
-                lw = brand.tracked_width(line, self.sfont)
-                brand.tracked_text(d, ((W - lw) / 2, y), line, self.sfont, brand.STEEL + (al,))
-                y += 64
+                lw = brand.tracked_width(line, self.subfont)
+                brand.tracked_text(d, ((W - lw) / 2, y), line, self.subfont, (brand.OFFWHITE if self.subfont is not self.sfont else brand.STEEL) + (al,))
+                y += self.sh
         tf = t - self.hit - 0.6
         if tf > 0:
             al = ease(tf / 0.4)
