@@ -1,0 +1,41 @@
+{
+ "id": "build-01-dentist",
+ "format": "build",
+ "title": "A dentist's homepage, start to finish",
+ "caption": "A dentist's homepage, built in 14 seconds.\n\nOne promise, one button, prices up front. Watch every section appear with its own code.\n\nThe business is invented, made for this reel.\n\nSave this for your next site.\n\n#webdesign #homepage #dentist",
+ "sources": [],
+ "hook": {
+  "text": "A dentist's homepage, built in 14 seconds",
+  "type": "cold-open-result",
+  "frame0": "The first block of the dentist homepage appearing in the browser frame, code typing below",
+  "candidates": [
+   {"text": "A dentist's homepage, built in 14 seconds", "type": "cold-open-result"},
+   {"text": "Watch a dentist's website write itself", "type": "pattern-interrupt"},
+   {"text": "This homepage has prices on it. Gasp.", "type": "bold-claim"},
+   {"text": "How would you build a dentist's homepage?", "type": "open-loop-question"},
+   {"text": "Own a clinic? Your homepage needs these 6 blocks", "type": "call-out"}
+  ]
+ },
+ "traits": {"hook_type": "cold-open-result", "niche": "dentist"},
+ "loops": [
+  "A dentist's homepage, built in 14 seconds (what goes in it?)",
+  "Header and hero: one promise, one button (what comes next?)",
+  "Prices up front (how does a visit work?)",
+  "Three steps (why trust them?)",
+  "Proof and details (how do you book?)",
+  "Booking block, finished page scrolls (save it for your next site)"
+ ],
+ "shots": [],
+ "segments": [
+  {
+   "template": "build",
+   "seconds": 14,
+   "params": {
+    "hook": "A dentist's homepage, built in 14 seconds",
+    "page": "page.html",
+    "business": "A dentist in Bristol (invented)"
+   }
+  },
+  {"template": "card", "seconds": 2.5, "params": {"title": "Save this for your next site."}}
+ ]
+}
