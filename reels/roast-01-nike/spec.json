@@ -1,0 +1,49 @@
+{
+ "id": "roast-01-nike",
+ "format": "roast",
+ "title": "Homepage roast: Nike",
+ "caption": "We scored Nike's homepage out of 10.\n\nBig, bold photos and one clear button per block. But look how many things show no price or name.\n\nWould you score it higher? Tell us.\n\n#homepage #webdesign #ecommerce",
+ "sources": ["https://www.nike.com/"],
+ "hook": {
+  "text": "Nike's homepage: 7/10. Argue with me.",
+  "type": "bold-claim",
+  "frame0": "Nike's homepage hero photo in a browser frame, hook text on top",
+  "candidates": [
+   {"text": "Nike's homepage: 7/10. Argue with me.", "type": "bold-claim"},
+   {"text": "Nike hides prices on its own homepage", "type": "pattern-interrupt"},
+   {"text": "We scored Nike's homepage, block by block", "type": "cold-open-result"},
+   {"text": "Would you buy from this homepage?", "type": "open-loop-question"},
+   {"text": "Own a shop? Nike just made your mistake", "type": "call-out"}
+  ]
+ },
+ "traits": {"hook_type": "bold-claim", "field": "fashion"},
+ "loops": [
+  "Nike's homepage: 7/10 (why that score?)",
+  "Green: the hero photo and one button (what costs them?)",
+  "Red: category tiles with no prices (anything else good?)",
+  "Green: the Caitlin 1 shoe, one button (and the rest?)",
+  "Red: a hoodie row with no names or prices (so what's the score?)",
+  "Score 7/10 (do you agree? card asks for comment)"
+ ],
+ "shots": [{"key": "home", "url": "https://www.nike.com/"}],
+ "segments": [
+  {
+   "template": "roast",
+   "seconds": 14,
+   "params": {
+    "hook": "Nike's homepage: 7/10. Argue with me.",
+    "shot": "home",
+    "domain": "nike.com",
+    "score": "7/10",
+    "score_line": "Bold photos. Prices are hiding.",
+    "notes": [
+     {"at": 0.042, "h": 0.117, "good": true, "text": "One big photo, one clear button"},
+     {"at": 0.167, "h": 0.11, "good": false, "text": "Three category tiles, no prices"},
+     {"at": 0.335, "h": 0.115, "good": true, "text": "One shoe, one headline, one button"},
+     {"at": 0.467, "h": 0.078, "good": false, "text": "Hoodie row with no names or prices"}
+    ]
+   }
+  },
+  {"template": "card", "seconds": 2.5, "params": {"title": "Send this to someone who runs a shop."}}
+ ]
+}
