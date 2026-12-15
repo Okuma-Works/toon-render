@@ -1,0 +1,8 @@
+{
+ "scene": "toon_28_cobb",
+ "sfx_cues": [
+  {"line": 2, "word": "opens", "sfx": "click"},
+  {"line": 3, "word": "chops", "sfx": "thud"},
+  {"line": 5, "word": "menu", "sfx": "ding"}
+ ]
+}
