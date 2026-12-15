@@ -18,7 +18,7 @@ if [[ "$id" == toon-* ]]; then
   [ "$n" -ge 2 ] && workers=1       # a manual run is a retry by a person
   (cd toon && TOON_WORKERS="$workers" python -P "scenes/$scene.py" video)
   at=9
-elif [[ "$id" =~ ^(effect|fact|transform|yesno|roast|pick|build|data)- ]]; then   # roast, pick, build, data: 2026-12-15
+elif [[ "$id" =~ ^(effect|fact|transform|yesno|roast|pick|build|data|offer)- ]]; then   # roast, pick, build, data: 2026-12-15; offer (voiced v2): 2026-12-15
   # A reach reel (content reach/, 2026-12-10): the bundle brings the engine (reach/) and the reel with its credited
   # photos (reels/<id>/). It renders frame-exact in a browser and carries its own CC0 bed at -14 LUFS.
   reach=1
