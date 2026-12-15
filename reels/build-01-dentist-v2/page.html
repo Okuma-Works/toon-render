@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harbourside Dental, Bristol</title>
+<style>
+  :root { --ink: #14233a; --blue: #2b62d9; --mist: #eef3fb; --line: #d9e2f2; --mint: #36b58c; }
+  * { box-sizing: border-box; }
+  body { margin: 0; width: 1200px; font-family: "Helvetica Neue", Arial, sans-serif; color: var(--ink); background: #fff; }
+  header { display: flex; justify-content: space-between; align-items: center; padding: 26px 64px; }
+  .logo { font-family: Georgia, serif; font-size: 30px; font-weight: 700; letter-spacing: -.01em; }
+  .logo span { color: var(--blue); }
+  nav a { margin-left: 32px; color: var(--ink); text-decoration: none; font-size: 17px; }
+  .hero { display: grid; grid-template-columns: 1.15fr 1fr; gap: 50px; padding: 36px 64px 84px; align-items: center; background: var(--mist); }
+  h1 { font-family: Georgia, serif; font-size: 72px; line-height: 1; margin: 0 0 24px; letter-spacing: -.02em; }
+  .lead { font-size: 22px; line-height: 1.5; max-width: 520px; margin: 0 0 32px; }
+  .btn { display: inline-block; background: var(--blue); color: #fff; padding: 20px 34px; border-radius: 12px; font-weight: 700; font-size: 19px; text-decoration: none; }
+  .note { margin-top: 18px; font-size: 15px; color: #4a5a75; }
+  .smile { height: 480px; border-radius: 28px; background: linear-gradient(135deg, #bcd3ff, #2b62d9); position: relative; overflow: hidden; }
+  .smile i { position: absolute; bottom: -40px; width: 70px; height: 110px; background: #fff; border-radius: 30px 30px 40px 40px; }
+  .tag { position: absolute; left: 24px; top: 24px; background: #fff; padding: 14px 20px; border-radius: 14px; font-size: 16px; }
+  .tag b { display: block; font-family: Georgia, serif; font-size: 30px; }
+  .offer { padding: 84px 64px; }
+  h2 { font-family: Georgia, serif; font-size: 48px; margin: 0 0 12px; letter-spacing: -.02em; }
+  .sub { font-size: 20px; color: #4a5a75; margin: 0 0 40px; }
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .card { border: 1px solid var(--line); border-radius: 20px; padding: 32px; }
+  .card h3 { font-size: 24px; margin: 0 0 10px; }
+  .card p { font-size: 17px; line-height: 1.5; margin: 0 0 20px; color: #4a5a75; }
+  .price { font-family: Georgia, serif; font-size: 44px; font-weight: 700; color: var(--blue); }
+  .price small { font-size: 16px; font-family: "Helvetica Neue", Arial, sans-serif; color: #4a5a75; font-weight: 400; }
+  .how { background: var(--ink); color: #fff; padding: 84px 64px; }
+  .how .sub { color: #aab8d4; }
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; }
+  .step b { display: block; font-family: Georgia, serif; font-size: 64px; color: var(--mint); margin-bottom: 8px; }
+  .step h3 { font-size: 24px; margin: 0 0 8px; }
+  .step p { font-size: 17px; line-height: 1.5; color: #c6d1e6; margin: 0; }
+  .proof { padding: 84px 64px; display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+  .quote { background: var(--mist); border-radius: 24px; padding: 40px; font-family: Georgia, serif; font-size: 30px; line-height: 1.3; }
+  .quote small { display: block; font-family: "Helvetica Neue", Arial, sans-serif; font-size: 16px; margin-top: 18px; color: #4a5a75; }
+  .facts li { font-size: 20px; line-height: 1.4; margin-bottom: 14px; }
+  .facts { list-style: none; padding: 0; margin: 0; }
+  .facts li::before { content: "\2713"; color: var(--mint); font-weight: 700; margin-right: 12px; }
+  .book { background: var(--blue); color: #fff; padding: 80px 64px; text-align: center; }
+  .book h2 { font-size: 54px; }
+  .book p { font-size: 20px; margin: 0 0 30px; }
+  .book .btn { background: #fff; color: var(--blue); }
+  footer { padding: 32px 64px; font-size: 15px; color: #4a5a75; display: flex; justify-content: space-between; }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">Harbourside <span>Dental</span></div>
+  <nav><a href="#">Treatments</a><a href="#">Prices</a><a href="#">Our team</a><a href="#">Contact</a></nav>
+</header>
+<section class="hero">
+  <div>
+    <h1>A dentist you won't dread seeing.</h1>
+    <p class="lead">Check-ups, cleans and fillings in Bristol, with the price agreed before we start.</p>
+    <a class="btn" href="#">Book a check-up</a>
+    <div class="note">New patients seen within a week.</div>
+  </div>
+  <div class="smile"><div class="tag"><b>9 to 5</b>Mon to Sat, Clifton Wharf</div><i style="left:70px;height:130px"></i><i style="left:150px"></i><i style="left:230px;height:140px"></i><i style="left:310px"></i><i style="left:390px;height:130px"></i></div>
+</section>
+<section class="offer">
+  <h2>Clear prices, no surprises</h2>
+  <p class="sub">What you see here is what you pay.</p>
+  <div class="cards">
+    <div class="card"><h3>Check-up</h3><p>Full exam, x-rays if needed, and a plan in plain English.</p><div class="price">£55 <small>per visit</small></div></div>
+    <div class="card"><h3>Scale and polish</h3><p>A deep clean that leaves your teeth smooth, with advice on home care.</p><div class="price">£70 <small>per visit</small></div></div>
+    <div class="card"><h3>White filling</h3><p>Tooth-coloured and quick, with a numbing gel before the injection.</p><div class="price">£120 <small>from</small></div></div>
+  </div>
+</section>
+<section class="how">
+  <h2>How your first visit works</h2>
+  <p class="sub">Three steps, about forty minutes.</p>
+  <div class="steps">
+    <div class="step"><b>1</b><h3>Book online</h3><p>Pick a time that suits you. We text a reminder the day before.</p></div>
+    <div class="step"><b>2</b><h3>Meet your dentist</h3><p>A calm chat about your teeth, then a gentle check-up.</p></div>
+    <div class="step"><b>3</b><h3>Leave with a plan</h3><p>You get the treatment, the price and the dates in writing.</p></div>
+  </div>
+</section>
+<section class="proof">
+  <div class="quote">"I put off the dentist for years. Here I was in and out, and nothing was a surprise."<small>A made-up patient, for this example</small></div>
+  <ul class="facts">
+    <li>Nervous patients welcome, ask for a slow start</li>
+    <li>Free parking behind the building</li>
+    <li>Pay by card or in three monthly parts</li>
+    <li>Emergency slots held every morning</li>
+  </ul>
+</section>
+<section class="book">
+  <h2>Ready when you are</h2>
+  <p>Pick a day and we will save you a chair.</p>
+  <a class="btn" href="#">Book a check-up</a>
+</section>
+<footer><span>Harbourside Dental, Clifton Wharf, Bristol</span><span>An invented business, made for this reel.</span></footer>
+</body>
+</html>

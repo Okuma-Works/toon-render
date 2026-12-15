@@ -1,0 +1,174 @@
+{
+ "id": "build-01-dentist-v2",
+ "format": "build",
+ "title": "A dentist's homepage, start to finish",
+ "caption": "A dentist's homepage, built in 14 seconds.\n\nSend this to a dentist whose site has no prices.\n\nOne promise, one button, prices up front. Watch every section appear with its own code.\n\nThe business is invented, made for this reel.\n\n#webdesign #homepage #dentist",
+ "sources": [],
+ "hook": {
+  "text": "A dentist's homepage, built in 14 seconds",
+  "type": "cold-open-result",
+  "frame0": "The finished-looking hero (headline, Book a check-up button, tooth graphic) already on screen, the prices section stacking in below it, two lines of code typing",
+  "candidates": [
+   {
+    "text": "A dentist's homepage, built in 14 seconds",
+    "type": "cold-open-result"
+   },
+   {
+    "text": "Watch a dentist's website write itself",
+    "type": "pattern-interrupt"
+   },
+   {
+    "text": "This homepage has prices on it. Gasp.",
+    "type": "bold-claim"
+   },
+   {
+    "text": "How would you build a dentist's homepage?",
+    "type": "open-loop-question"
+   },
+   {
+    "text": "Own a clinic? Your homepage needs these 6 blocks",
+    "type": "call-out"
+   }
+  ]
+ },
+ "traits": {
+  "hook_type": "cold-open-result",
+  "niche": "dentist"
+ },
+ "loops": [
+  "A dentist's homepage, built in 14 seconds (what goes in it?)",
+  "Header and hero: one promise, one button (what comes next?)",
+  "Prices up front (how does a visit work?)",
+  "Three steps (why trust them?)",
+  "Proof and details (how do you book?)",
+  "Booking block, finished page holds (send it to a dentist whose site has no prices)"
+ ],
+ "shots": [],
+ "segments": [
+  {
+   "template": "build",
+   "seconds": 14,
+   "params": {
+    "hook": "A dentist's homepage, built in 14 seconds",
+    "page": "page.html",
+    "business": "A dentist in Bristol (invented)",
+    "zoom": true,
+    "codeLines": 2,
+    "blocks": [
+     [
+      -1.5,
+      -1.0
+     ],
+     [
+      -1.3,
+      0.3
+     ],
+     [
+      0.6,
+      5.4
+     ],
+     [
+      5.6,
+      7.8
+     ],
+     [
+      7.9,
+      9.8
+     ],
+     [
+      10.0,
+      11.8
+     ],
+     [
+      11.8,
+      12.2
+     ]
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "sel": "body",
+      "scale": [
+       0.66,
+       0.7
+      ]
+     },
+     {
+      "at": 2,
+      "sel": ".offer",
+      "dy": -10,
+      "scale": [
+       0.66,
+       0.7
+      ]
+     },
+     {
+      "at": 4,
+      "sel": ".cards",
+      "dy": -70,
+      "scale": [
+       0.66,
+       0.7
+      ]
+     },
+     {
+      "at": 6,
+      "sel": ".cards",
+      "dy": -20,
+      "scale": [
+       0.95,
+       0.95
+      ],
+      "x": [
+       40,
+       430
+      ]
+     },
+     {
+      "at": 8,
+      "sel": ".steps",
+      "dy": -120,
+      "scale": [
+       0.9,
+       0.9
+      ],
+      "x": [
+       40,
+       420
+      ]
+     },
+     {
+      "at": 10,
+      "sel": ".proof",
+      "dy": -20,
+      "scale": [
+       0.9,
+       0.9
+      ],
+      "x": [
+       40,
+       420
+      ]
+     },
+     {
+      "at": 12,
+      "sel": ".book",
+      "dy": -60,
+      "scale": [
+       0.76,
+       0.8
+      ]
+     }
+    ]
+   },
+   "warm": 1.5
+  },
+  {
+   "template": "card",
+   "seconds": 2.5,
+   "params": {
+    "title": "Send this to a dentist whose site has no prices."
+   }
+  }
+ ]
+}
