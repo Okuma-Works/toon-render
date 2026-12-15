@@ -51,6 +51,10 @@
         o.push(`<g transform="translate(540 ${y.toFixed(1)}) rotate(${rot.toFixed(2)})">${iv}</g>`);
         o.push(`</g>`);
         o.push(I.grain(t, "__ID__-grain"));
+        // optional T.shots [{at, x, y, s}]: hard-cut camera, each shot holds from `at` (scene seconds) until the next
+        let cam = null;
+        for (const sh of T.shots || []) if (t >= sh.at) cam = sh;
+        if (cam) { o.unshift(`<g transform="translate(540 960) scale(${cam.s}) translate(${-cam.x} ${-cam.y})">`); o.push(`</g>`); }
         svg.innerHTML = o.join("");
       }
       I.scene("__ID__", DUR, draw);
