@@ -1,0 +1,813 @@
+{
+"duration": 45.86,
+"lines": [
+{
+"voice": "narrator",
+"text": "Durban, 1893. A magistrate keeps staring at a young lawyer's turban.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Then he orders it off.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "The lawyer is Mohandas Gandhi, days off the boat from India.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "He says no, and walks out of the courtroom.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Then he writes to the newspapers and defends his turban.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "The papers run it. They call him an unwelcome visitor.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "He later calls it an unexpected advertisement, days after he lands.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "The court judged his turban before it heard a word. Your homepage gets judged the same way.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "We work the same way. Before you pay a thing, we make the first version of your homepage.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Comment FIRST, and we'll make yours.",
+"beat": false
+}
+],
+"words": [
+{
+"w": "Durban,",
+"s": 0.0,
+"e": 0.88,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "1893.",
+"s": 1.0,
+"e": 2.64,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "A",
+"s": 2.68,
+"e": 2.72,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "magistrate",
+"s": 2.8,
+"e": 3.44,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "keeps",
+"s": 3.52,
+"e": 3.84,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "staring",
+"s": 3.92,
+"e": 4.4,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "at",
+"s": 4.48,
+"e": 4.56,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 4.64,
+"e": 4.72,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "young",
+"s": 4.8,
+"e": 5.04,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "lawyer's",
+"s": 5.12,
+"e": 5.52,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "turban.",
+"s": 5.56,
+"e": 6.32,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "Then",
+"s": 6.42,
+"e": 6.74,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "he",
+"s": 7.06,
+"e": 7.22,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "orders",
+"s": 7.3,
+"e": 7.62,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "it",
+"s": 7.7,
+"e": 7.78,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "off.",
+"s": 7.86,
+"e": 8.5,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "The",
+"s": 8.6,
+"e": 8.68,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "lawyer",
+"s": 8.76,
+"e": 9.24,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "is",
+"s": 9.32,
+"e": 9.48,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "Mohandas",
+"s": 9.6,
+"e": 10.04,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "Gandhi,",
+"s": 10.12,
+"e": 10.92,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "days",
+"s": 11.0,
+"e": 11.24,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "off",
+"s": 11.32,
+"e": 11.48,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 11.52,
+"e": 11.56,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "boat",
+"s": 11.64,
+"e": 11.88,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "from",
+"s": 11.96,
+"e": 12.12,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "India.",
+"s": 12.2,
+"e": 13.0,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 13.1,
+"e": 13.26,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "says",
+"s": 13.34,
+"e": 13.58,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "no,",
+"s": 13.74,
+"e": 14.3,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 14.38,
+"e": 14.54,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "walks",
+"s": 14.62,
+"e": 15.02,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "out",
+"s": 15.1,
+"e": 15.18,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 15.26,
+"e": 15.34,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 15.38,
+"e": 15.42,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "courtroom.",
+"s": 15.5,
+"e": 16.46,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "Then",
+"s": 16.56,
+"e": 16.8,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "he",
+"s": 16.88,
+"e": 16.96,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "writes",
+"s": 17.04,
+"e": 17.36,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "to",
+"s": 17.4,
+"e": 17.44,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 17.52,
+"e": 17.6,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "newspapers",
+"s": 17.68,
+"e": 18.48,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 18.56,
+"e": 18.64,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "defends",
+"s": 18.8,
+"e": 19.2,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 19.28,
+"e": 19.44,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "turban.",
+"s": 19.52,
+"e": 20.24,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "The",
+"s": 20.34,
+"e": 20.42,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "papers",
+"s": 20.5,
+"e": 20.98,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "run",
+"s": 21.06,
+"e": 21.22,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "it.",
+"s": 21.3,
+"e": 21.86,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "They",
+"s": 21.94,
+"e": 22.1,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "call",
+"s": 22.22,
+"e": 22.34,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "him",
+"s": 22.42,
+"e": 22.74,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "an",
+"s": 22.86,
+"e": 22.98,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "unwelcome",
+"s": 23.06,
+"e": 23.7,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "visitor.",
+"s": 23.78,
+"e": 24.66,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 24.76,
+"e": 24.92,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "later",
+"s": 25.08,
+"e": 25.24,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "calls",
+"s": 25.32,
+"e": 25.56,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "it",
+"s": 25.64,
+"e": 25.8,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "an",
+"s": 25.88,
+"e": 26.12,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "unexpected",
+"s": 26.2,
+"e": 26.84,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "advertisement,",
+"s": 27.0,
+"e": 28.12,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "days",
+"s": 28.32,
+"e": 28.52,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "after",
+"s": 28.6,
+"e": 28.84,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "he",
+"s": 28.92,
+"e": 29.0,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "lands.",
+"s": 29.24,
+"e": 29.88,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "The",
+"s": 29.98,
+"e": 30.06,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "court",
+"s": 30.14,
+"e": 30.46,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "judged",
+"s": 30.54,
+"e": 30.86,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 30.98,
+"e": 31.1,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "turban",
+"s": 31.14,
+"e": 31.58,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "before",
+"s": 31.66,
+"e": 31.98,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "it",
+"s": 32.06,
+"e": 32.14,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "heard",
+"s": 32.22,
+"e": 32.38,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 32.46,
+"e": 32.54,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "word.",
+"s": 32.62,
+"e": 33.58,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "Your",
+"s": 33.66,
+"e": 33.82,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "homepage",
+"s": 33.9,
+"e": 34.46,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "gets",
+"s": 34.54,
+"e": 34.78,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "judged",
+"s": 34.86,
+"e": 35.26,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 35.34,
+"e": 35.5,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "same",
+"s": 35.66,
+"e": 35.82,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "way.",
+"s": 36.14,
+"e": 36.54,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "We",
+"s": 36.64,
+"e": 36.8,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "work",
+"s": 36.96,
+"e": 37.28,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 37.4,
+"e": 37.52,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "same",
+"s": 37.68,
+"e": 37.84,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "way.",
+"s": 37.92,
+"e": 38.64,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "Before",
+"s": 38.84,
+"e": 39.04,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "you",
+"s": 39.12,
+"e": 39.2,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "pay",
+"s": 39.28,
+"e": 39.44,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 39.52,
+"e": 39.6,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "thing,",
+"s": 39.68,
+"e": 40.28,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "we",
+"s": 40.32,
+"e": 40.48,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 40.6,
+"e": 40.72,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 40.8,
+"e": 40.96,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "first",
+"s": 41.12,
+"e": 41.28,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "version",
+"s": 41.36,
+"e": 41.76,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 41.84,
+"e": 41.92,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "your",
+"s": 42.0,
+"e": 42.08,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "homepage.",
+"s": 42.6,
+"e": 43.2,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "Comment",
+"s": 43.3,
+"e": 43.7,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "FIRST,",
+"s": 43.78,
+"e": 44.42,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 44.54,
+"e": 44.66,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "we'll",
+"s": 44.74,
+"e": 44.9,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 44.98,
+"e": 45.14,
+"line": 9,
+"voice": "narrator"
+},
+{
+"w": "yours.",
+"s": 45.22,
+"e": 45.94,
+"line": 9,
+"voice": "narrator"
+}
+]
+}
