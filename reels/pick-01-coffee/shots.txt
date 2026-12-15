@@ -1,0 +1,2 @@
+a	https://www.peets.com/	2026-12-15T13:45:15.017Z	5000px
+b	https://www.starbucks.com/	2026-12-15T13:45:20.131Z	3211px

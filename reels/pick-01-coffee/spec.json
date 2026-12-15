@@ -1,0 +1,51 @@
+{
+ "id": "pick-01-coffee",
+ "format": "pick",
+ "title": "Which coffee homepage would you trust?",
+ "caption": "Two coffee giants, two homepages. Which one would you trust with your morning?\n\nOne shows prices and ratings on the beans. The other leads with games and holiday drinks.\n\nComment A or B.\n\n#homepage #coffee #webdesign",
+ "sources": ["https://www.peets.com/", "https://www.starbucks.com/"],
+ "hook": {
+  "text": "Which coffee homepage would you trust?",
+  "type": "open-loop-question",
+  "frame0": "Two real coffee homepages side by side with the question on top",
+  "candidates": [
+   {"text": "Which coffee homepage would you trust?", "type": "open-loop-question"},
+   {"text": "Two coffee giants. One homepage wins.", "type": "bold-claim"},
+   {"text": "Same coffee, two homepages. Spot the winner", "type": "cold-open-result"},
+   {"text": "Pick the homepage, skip the fine print", "type": "pattern-interrupt"},
+   {"text": "Own a cafe? Pick the better homepage", "type": "call-out"}
+  ]
+ },
+ "traits": {"hook_type": "open-loop-question", "source": "real", "field": "coffee"},
+ "loops": [
+  "Which coffee homepage would you trust? (A or B?)",
+  "Both scroll side by side (what differs?)",
+  "Our pick: A (why?)",
+  "Reason 1: prices and ratings on the coffee (what else?)",
+  "Reason 2: shop by roast row (and B's problem?)",
+  "Reason 3: B's fine print fills a block (what's your pick? card asks A or B)"
+ ],
+ "shots": [
+  {"key": "a", "url": "https://www.peets.com/"},
+  {"key": "b", "url": "https://www.starbucks.com/"}
+ ],
+ "segments": [
+  {
+   "template": "pick",
+   "seconds": 13,
+   "params": {
+    "question": "Which coffee homepage would you trust?",
+    "a": {"shot": "a"},
+    "b": {"shot": "b"},
+    "answer": "A",
+    "verdict": "Our pick: A",
+    "reasons": [
+     "Beans show price and star rating",
+     "Shop by roast: dark, medium, bright",
+     "B's fine print fills a whole block"
+    ]
+   }
+  },
+  {"template": "card", "seconds": 2.5, "params": {"title": "Comment A or B. Then send it to a friend."}}
+ ]
+}
