@@ -1,0 +1,49 @@
+{
+ "id": "fact-01-food",
+ "format": "fact",
+ "title": "The Popsicle started as a forgotten glass",
+ "caption": "One glass left outside overnight turned into a famous frozen brand.\n\nFrank Epperson called his frozen treat the Eppsicle. His kids had a better idea, and it stuck.\n\nSend this to someone who thinks every brand starts with a plan.\n\n#businesshistory #popsicle #branding",
+ "sources": [
+  "https://lemelson.mit.edu/resources/frank-epperson",
+  "https://www.history.com/news/frozen-history-the-story-of-the-popsicle"
+ ],
+ "hook": {
+  "text": "A glass left outside became a brand",
+  "type": "in-medias-res",
+  "frame0": "A frozen dessert photo drifting closer with the hook in the top third",
+  "candidates": [
+   {"text": "A glass left outside became a brand", "type": "in-medias-res"},
+   {"text": "He forgot a glass. We call it Popsicle.", "type": "bold-claim"},
+   {"text": "Who named the Popsicle? Not its inventor.", "type": "open-loop-question"},
+   {"text": "The Popsicle was almost called Eppsicle", "type": "pattern-interrupt"},
+   {"text": "Own a brand? Your kids might name it better", "type": "call-out"}
+  ]
+ },
+ "traits": {"hook_type": "in-medias-res", "niche": "food"},
+ "loops": [
+  "A glass left outside became a brand (what was in the glass?)",
+  "Epperson left soda mix, water and a stir stick outside overnight (what happened?)",
+  "It froze, and he named it the Eppsicle (did that name last?)",
+  "His kids insisted on Pop's 'sicles (so which name won?)",
+  "The kids' name won: Popsicle (closed)"
+ ],
+ "photos": [{"key": "p", "id": "Apple cake with vanilla ice cream 2.jpg", "big": true}],
+ "segments": [
+  {
+   "template": "fact",
+   "seconds": 12,
+   "params": {
+    "photo": "p",
+    "hook": "A glass left outside became a brand",
+    "lines": [
+     {"text": "Frank Epperson left soda mix, water and a stir stick outside overnight.", "at": 0.2},
+     {"text": "It froze. He called it the Eppsicle.", "at": 0.4},
+     {"text": "His kids insisted on calling it Pop's 'sicles.", "at": 0.6},
+     {"text": "The kids' name won: Popsicle.", "at": 0.8, "big": true}
+    ],
+    "source": "Lemelson-MIT, History.com"
+   }
+  },
+  {"template": "card", "seconds": 2.5, "params": {"title": "Send this to someone who runs a business."}}
+ ]
+}
