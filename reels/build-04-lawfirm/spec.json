@@ -1,0 +1,41 @@
+{
+ "v": 2,
+ "id": "build-04-lawfirm",
+ "format": "build",
+ "stage": "middle",
+ "title": "What a law firm's homepage needs",
+ "caption": "What does a law firm's homepage need? A promise a stranger can trust in one glance.\n\nOne clear line and one button on top, fees out in the open, and a free first call so asking for help feels safe.\n\nThe firm is invented, made for this reel. Save this for your next website.\n\n#webdesign #lawfirm #homepage",
+ "business": "Marlow & Finch, an employment law firm (invented)",
+ "sources": [],
+ "hook": {
+  "text": "What does a law firm homepage need?",
+  "type": "open-loop-question",
+  "frame0": "an empty browser window, the law firm homepage's first section appearing",
+  "candidates": [
+   {"text": "What does a law firm homepage need?", "type": "open-loop-question"},
+   {"text": "Watch a law firm site grow from nothing", "type": "pattern-interrupt"},
+   {"text": "Lawyers hide their prices. Don't.", "type": "bold-claim"},
+   {"text": "A law firm homepage in five sections", "type": "number-reveal"},
+   {"text": "Run a law firm? Build your homepage like this", "type": "call-out"}
+  ]
+ },
+ "traits": {"hook_type": "open-loop-question", "niche": "law firm"},
+ "loops": [
+  "What does a law firm homepage need? (what's first?)",
+  "Top: one plain promise, one button (what next?)",
+  "Fees in the open (why show them?)",
+  "Nobody calls a lawyer who feels expensive (what removes the fear?)",
+  "A free first call (so what is the rule? save it)"
+ ],
+ "shots": [],
+ "beats": [
+  {"kind": "build", "page": "page.html", "domain": "marlowfinch.com", "text": "What does a law firm homepage need?",
+   "say": "What does a law firm's homepage actually need? Watch one build, and see why each part is there."},
+  {"kind": "slam", "text": "One plain promise. One button.", "accent": "button", "bg": "gel", "say": "First, one plain promise and one button. A stranger in trouble has no patience for more."},
+  {"kind": "build", "page": "page.html", "domain": "marlowfinch.com",
+   "say": "Next, the fees, out in the open. People avoid lawyers because they fear the bill."},
+  {"kind": "slam", "text": "Name the price.", "accent": "price", "say": "Name the price, and the fear goes quiet."},
+  {"kind": "slam", "text": "Make the first call free.", "accent": "free", "bg": "ink", "say": "Then make the first call free, so asking for help feels safe."},
+  {"kind": "end", "text": "Save this for your next website.", "sub": "One homepage, built start to finish, every day.", "say": "Save this for your next website."}
+ ]
+}
