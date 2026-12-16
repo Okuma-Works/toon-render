@@ -1,0 +1,14 @@
+{
+ "bed": "ai/chronos.mp3",
+ "title": "Chronos",
+ "offset": 0.51,
+ "mode": "under",
+ "beat": "free",
+ "bpm": 117.5,
+ "events": 18,
+ "on_beat": 0.333,
+ "on_half": 0.611,
+ "starts_on_beat": 0.5,
+ "before": 0.333,
+ "of": "scene starts and cues"
+}
