@@ -46,7 +46,7 @@ jobs:
           if [ -n "${{ github.event.inputs.job }}" ]; then
             echo "jobs=${{ github.event.inputs.job }}|manual-${{ github.run_id }}" >> "$GITHUB_OUTPUT"; exit 0
           fi
-          curl -fsS -m 30 "$DESK/render/jobs" > jobs.json
+          curl -fsS -m 60 --retry 3 --retry-all-errors "$DESK/render/jobs" > jobs.json
           todo=""
           for row in $(python -c "import json;[print(j['id']+'|'+j['queued_at']) for j in json.load(open('jobs.json'))['jobs']]"); do
             id=${row%%|*}; queued=${row#*|}
