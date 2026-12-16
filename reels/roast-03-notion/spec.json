@@ -1,0 +1,44 @@
+{
+ "v": 2,
+ "id": "roast-03-notion",
+ "format": "roast",
+ "stage": "top",
+ "title": "Homepage roast: Notion",
+ "caption": "Notion's homepage promises your team a shared brain. We scored it.\n\nThe headline is clear and the customer names are strong. The demo is thin and the details are tiny.\n\nWhat would you fix first? Follow for the next roast.\n\n#homepage #webdesign #roast",
+ "sources": ["https://www.notion.com/"],
+ "hook": {
+  "text": "Notion's homepage promises your team a brain",
+  "type": "pattern-interrupt",
+  "frame0": "Notion's real homepage in a browser window, the 'A shared brain for your team and agents' headline on screen",
+  "candidates": [
+   {"text": "Notion's homepage promises your team a brain", "type": "pattern-interrupt"},
+   {"text": "Notion sells a shared brain. Does it deliver?", "type": "open-loop-question"},
+   {"text": "Notion's demo shows two bullet points", "type": "cold-open-result"},
+   {"text": "Notion's homepage: strong promise, shy details", "type": "bold-claim"},
+   {"text": "Own a tech product? Steal this headline", "type": "call-out"}
+  ]
+ },
+ "traits": {"hook_type": "pattern-interrupt", "field": "tech", "domain": "notion.com"},
+ "loops": [
+  "Notion promises your team a brain (does the page earn it?)",
+  "The demo window shows two bullet points (what should it show?)",
+  "Show it doing something (what else is weak?)",
+  "The benefits are tiny grey text (is there anything strong?)",
+  "It names OpenAI, Figma and Ramp in a row (so what's the score?)",
+  "7/10 (what would you fix? follow for the next roast)"
+ ],
+ "shots": [{"key": "home", "url": "https://www.notion.com/"}],
+ "beats": [
+  {"kind": "site", "shot": "home", "domain": "notion.com", "text": "Notion's homepage promises your team a brain", "mark": {"y": 0.037, "h": 0.04, "good": true, "label": "One clear promise", "at": 0.5}, "y": [0.03, 0.06],
+   "say": "Notion's homepage promises your team a brain. Does the page earn that?"},
+  {"kind": "site", "shot": "home", "domain": "notion.com", "mark": {"y": 0.113, "h": 0.145, "good": false, "label": "Demo says very little", "at": 0.25}, "y": [0.1, 0.2],
+   "say": "The big demo window shows two bullet points. That's the whole demo."},
+  {"kind": "slam", "text": "Show it doing something.", "accent": "something", "bg": "gel", "say": "Show it doing something."},
+  {"kind": "site", "shot": "home", "domain": "notion.com", "mark": {"y": 0.415, "h": 0.032, "good": false, "label": "Tiny grey text", "at": 0.2}, "y": [0.38, 0.46],
+   "say": "Under it, the three benefits are tiny grey text. Your eye skips right past them."},
+  {"kind": "site", "shot": "home", "domain": "notion.com", "mark": {"y": 0.68, "h": 0.125, "good": true, "label": "Famous names as proof", "at": 0.25}, "y": [0.62, 0.74],
+   "say": "But then it lines up OpenAI, Figma and Ramp. Strangers trust names they know."},
+  {"kind": "score", "score": "7/10", "line": "Big promise. Shy details.", "say": "Seven out of ten. Big promise, shy details."},
+  {"kind": "end", "text": "Follow for the next roast", "sub": "One famous homepage, scored, every day.", "say": "Follow for tomorrow's roast. Whose homepage should we do next?"}
+ ]
+}
