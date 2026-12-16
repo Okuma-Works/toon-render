@@ -1,0 +1,39 @@
+{
+ "v": 2,
+ "id": "offer-01-dentist-clinic",
+ "format": "offer",
+ "stage": "bottom",
+ "title": "A first version for your dental clinic",
+ "caption": "Run a dental clinic? We build your homepage before you pay.\n\nA first version made for your business within 48 hours. A free first draft, fixed price, and you pay nothing until you've seen it.\n\nComment FIRST and we'll make yours. okumaworks.com\n\n#homepage #dentist #webdesign",
+ "business": "Larch Street Dental, a dental practice (invented)",
+ "sources": ["https://okumaworks.com"],
+ "hook": {
+  "text": "Your dental clinic's homepage, built before you pay",
+  "type": "cold-open-result",
+  "frame0": "a dental clinic homepage building itself in a browser window",
+  "candidates": [
+   {"text": "Your dental clinic's homepage, built before you pay", "type": "cold-open-result"},
+   {"text": "A dentist's website, made before payment", "type": "bold-claim"},
+   {"text": "Run a clinic? Wait for no agency", "type": "call-out"},
+   {"text": "What would your clinic's homepage look like?", "type": "open-loop-question"},
+   {"text": "This dentist homepage took no payment", "type": "pattern-interrupt"}
+  ]
+ },
+ "traits": {"hook_type": "cold-open-result", "niche": "dentist", "angle": "the business it could be for"},
+ "loops": [
+  "Your clinic's homepage, built before you pay (how fast?)",
+  "A first version within 48 hours (what does it cost?)",
+  "A free first draft, fixed price (and if you don't like it?)",
+  "You pay nothing until you've seen it (how do I get mine?)",
+  "Comment FIRST (closes the loop)"
+ ],
+ "shots": [],
+ "beats": [
+  {"kind": "build", "page": "page.html", "domain": "larchstreetdental.com", "text": "Your dental clinic's homepage, built before you pay",
+   "say": "Run a dental clinic? This could be your homepage, and we build it before you pay a thing."},
+  {"kind": "number", "value": "48", "unit": "h", "label": "to a first version made for your business", "say": "Message us about your clinic. Within 48 hours, you're looking at a first version."},
+  {"kind": "slam", "text": "A free first draft. Fixed price.", "accent": "free", "bg": "gel", "say": "A free first draft, at a fixed price."},
+  {"kind": "slam", "text": "You pay nothing until you've seen it.", "accent": "nothing", "bg": "ink", "say": "And you pay nothing until you've seen it."},
+  {"kind": "end", "text": "Comment FIRST", "sub": "We'll make yours. okumaworks.com", "say": "Comment FIRST, and we'll make yours."}
+ ]
+}
