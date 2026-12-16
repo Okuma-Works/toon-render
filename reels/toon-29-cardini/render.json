@@ -1,0 +1,8 @@
+{
+ "scene": "toon_29_cardini",
+ "sfx_cues": [
+  {"line": 2, "word": "gathers", "sfx": "click"},
+  {"line": 4, "word": "tosses", "sfx": "pop"},
+  {"line": 5, "word": "hit", "sfx": "ding"}
+ ]
+}

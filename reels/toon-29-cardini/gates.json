@@ -1,0 +1,46 @@
+{
+ "loudness": {
+  "ok": true,
+  "before_lufs": -22.45,
+  "before_tp": -5.74,
+  "after_lufs": -14.03,
+  "after_tp": -0.83
+ },
+ "pace": {
+  "ok": false,
+  "cuts": 22,
+  "cues": 0,
+  "duration": 55.67,
+  "gaps": [
+   [
+    20.07,
+    26.1
+   ]
+  ],
+  "longest_still": 2.9,
+  "still_at": 52.73
+ },
+ "voice": {
+  "ok": true,
+  "words": 131,
+  "seconds": 54.1,
+  "talking": 47.53,
+  "wps": 2.76,
+  "onsets_per_s": 4.78,
+  "longest_pause": 0.51,
+  "pauses_over_0.4": 5
+ },
+ "beat": {
+  "ok": null,
+  "bed": "toon/busybody.mp3",
+  "title": "Busybody",
+  "offset": 0.36,
+  "mode": "under",
+  "beat": "free",
+  "bpm": 136.0,
+  "events": 9,
+  "on_beat": 0.556,
+  "before": 0.111,
+  "of": "the first word of each spoken line"
+ }
+}
