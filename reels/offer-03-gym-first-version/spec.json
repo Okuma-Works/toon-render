@@ -1,0 +1,41 @@
+{
+ "v": 2,
+ "id": "offer-03-gym-first-version",
+ "format": "offer",
+ "stage": "bottom",
+ "title": "What a first version looks like, for a gym",
+ "caption": "A gym site made in 48 hours. This is what a first version looks like.\n\nA real homepage made for your business within 48 hours. A free first draft, fixed price, and you pay nothing until you've seen it.\n\nComment FIRST and we'll make yours. okumaworks.com\n\n#homepage #gym #webdesign",
+ "business": "Iron Quay, a gym on the quay (invented)",
+ "sources": ["https://okumaworks.com"],
+ "hook": {
+  "text": "A gym site made in 48 hours",
+  "type": "number-reveal",
+  "frame0": "a gym homepage building itself in a browser window",
+  "candidates": [
+   {"text": "A gym site made in 48 hours", "type": "number-reveal"},
+   {"text": "This gym site exists. Nobody paid yet.", "type": "pattern-interrupt"},
+   {"text": "Own a gym? See your first version", "type": "call-out"},
+   {"text": "What would your gym's homepage look like?", "type": "open-loop-question"},
+   {"text": "Your gym's homepage, built before you pay", "type": "cold-open-result"}
+  ]
+ },
+ "traits": {"hook_type": "number-reveal", "niche": "gym", "angle": "what a first version looks like"},
+ "loops": [
+  "A gym site made in 48 hours (what does one look like?)",
+  "Promise, button, membership, first visit (is it really finished?)",
+  "A first version made for your business within 48 hours (what does it cost?)",
+  "A free first draft, fixed price (and if you don't like it?)",
+  "You pay nothing until you've seen it (how do I get mine?)",
+  "Comment FIRST (closes the loop)"
+ ],
+ "shots": [],
+ "beats": [
+  {"kind": "build", "page": "page.html", "domain": "ironquay.com", "text": "A gym site made in 48 hours",
+   "say": "This is what a first version looks like. A whole gym homepage, built before anyone paid."},
+  {"kind": "slam", "text": "One promise. One button.", "accent": "button", "bg": "ink", "say": "One clear promise, one button, a way to join."},
+  {"kind": "number", "value": "48", "unit": "h", "label": "to a first version made for your business", "say": "Yours arrives within 48 hours, made for your gym."},
+  {"kind": "slam", "text": "A free first draft. Fixed price.", "accent": "free", "bg": "gel", "say": "A free first draft, at a fixed price."},
+  {"kind": "slam", "text": "You pay nothing until you've seen it.", "accent": "nothing", "say": "And you pay nothing until you've seen it."},
+  {"kind": "end", "text": "Comment FIRST", "sub": "We'll make yours. okumaworks.com", "say": "Comment FIRST, and we'll make yours."}
+ ]
+}
