@@ -1,0 +1,174 @@
+{
+ "format": "ai",
+ "accent": [
+  "alarm",
+  "ten",
+  "asleep",
+  "eight",
+  "assistant",
+  "buys",
+  "two days",
+  "nothing",
+  "first"
+ ],
+ "hold": 3.3,
+ "scenes": [
+  {
+   "type": "night",
+   "start": {
+    "line": 0
+   },
+   "cues": {
+    "ping": {
+     "line": 0
+    },
+    "question": {
+     "line": 0
+    },
+    "tomorrow": {
+     "line": 2,
+     "word": "replies"
+    },
+    "reply": {
+     "line": 2,
+     "word": "eight"
+    }
+   },
+   "text": {
+    "hook": [
+     "Asked at ten.",
+     "Answered at eight."
+    ],
+    "time1": "22:10",
+    "time2": "08:00",
+    "question": [
+     "Free this",
+     "Thursday?"
+    ],
+    "reply": [
+     "Sorry, just saw this!"
+    ],
+    "phone": [
+     "1 new",
+     "message"
+    ],
+    "seen": "Seen 08:00",
+    "cam": {
+     "x": 540,
+     "y": 900,
+     "s": 1.18
+    }
+   }
+  },
+  {
+   "type": "call",
+   "start": {
+    "line": 4
+   },
+   "cues": {
+    "tap": {
+     "line": 4,
+     "word": "talk",
+     "offset": 0.06
+    },
+    "pick": {
+     "line": 4,
+     "word": "assistant"
+    },
+    "readback": {
+     "line": 5,
+     "word": "buys"
+    }
+   },
+   "text": {
+    "shots": [
+     {
+      "at": 2.2,
+      "x": 450,
+      "y": 700,
+      "s": 1.3
+     },
+     {
+      "at": 3.9,
+      "x": 600,
+      "y": 640,
+      "s": 1.1
+     },
+     {
+      "at": 6.4,
+      "x": 540,
+      "y": 960,
+      "s": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "clock",
+   "start": {
+    "line": 5,
+    "word": "repeats"
+   },
+   "cues": {
+    "h48": {
+     "line": 6,
+     "word": "two"
+    },
+    "work": {
+     "line": 6,
+     "word": "first"
+    },
+    "biz": {
+     "line": 6,
+     "word": "lands"
+    }
+   }
+  },
+  {
+   "type": "zero",
+   "start": {
+    "line": 7
+   },
+   "cues": {
+    "nothing": {
+     "line": 7,
+     "word": "nothing"
+    },
+    "until": {
+     "line": 7,
+     "word": "until"
+    },
+    "seen": {
+     "line": 7,
+     "word": "seen"
+    }
+   }
+  },
+  {
+   "type": "cta",
+   "start": {
+    "line": 8
+   },
+   "cues": {
+    "hit": {
+     "line": 8,
+     "word": "first"
+    }
+   },
+   "text": {
+    "keyword": "FIRST",
+    "head": "Comment",
+    "sub": [
+     "We'll make the first version",
+     "of your homepage. Free, in 48 hours."
+    ],
+    "send": "Send this to a window cleaner\nwho sleeps at ten",
+    "sendSize": 68
+   }
+  }
+ ],
+ "caption": {
+  "size": 80,
+  "muted": false
+ }
+}
