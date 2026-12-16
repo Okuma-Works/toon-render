@@ -1,0 +1,12 @@
+{
+ "bed": "toon/the-entertainer.mp3",
+ "title": "The Entertainer",
+ "offset": 0.46,
+ "mode": "under",
+ "beat": "free",
+ "bpm": 92.3,
+ "events": 8,
+ "on_beat": 0.5,
+ "before": 0.25,
+ "of": "the first word of each spoken line"
+}

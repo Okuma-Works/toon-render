@@ -1,0 +1,46 @@
+{
+ "loudness": {
+  "ok": true,
+  "before_lufs": -22.42,
+  "before_tp": -4.78,
+  "after_lufs": -14.08,
+  "after_tp": -0.89
+ },
+ "pace": {
+  "ok": false,
+  "cuts": 20,
+  "cues": 0,
+  "duration": 52.83,
+  "gaps": [
+   [
+    45.5,
+    52.83
+   ]
+  ],
+  "longest_still": 1.0,
+  "still_at": 51.3
+ },
+ "voice": {
+  "ok": true,
+  "words": 124,
+  "seconds": 51.36,
+  "talking": 43.49,
+  "wps": 2.85,
+  "onsets_per_s": 4.41,
+  "longest_pause": 0.58,
+  "pauses_over_0.4": 7
+ },
+ "beat": {
+  "ok": null,
+  "bed": "toon/the-entertainer.mp3",
+  "title": "The Entertainer",
+  "offset": 0.46,
+  "mode": "under",
+  "beat": "free",
+  "bpm": 92.3,
+  "events": 8,
+  "on_beat": 0.5,
+  "before": 0.25,
+  "of": "the first word of each spoken line"
+ }
+}

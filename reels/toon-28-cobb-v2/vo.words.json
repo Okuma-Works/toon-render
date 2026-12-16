@@ -1,0 +1,920 @@
+{
+"duration": 51.36,
+"lines": [
+{
+"voice": "narrator",
+"text": "The Cobb salad was made from leftovers.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Hollywood, 1937, the story goes. Bob Cobb owns the Brown Derby, and his friend Sid Grauman is hungry.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Cobb could say the kitchen is done. He opens the fridge instead.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Lettuce, avocado, eggs, bacon, chicken. One version says he chops it fine for Grauman's sore mouth.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Grauman likes it so much that he comes back the next day and asks for the Cobb salad.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "It goes on the menu. Some say his chef made it first. The name stayed his.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Cobb didn't make a hungry friend wait. He answered with what he had.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "We work the same way. Before you pay a thing, we make the first version of your homepage.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Comment FIRST, and we'll make yours.",
+"beat": false
+}
+],
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.16,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "Cobb",
+"s": 0.2,
+"e": 0.48,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "salad",
+"s": 0.56,
+"e": 0.96,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "was",
+"s": 1.04,
+"e": 1.2,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "made",
+"s": 1.28,
+"e": 1.52,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "from",
+"s": 1.6,
+"e": 1.68,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "leftovers.",
+"s": 1.76,
+"e": 2.8,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "Hollywood,",
+"s": 2.9,
+"e": 3.86,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "1937,",
+"s": 3.94,
+"e": 5.46,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 5.5,
+"e": 5.54,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "story",
+"s": 5.62,
+"e": 5.94,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "goes.",
+"s": 6.02,
+"e": 6.9,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Bob",
+"s": 6.98,
+"e": 7.22,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Cobb",
+"s": 7.3,
+"e": 7.7,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "owns",
+"s": 7.78,
+"e": 8.02,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 8.1,
+"e": 8.18,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Brown",
+"s": 8.26,
+"e": 8.5,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Derby,",
+"s": 8.58,
+"e": 9.327,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 9.353,
+"e": 9.38,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 9.5,
+"e": 9.62,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "friend",
+"s": 9.82,
+"e": 10.02,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Sid",
+"s": 10.1,
+"e": 10.34,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Grauman",
+"s": 10.38,
+"e": 10.9,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "is",
+"s": 10.98,
+"e": 11.22,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "hungry.",
+"s": 11.3,
+"e": 12.18,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Cobb",
+"s": 12.28,
+"e": 12.6,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "could",
+"s": 12.68,
+"e": 12.84,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "say",
+"s": 12.92,
+"e": 13.16,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 13.24,
+"e": 13.32,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "kitchen",
+"s": 13.4,
+"e": 13.72,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "is",
+"s": 13.84,
+"e": 13.96,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "done.",
+"s": 14.4,
+"e": 14.893,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 14.947,
+"e": 15.0,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "opens",
+"s": 15.08,
+"e": 15.4,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 15.48,
+"e": 15.56,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "fridge",
+"s": 15.64,
+"e": 15.96,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "instead.",
+"s": 16.04,
+"e": 17.0,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "Lettuce,",
+"s": 17.1,
+"e": 17.82,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "avocado,",
+"s": 17.9,
+"e": 18.94,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "eggs,",
+"s": 19.06,
+"e": 19.66,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "bacon,",
+"s": 19.74,
+"e": 20.38,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "chicken.",
+"s": 20.42,
+"e": 21.42,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "One",
+"s": 21.54,
+"e": 21.66,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "version",
+"s": 21.86,
+"e": 22.06,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "says",
+"s": 22.14,
+"e": 22.46,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "he",
+"s": 22.7,
+"e": 22.86,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "chops",
+"s": 22.9,
+"e": 23.18,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "it",
+"s": 23.3,
+"e": 23.42,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "fine",
+"s": 23.62,
+"e": 23.82,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "for",
+"s": 23.9,
+"e": 24.06,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "Grauman's",
+"s": 24.1,
+"e": 24.7,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "sore",
+"s": 24.74,
+"e": 24.94,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "mouth.",
+"s": 25.02,
+"e": 25.74,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "Grauman",
+"s": 25.84,
+"e": 26.24,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "likes",
+"s": 26.32,
+"e": 26.56,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "it",
+"s": 26.68,
+"e": 26.8,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "so",
+"s": 26.88,
+"e": 27.12,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "much",
+"s": 27.2,
+"e": 27.52,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "that",
+"s": 27.6,
+"e": 27.68,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "he",
+"s": 27.76,
+"e": 27.84,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "comes",
+"s": 28.0,
+"e": 28.16,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "back",
+"s": 28.24,
+"e": 28.4,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 28.48,
+"e": 28.56,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "next",
+"s": 28.64,
+"e": 28.88,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "day",
+"s": 28.96,
+"e": 29.36,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 29.44,
+"e": 29.52,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "asks",
+"s": 29.6,
+"e": 29.92,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "for",
+"s": 29.96,
+"e": 30.0,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 30.08,
+"e": 30.16,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "Cobb",
+"s": 30.24,
+"e": 30.48,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "salad.",
+"s": 30.56,
+"e": 31.44,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "It",
+"s": 31.54,
+"e": 31.7,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "goes",
+"s": 31.78,
+"e": 31.94,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "on",
+"s": 32.02,
+"e": 32.1,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 32.14,
+"e": 32.18,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "menu.",
+"s": 32.26,
+"e": 33.14,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "Some",
+"s": 33.26,
+"e": 33.38,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "say",
+"s": 33.54,
+"e": 33.78,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "his",
+"s": 33.86,
+"e": 34.1,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "chef",
+"s": 34.26,
+"e": 34.42,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "made",
+"s": 34.5,
+"e": 34.66,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "it",
+"s": 34.74,
+"e": 34.82,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "first.",
+"s": 34.9,
+"e": 35.78,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "The",
+"s": 35.86,
+"e": 35.94,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "name",
+"s": 36.18,
+"e": 36.42,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "stayed",
+"s": 36.5,
+"e": 36.82,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "his.",
+"s": 36.9,
+"e": 37.62,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "Cobb",
+"s": 37.72,
+"e": 38.04,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "didn't",
+"s": 38.16,
+"e": 38.36,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 38.44,
+"e": 38.52,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 38.6,
+"e": 38.68,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "hungry",
+"s": 38.76,
+"e": 39.16,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "friend",
+"s": 39.32,
+"e": 39.48,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "wait.",
+"s": 39.56,
+"e": 40.24,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "He",
+"s": 40.28,
+"e": 40.44,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "answered",
+"s": 40.52,
+"e": 40.92,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "with",
+"s": 41.0,
+"e": 41.16,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "what",
+"s": 41.24,
+"e": 41.32,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "he",
+"s": 41.4,
+"e": 41.48,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "had.",
+"s": 41.64,
+"e": 42.28,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "We",
+"s": 42.38,
+"e": 42.54,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "work",
+"s": 42.62,
+"e": 42.86,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 42.98,
+"e": 43.1,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "same",
+"s": 43.26,
+"e": 43.42,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "way.",
+"s": 43.5,
+"e": 44.14,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "Before",
+"s": 44.3,
+"e": 44.46,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "you",
+"s": 44.54,
+"e": 44.62,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "pay",
+"s": 44.7,
+"e": 44.78,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 44.86,
+"e": 44.94,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "thing,",
+"s": 45.02,
+"e": 45.62,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "we",
+"s": 45.66,
+"e": 45.82,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 45.94,
+"e": 46.06,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "the",
+"s": 46.18,
+"e": 46.3,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "first",
+"s": 46.46,
+"e": 46.62,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "version",
+"s": 46.7,
+"e": 47.1,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "of",
+"s": 47.18,
+"e": 47.26,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "your",
+"s": 47.34,
+"e": 47.42,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "homepage.",
+"s": 47.94,
+"e": 48.54,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "Comment",
+"s": 48.64,
+"e": 49.04,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "FIRST,",
+"s": 49.2,
+"e": 49.84,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 49.92,
+"e": 50.08,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "we'll",
+"s": 50.16,
+"e": 50.4,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 50.52,
+"e": 50.64,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "yours.",
+"s": 50.68,
+"e": 51.44,
+"line": 8,
+"voice": "narrator"
+}
+]
+}
