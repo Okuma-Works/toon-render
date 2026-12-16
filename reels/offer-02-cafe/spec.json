@@ -1,0 +1,41 @@
+{
+ "v": 2,
+ "id": "offer-02-cafe",
+ "format": "offer",
+ "stage": "bottom",
+ "title": "A first version for your cafe",
+ "caption": "Run a cafe and still waiting on an agency? We build your homepage first.\n\nA first version made for your business within 48 hours. A free first draft, fixed price, and you pay nothing until you've seen it.\n\nComment FIRST and we'll make yours. okumaworks.com\n\n#homepage #cafe #webdesign",
+ "business": "Little Kiln, a neighbourhood cafe with a bakery (invented)",
+ "sources": ["https://okumaworks.com"],
+ "hook": {
+  "text": "This cafe site exists. Nobody paid yet.",
+  "type": "pattern-interrupt",
+  "frame0": "a cafe homepage building itself in a browser window",
+  "candidates": [
+   {"text": "This cafe site exists. Nobody paid yet.", "type": "pattern-interrupt"},
+   {"text": "Still waiting on an agency for your cafe site?", "type": "call-out"},
+   {"text": "Your cafe's homepage, built before you pay", "type": "cold-open-result"},
+   {"text": "What would your cafe's homepage look like?", "type": "open-loop-question"},
+   {"text": "Agencies make you wait. This cafe didn't.", "type": "bold-claim"}
+  ]
+ },
+ "traits": {"hook_type": "pattern-interrupt", "niche": "cafe", "angle": "the pain of waiting for agencies"},
+ "loops": [
+  "This cafe site exists, nobody paid (how?)",
+  "Agencies make you wait for a first look (how long do we take?)",
+  "A first version within 48 hours (what does it cost?)",
+  "A free first draft, fixed price (and if you don't like it?)",
+  "You pay nothing until you've seen it (how do I get mine?)",
+  "Comment FIRST (closes the loop)"
+ ],
+ "shots": [],
+ "beats": [
+  {"kind": "build", "page": "page.html", "domain": "littlekiln.com", "text": "This cafe site exists. Nobody paid yet.",
+   "say": "This cafe site exists, and nobody has paid for it. Own a cafe? Keep watching."},
+  {"kind": "slam", "text": "Agencies make you wait.", "accent": "wait", "bg": "ink", "say": "Most agencies make you wait just to see a first look."},
+  {"kind": "number", "value": "48", "unit": "h", "label": "to a first version made for your business", "say": "We don't. Within 48 hours, you're looking at a first version made for your cafe."},
+  {"kind": "slam", "text": "A free first draft. Fixed price.", "accent": "free", "bg": "gel", "say": "A free first draft, at a fixed price."},
+  {"kind": "slam", "text": "You pay nothing until you've seen it.", "accent": "nothing", "say": "And you pay nothing until you've seen it."},
+  {"kind": "end", "text": "Comment FIRST", "sub": "We'll make yours. okumaworks.com", "say": "Comment FIRST, and we'll make yours."}
+ ]
+}
