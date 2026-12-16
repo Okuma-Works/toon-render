@@ -1,0 +1,41 @@
+{
+ "v": 2,
+ "id": "build-03-gym",
+ "format": "build",
+ "stage": "middle",
+ "title": "A gym's homepage in five sections",
+ "caption": "A gym homepage in five sections, and every one has a job.\n\nOne promise and one button on top, prices out in the open, a free first step to finish.\n\nThe gym is invented, made for this reel. Save this for your next website.\n\n#webdesign #gym #homepage",
+ "business": "Forge Row, a strength gym by the canal (invented)",
+ "sources": [],
+ "hook": {
+  "text": "A gym homepage in five sections",
+  "type": "number-reveal",
+  "frame0": "an empty browser window, the gym homepage's first section appearing",
+  "candidates": [
+   {"text": "A gym homepage in five sections", "type": "number-reveal"},
+   {"text": "Watch a gym website grow from nothing", "type": "pattern-interrupt"},
+   {"text": "Your gym homepage needs one button", "type": "bold-claim"},
+   {"text": "What goes on a gym homepage?", "type": "open-loop-question"},
+   {"text": "Own a gym? Build your homepage like this", "type": "call-out"}
+  ]
+ },
+ "traits": {"hook_type": "number-reveal", "niche": "gym"},
+ "loops": [
+  "A gym homepage in five sections (which five?)",
+  "Top: one promise, one button (what comes next?)",
+  "Plans with prices (why show them?)",
+  "Hide the price and they bounce (what lowers the fear?)",
+  "A free first day removes the risk (so what is the rule? save it)"
+ ],
+ "shots": [],
+ "beats": [
+  {"kind": "build", "page": "page.html", "domain": "forgerow.com", "text": "A gym homepage in five sections",
+   "say": "A gym with no website yet. Watch it build, and see the job each section does."},
+  {"kind": "slam", "text": "One promise. One button.", "accent": "button", "bg": "gel", "say": "Section one: one promise, one button. Nothing competes."},
+  {"kind": "build", "page": "page.html", "domain": "forgerow.com",
+   "say": "Next, plans with real prices. Gym shoppers fear being trapped, so show what it costs."},
+  {"kind": "slam", "text": "Show the price.", "accent": "price", "say": "Hide the price, and they quietly leave."},
+  {"kind": "slam", "text": "Make the first step free.", "accent": "free", "bg": "ink", "say": "Then make the first step free, so saying yes feels safe."},
+  {"kind": "end", "text": "Save this for your next website.", "sub": "One homepage, built start to finish, every day.", "say": "Save this for your next website."}
+ ]
+}
