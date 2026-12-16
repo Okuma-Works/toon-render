@@ -1,0 +1,44 @@
+{
+ "v": 2,
+ "id": "roast-04-booking",
+ "format": "roast",
+ "stage": "top",
+ "title": "Homepage roast: Booking.com",
+ "caption": "Booking.com brags about 300M+ reviews on its homepage. We scored the page.\n\nThe trust row under the search is strong and the weekend deals show old and new prices. A sign-in popup sits on the search box and the footer is a wall of tiny links.\n\nWhat would you fix first? Follow for the next roast.\n\n#homepage #webdesign #roast",
+ "sources": ["https://www.booking.com/"],
+ "hook": {
+  "text": "Booking.com brags about 300M+ reviews",
+  "type": "number-reveal",
+  "frame0": "Booking.com's real homepage in a browser window, the 'Why Booking.com?' row with '300M+ reviews' marked in green",
+  "candidates": [
+   {"text": "Booking.com brags about 300M+ reviews", "type": "number-reveal"},
+   {"text": "Booking.com's homepage: does it earn 300M+?", "type": "open-loop-question"},
+   {"text": "A popup lands on Booking.com's search box", "type": "pattern-interrupt"},
+   {"text": "Booking.com shows two prices on one hotel", "type": "cold-open-result"},
+   {"text": "Own a hotel? Steal this trust row", "type": "call-out"}
+  ]
+ },
+ "traits": {"hook_type": "number-reveal", "field": "travel", "domain": "booking.com"},
+ "loops": [
+  "Booking.com brags about 300M+ reviews (does the page earn it?)",
+  "A sign-in popup lands on the search box (what should come first?)",
+  "Let them search first (is anything strong?)",
+  "Deals show the old price crossed out (what else is weak?)",
+  "The bottom is a wall of tiny links (so what's the score?)",
+  "6/10 (what would you fix? follow for the next roast)"
+ ],
+ "shots": [{"key": "home", "url": "https://www.booking.com/"}],
+ "beats": [
+  {"kind": "site", "shot": "home", "domain": "booking.com", "text": "Booking.com brags about 300M+ reviews", "mark": {"y": 0.1, "h": 0.052, "good": true, "label": "Proof right under search", "at": 0.5}, "y": [0.06, 0.12],
+   "say": "Booking.com brags about 300 million reviews. Does the homepage earn it?"},
+  {"kind": "site", "shot": "home", "domain": "booking.com", "mark": {"y": 0.067, "h": 0.047, "good": false, "label": "Popup on the search", "at": 0.25}, "y": [0.12, 0.06], "zoom": [1.1, 1.3],
+   "say": "Right away, a sign-in popup lands on the search box. The one thing you came to do."},
+  {"kind": "slam", "text": "Let them search first.", "accent": "search", "bg": "gel", "say": "Let them search first."},
+  {"kind": "site", "shot": "home", "domain": "booking.com", "mark": {"y": 0.617, "h": 0.085, "good": true, "label": "Old price, new price", "at": 0.3}, "y": [0.6, 0.66],
+   "say": "But the weekend deals cross out the old price next to the new one. You feel the saving."},
+  {"kind": "site", "shot": "home", "domain": "booking.com", "mark": {"y": 0.945, "h": 0.05, "good": false, "label": "Wall of tiny links", "at": 0.2}, "y": [0.9, 0.96],
+   "say": "The bottom, though, is a wall of tiny city links. Nobody reads that."},
+  {"kind": "score", "score": "6/10", "line": "Proof up top. Popup in the way.", "say": "Six out of ten. Strong proof, but a popup in the way."},
+  {"kind": "end", "text": "Follow for the next roast", "sub": "One famous homepage, scored, every day.", "say": "Follow for tomorrow's roast. Whose homepage should we do next?"}
+ ]
+}
