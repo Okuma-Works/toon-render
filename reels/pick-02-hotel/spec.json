@@ -1,0 +1,45 @@
+{
+ "v": 2,
+ "id": "pick-02-hotel",
+ "format": "pick",
+ "stage": "top",
+ "title": "Which hotel booking homepage would you use?",
+ "caption": "Two hotel booking sites, two homepages. Which one would you book on?\n\nOne puts plain promises under the search and shows prices on every hotel. The other opens on a flight, with the hotels far down the page.\n\nComment A or B.\n\n#homepage #travel #webdesign",
+ "sources": ["https://www.booking.com/", "https://www.agoda.com/"],
+ "hook": {
+  "text": "Two hotel sites. Which would you book on?",
+  "type": "cold-open-result",
+  "frame0": "Booking.com and Agoda homepages side by side with the question on top",
+  "candidates": [
+   {"text": "Two hotel sites. Which would you book on?", "type": "cold-open-result"},
+   {"text": "Which hotel homepage would you trust?", "type": "open-loop-question"},
+   {"text": "Booking or Agoda? One homepage wins.", "type": "bold-claim"},
+   {"text": "One of these opens on a flight", "type": "pattern-interrupt"},
+   {"text": "Own a hotel? Pick the better homepage", "type": "call-out"}
+  ]
+ },
+ "traits": {"hook_type": "cold-open-result", "source": "real", "field": "hotel"},
+ "loops": [
+  "Two hotel sites, which would you book on? (A or B?)",
+  "Take a second (what's the pick?)",
+  "Our pick: A, Booking.com (why?)",
+  "Plain promises under the search (what else?)",
+  "Prices on every hotel card (and B's problem?)",
+  "B opens on a flight (what's your pick? card asks A or B)"
+ ],
+ "shots": [{"key": "a", "url": "https://www.booking.com/"}, {"key": "b", "url": "https://www.agoda.com/"}],
+ "beats": [
+  {"kind": "split", "text": "Two hotel sites. Which would you book on?", "a": {"shot": "a", "label": "A", "y": 0.28}, "b": {"shot": "b", "label": "B", "y": 0.28},
+   "say": "Two hotel booking sites. Which one would you book on?"},
+  {"kind": "slam", "text": "A or B?", "accent": "B", "bg": "ink", "say": "Take a second. A, or B?"},
+  {"kind": "split", "a": {"shot": "a", "label": "A", "y": 0.3, "zoom": 1.1}, "b": {"shot": "b", "label": "B", "y": 0.3, "zoom": 1.1}, "win": "a", "at": 0.5,
+   "say": "Our pick is A. That's Booking.com. Here's why."},
+  {"kind": "site", "shot": "a", "domain": "booking.com", "mark": {"y": 0.1, "h": 0.052, "good": true, "label": "Four plain promises", "at": 0.3}, "y": [0.06, 0.12],
+   "say": "One. Right under the search, four plain promises. Free cancellation, reviews, support."},
+  {"kind": "site", "shot": "a", "domain": "booking.com", "mark": {"y": 0.617, "h": 0.085, "good": true, "label": "Price on every hotel", "at": 0.3}, "y": [0.6, 0.66],
+   "say": "Two. Every hotel card shows a rating and a price, with the old price crossed out."},
+  {"kind": "site", "shot": "b", "domain": "agoda.com", "mark": {"y": 0.133, "h": 0.1, "good": false, "label": "Flights before hotels", "at": 0.3}, "y": [0.12, 0.2],
+   "say": "And B opens with a flight, so the hotels sit way down the page."},
+  {"kind": "end", "text": "Comment A or B", "sub": "Then send it to someone who books trips.", "say": "Comment A or B. Did we get it right?"}
+ ]
+}
