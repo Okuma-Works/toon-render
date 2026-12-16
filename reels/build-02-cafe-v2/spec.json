@@ -1,0 +1,105 @@
+{
+ "v": 2,
+ "id": "build-02-cafe-v2",
+ "format": "build",
+ "stage": "middle",
+ "title": "A cafe's homepage, built section by section",
+ "caption": "A cafe homepage grows from nothing, and every section has a job.\n\nOne promise and one button on top, prices on the menu, a booking block at the end.\n\nThe cafe is invented, made for this reel. Send this to a cafe owner with no website.\n\n#webdesign #cafe #homepage",
+ "business": "Ember & Oat, a cafe by the station (invented)",
+ "sources": [],
+ "hook": {
+  "text": "Hide the price and they leave",
+  "type": "bold-claim",
+  "frame0": "the dark 'Coffee worth the walk' hero of the cafe homepage already built, the rest of the page growing under the card",
+  "candidates": [
+   {
+    "text": "Hide the price and they leave",
+    "type": "bold-claim"
+   },
+   {
+    "text": "A cafe homepage, built in one go",
+    "type": "cold-open-result"
+   },
+   {
+    "text": "Your cafe's homepage needs one button",
+    "type": "bold-claim"
+   },
+   {
+    "text": "What goes on a cafe homepage?",
+    "type": "open-loop-question"
+   },
+   {
+    "text": "Own a cafe? Your homepage needs these",
+    "type": "call-out"
+   }
+  ]
+ },
+ "traits": {
+  "hook_type": "bold-claim",
+  "niche": "cafe"
+ },
+ "loops": [
+  "Hide the price and they leave (so what does a cafe homepage show first?)",
+  "One promise, one button (then what?)",
+  "The menu with prices (what happens when the price is hidden?)",
+  "Hide it and they quietly leave: show the price (so how does the page end?)",
+  "End on the next step, so a ready visitor never hunts (who is this for? send it)"
+ ],
+ "shots": [],
+ "beats": [
+  {
+   "kind": "build",
+   "page": "page.html",
+   "domain": "emberandoat.com",
+   "text": "Hide the price and they leave",
+   "from": 2,
+   "win": [
+    320,
+    620
+   ],
+   "say": "Hide the price and they leave. So what does a cafe homepage show first?"
+  },
+  {
+   "kind": "build",
+   "page": "page.html",
+   "domain": "emberandoat.com",
+   "from": 1,
+   "to": 2,
+   "win": [
+    170,
+    770
+   ],
+   "say": "One promise, one button. Then what?"
+  },
+  {
+   "kind": "build",
+   "page": "page.html",
+   "domain": "emberandoat.com",
+   "from": 2,
+   "win": [
+    170,
+    770
+   ],
+   "say": "The menu. People decide before they walk in, so what happens when a flat white has no price?"
+  },
+  {
+   "kind": "slam",
+   "text": "Show the price.",
+   "accent": "price",
+   "say": "They quietly leave. So show the price. Now, how does the page end?"
+  },
+  {
+   "kind": "slam",
+   "text": "End on the next step.",
+   "accent": "step",
+   "bg": "ink",
+   "say": "On the next step, so a ready visitor never has to hunt."
+  },
+  {
+   "kind": "end",
+   "text": "Send this to a cafe owner with no website.",
+   "sub": "One homepage, built start to finish, every day.",
+   "say": "Know a cafe owner with no website? Send this to them, and save it for yours."
+  }
+ ]
+}
