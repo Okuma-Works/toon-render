@@ -1,0 +1,48 @@
+{
+ "v": 2,
+ "id": "fact-02-ikea",
+ "format": "fact",
+ "stage": "top",
+ "title": "The table that wouldn't fit in a car",
+ "caption": "A table that wouldn't fit in a car led to IKEA's flat-pack furniture.\n\nGillis Lundgren was taking a table to a photo studio for a catalogue shoot. It didn't fit, so he asked why not take the legs off. IKEA says he didn't invent flat-pack, but he's the one who popularised it.\n\nSend this to someone who runs a business.\n\n#businesshistory #ikea #retail",
+ "sources": [
+  "https://www.ikea.com/ph/en/this-is-ikea/about-us/the-story-of-ikea-flatpacks-puba710ccb0/"
+ ],
+ "hook": {
+  "text": "A table wouldn't fit in his car",
+  "type": "cold-open-result",
+  "frame0": "big hook text over a slowly moving workshop photo",
+  "candidates": [
+   {"text": "A table wouldn't fit in his car", "type": "cold-open-result"},
+   {"text": "IKEA's flat-pack began in a car", "type": "in-medias-res"},
+   {"text": "Why does IKEA furniture come in pieces?", "type": "open-loop-question"},
+   {"text": "He took the legs off a table", "type": "pattern-interrupt"},
+   {"text": "Own a shop? Your problem is your next idea", "type": "call-out"}
+  ]
+ },
+ "traits": {"hook_type": "cold-open-result", "niche": "retail"},
+ "loops": [
+  "A table wouldn't fit in his car (whose car, and why?)",
+  "Gillis Lundgren was taking it to a photo studio for the catalogue (what did he do?)",
+  "Why not take off the legs? (did it matter?)",
+  "It became the start of IKEA's flat-pack furniture (did he invent it?)",
+  "He didn't invent it, he popularised it (so what's the point?)",
+  "Big ideas start as small annoyances (closed)"
+ ],
+ "photos": [
+  {"key": "a", "id": "Carpenter working on an item 4.jpg"},
+  {"key": "b", "id": "Carpenter-tools Beveled-edge-chisel-two-angle-gauges-and-carpenters-pencil-01.jpg"}
+ ],
+ "beats": [
+  {"kind": "photo", "photo": "a", "text": "A table wouldn't fit in his car",
+   "say": "A table wouldn't fit in an IKEA designer's car."},
+  {"kind": "photo", "photo": "b",
+   "say": "Gillis Lundgren was taking it to a photo studio, for the catalogue. It was too big."},
+  {"kind": "slam", "text": "Why not take off the legs?", "accent": "legs", "bg": "gel", "say": "Why not take off the legs?"},
+  {"kind": "slam", "text": "Flat-pack was on its way.", "accent": "Flat-pack", "say": "That small thought became the start of IKEA's flat-pack furniture."},
+  {"kind": "photo", "photo": "a",
+   "say": "He didn't invent flat-pack, by the way. IKEA says he's the one who made it popular."},
+  {"kind": "slam", "text": "Big ideas start as small annoyances.", "accent": "annoyances", "bg": "ink", "say": "Big ideas start as small annoyances."},
+  {"kind": "end", "text": "Send this to someone who runs a business", "sub": "One weird business fact, every week.", "say": "Send this to someone who runs a business."}
+ ]
+}
