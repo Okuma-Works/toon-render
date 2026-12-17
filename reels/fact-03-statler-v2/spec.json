@@ -1,0 +1,132 @@
+{
+ "v": 2,
+ "id": "fact-03-statler-v2",
+ "format": "fact",
+ "stage": "top",
+ "title": "The hotel with 300 bathrooms back to back",
+ "caption": "A hotelier stacked 300 bathrooms back to back, and a bath in every room got cheap.\n\nBuffalo, 1908. Ellsworth Statler opened a hotel with 300 guest rooms and 300 bathrooms. Back-to-back bathrooms meant two baths cost little more than one, and his ad promised \"A Room and a Bath for a Dollar and a Half.\"\n\nSend this to someone who runs a hotel.\n\n#hotels #businesshistory #hospitality",
+ "sources": [
+  "https://www.hospitalitynet.org/opinion/4067846.html"
+ ],
+ "hook": {
+  "text": "He stacked 300 bathrooms back to back",
+  "type": "pattern-interrupt",
+  "frame0": "big hook text over a slowly moving stack of steel pipes",
+  "candidates": [
+   {
+    "text": "He stacked 300 bathrooms back to back",
+    "type": "pattern-interrupt"
+   },
+   {
+    "text": "A room and a bath for $1.50",
+    "type": "number-reveal"
+   },
+   {
+    "text": "Why did hotels once share one bathroom?",
+    "type": "open-loop-question"
+   },
+   {
+    "text": "Hotelier? Your costs hide in the pipes",
+    "type": "call-out"
+   },
+   {
+    "text": "Buffalo, 1908: a bath in every room",
+    "type": "in-medias-res"
+   }
+  ]
+ },
+ "traits": {
+  "hook_type": "pattern-interrupt",
+  "niche": "hospitality"
+ },
+ "loops": [
+  "He stacked 300 bathrooms back to back (why?)",
+  "Buffalo, 1908 (what happened there?)",
+  "Statler opening a hotel with 300 rooms (what was special?)",
+  "Every room got its own bath (how was that affordable?)",
+  "Back to back, two baths cost little more than one (how, in the walls?)",
+  "One plumbing shaft carried pipes, heating and wiring (what did he sell it as?)",
+  "A Room and a Bath for a Dollar and a Half (was it first?)",
+  "Called the first hotel with a private bath in every room (what was the idea?)",
+  "The big idea hid in the pipes (closed)"
+ ],
+ "photos": [
+  {
+   "key": "a",
+   "id": "Symmetric view of the staircase at The Fullerton Hotel Singapore.jpg"
+  },
+  {
+   "key": "b",
+   "id": "1 Hotel Miami Beach May 2015 (41).jpg"
+  },
+  {
+   "key": "c",
+   "id": "Assortment of rusty pipes 1.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "kind": "photo",
+   "photo": "c",
+   "text": "He stacked 300 bathrooms back to back",
+   "say": "He stacked 300 bathrooms back to back."
+  },
+  {
+   "kind": "slam",
+   "text": "Buffalo, 1908.",
+   "accent": "1908",
+   "bg": "ink",
+   "say": "Buffalo, 1908."
+  },
+  {
+   "kind": "photo",
+   "photo": "b",
+   "say": "Ellsworth Statler was opening a hotel with 300 guest rooms."
+  },
+  {
+   "kind": "slam",
+   "text": "Every room. Its own bath.",
+   "accent": "own",
+   "bg": "gel",
+   "say": "Every single one got its own bathroom."
+  },
+  {
+   "kind": "slam",
+   "text": "Two baths. One shaft.",
+   "accent": "One",
+   "bg": "ink",
+   "say": "The catch? Stack them back to back, and two baths cost little more than one."
+  },
+  {
+   "kind": "photo",
+   "photo": "c",
+   "pan": -1,
+   "say": "He designed a plumbing shaft to carry the pipes, the heating and the wiring."
+  },
+  {
+   "kind": "slam",
+   "text": "A Room and a Bath for a Dollar and a Half",
+   "accent": "Bath",
+   "bg": "gel",
+   "say": "His ad promised a room and a bath for a dollar and a half."
+  },
+  {
+   "kind": "photo",
+   "photo": "a",
+   "say": "It's called the first hotel with a private bath in every room."
+  },
+  {
+   "kind": "slam",
+   "text": "The big idea hid in the pipes.",
+   "accent": "pipes",
+   "bg": "ink",
+   "say": "The big idea hid in the pipes."
+  },
+  {
+   "kind": "end",
+   "text": "Send this to someone who runs a hotel",
+   "sub": "One true business story, every day.",
+   "say": "Send this to someone who runs a hotel."
+  }
+ ]
+}
