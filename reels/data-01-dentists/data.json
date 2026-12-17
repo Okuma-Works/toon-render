@@ -1,0 +1,1208 @@
+{
+ "slug": "london-dentists",
+ "who": "London dentists'",
+ "where": "dentists in central London",
+ "date": "2026-12-15",
+ "tags": [
+  [
+   "amenity",
+   "dentist"
+  ]
+ ],
+ "bbox": [
+  51.45,
+  -0.25,
+  51.56,
+  0.02
+ ],
+ "method": "OpenStreetMap listings with a website (Overpass), chains and social pages dropped, fixed shuffle; homepage HTML; Lighthouse CLI, mobile, performance only.",
+ "sites": [
+  {
+   "name": "Notting Hill Dental Clinic",
+   "url": "https://nottinghilldentalclinic.com/",
+   "domain": "nottinghilldentalclinic.com",
+   "page": {
+    "final_url": "https://nottinghilldentalclinic.com/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": 2026
+   },
+   "lh": {
+    "score": 35,
+    "lcp_s": 6.0,
+    "weight_mb": 3.6
+   }
+  },
+  {
+   "name": "Brecknock Dental",
+   "url": "https://brecknockdental.co.uk",
+   "domain": "brecknockdental.co.uk",
+   "page": {
+    "final_url": "https://brecknockdental.co.uk",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": 2026
+   },
+   "lh": {
+    "score": 55,
+    "lcp_s": 5.5,
+    "weight_mb": 1.4
+   }
+  },
+  {
+   "name": "Lister House Endodontic and Restorative Dental Centre",
+   "url": "https://www.oasisdentalcare.co.uk/platinum/lister-house-dental/",
+   "domain": "oasisdentalcare.co.uk",
+   "page_error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "name": "Kensal Dental",
+   "url": "http://www.kensaldental.com/",
+   "domain": "kensaldental.com",
+   "page_error": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "name": "Dulwich Dental Office",
+   "url": "https://www.dulwichdentaloffice.com/",
+   "domain": "dulwichdentaloffice.com",
+   "page": {
+    "final_url": "https://dulwichdentaloffice.com/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": 2026
+   },
+   "lh": {
+    "score": 24,
+    "lcp_s": 22.6,
+    "weight_mb": 3.4
+   }
+  },
+  {
+   "name": "Fulham Dental Centre",
+   "url": "https://www.fulhamdentalcentre.co.uk/",
+   "domain": "fulhamdentalcentre.co.uk",
+   "page": {
+    "final_url": "https://www.fulhamdentalcentre.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": 2026
+   },
+   "lh": {
+    "score": 44,
+    "lcp_s": 8.5,
+    "weight_mb": 1.4
+   }
+  },
+  {
+   "name": "Kindandental 2",
+   "url": "http://www.kindandental.com",
+   "domain": "kindandental.com",
+   "page": {
+    "final_url": "http://www.kindandental.com",
+    "https": false,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": 2021
+   },
+   "lh_error": "Command '['/opt/hostedtoolcache/node/22.23.5/x64/bin/lighthouse', 'http://www.kindandental.com', '--only-categories=perf"
+  },
+  {
+   "name": "Scarsdale Dental & Implant Clinic",
+   "url": "https://www.scarsdaledental.co.uk/",
+   "domain": "scarsdaledental.co.uk",
+   "page": {
+    "final_url": "https://www.scarsdaledental.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": null
+   },
+   "lh": {
+    "score": 39,
+    "lcp_s": 17.7,
+    "weight_mb": 3.1
+   }
+  },
+  {
+   "name": "Bishops Park Dental Care",
+   "url": "https://bpdc.co.uk/",
+   "domain": "bpdc.co.uk",
+   "page": {
+    "final_url": "https://bpdc.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": null
+   },
+   "lh": {
+    "score": 66,
+    "lcp_s": 7.8,
+    "weight_mb": 2.2
+   }
+  },
+  {
+   "name": "SW1 Dental Studio",
+   "url": "https://www.sw1dentalstudio.co.uk/",
+   "domain": "sw1dentalstudio.co.uk",
+   "page": {
+    "final_url": "https://www.sw1dentalstudio.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": null
+   },
+   "lh": {
+    "score": 38,
+    "lcp_s": 7.2,
+    "weight_mb": 5.8
+   }
+  },
+  {
+   "name": "NW Smiles",
+   "url": "http://www.nwsmiles.co.uk/",
+   "domain": "nwsmiles.co.uk",
+   "page": {
+    "final_url": "https://nwsmiles.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": false,
+    "booking": true,
+    "footer_year": null
+   },
+   "lh": {
+    "score": 68,
+    "lcp_s": 6.0,
+    "weight_mb": 1.8
+   }
+  },
+  {
+   "name": "Bridge Dental",
+   "url": "https://www.bridgedental.com/",
+   "domain": "bridgedental.com",
+   "page": {
+    "final_url": "https://bridgedental.com/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": 2026
+   },
+   "lh": {
+    "score": 68,
+    "lcp_s": 5.1,
+    "weight_mb": 1.4
+   }
+  },
+  {
+   "name": "Battersea Smiles",
+   "url": "https://www.batterseasmiles.co.uk/",
+   "domain": "batterseasmiles.co.uk",
+   "page": {
+    "final_url": "https://www.batterseasmiles.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": 2026
+   },
+   "lh": {
+    "score": 84,
+    "lcp_s": 3.9,
+    "weight_mb": 0.9
+   }
+  },
+  {
+   "name": "Complex Smile Implant Centre",
+   "url": "https://www.complexsmile.co.uk/",
+   "domain": "complexsmile.co.uk",
+   "page": {
+    "final_url": "https://dentalatelier.london/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": null
+   },
+   "lh": {
+    "score": 28,
+    "lcp_s": 11.2,
+    "weight_mb": 4.4
+   }
+  },
+  {
+   "name": "Smile Solutions",
+   "url": "https://smilesolutionslondon.co.uk/",
+   "domain": "smilesolutionslondon.co.uk",
+   "page": {
+    "final_url": "https://smilesolutionslondon.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": 2026
+   },
+   "lh": {
+    "score": 41,
+    "lcp_s": 10.0,
+    "weight_mb": 4.1
+   }
+  },
+  {
+   "name": "AF Dental",
+   "url": "https://www.afdentalhackney.com/",
+   "domain": "afdentalhackney.com",
+   "page_error": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)>"
+  },
+  {
+   "name": "Fulham Dental Care",
+   "url": "https://fulhamdentalcare.co.uk/",
+   "domain": "fulhamdentalcare.co.uk",
+   "page": {
+    "final_url": "https://fulhamdentalcare.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": 2026
+   },
+   "lh": {
+    "score": 66,
+    "lcp_s": 14.6,
+    "weight_mb": 2.6
+   }
+  },
+  {
+   "name": "London Dental Specialists",
+   "url": "https://www.London-Dental-Specialists.co.uk",
+   "domain": "london-dental-specialists.co.uk",
+   "page": {
+    "final_url": "https://london-dental-specialists.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": null
+   },
+   "lh": {
+    "score": 21,
+    "lcp_s": 9.9,
+    "weight_mb": 3.7
+   }
+  },
+  {
+   "name": "The Dental Spa",
+   "url": "https://www.dentalspaputney.co.uk/",
+   "domain": "dentalspaputney.co.uk",
+   "page": {
+    "final_url": "https://www.dentalspaputney.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": 2026
+   },
+   "lh": {
+    "score": 37,
+    "lcp_s": 21.5,
+    "weight_mb": 4.6
+   }
+  },
+  {
+   "name": "Dental Surgery",
+   "url": "https://www.lemoge.co.uk/",
+   "domain": "lemoge.co.uk",
+   "page": {
+    "final_url": "https://lemoge.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": 2026
+   },
+   "lh": {
+    "score": 60,
+    "lcp_s": 3.6,
+    "weight_mb": 1.3
+   }
+  },
+  {
+   "name": "Greenwich Dental Health",
+   "url": "https://www.greenwichdentalhealth.co.uk/",
+   "domain": "greenwichdentalhealth.co.uk",
+   "page": {
+    "final_url": "https://www.greenwichdentalhealth.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": 2026
+   },
+   "lh": {
+    "score": 33,
+    "lcp_s": 27.3,
+    "weight_mb": 4.0
+   }
+  },
+  {
+   "name": "Golborne Dental Care",
+   "url": "https://www.golbornedentalcare.com/",
+   "domain": "golbornedentalcare.com",
+   "page": {
+    "final_url": "https://www.golbornedentalcare.com/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": null
+   },
+   "lh_error": "Command '['/opt/hostedtoolcache/node/22.23.5/x64/bin/lighthouse', 'https://www.golbornedentalcare.com/', '--only-categor"
+  },
+  {
+   "name": "The Meridian Dental Practice",
+   "url": "http://dentistgreenwich.co.uk/",
+   "domain": "dentistgreenwich.co.uk",
+   "page": {
+    "final_url": "http://dentistgreenwich.co.uk/",
+    "https": false,
+    "viewport": true,
+    "tel": false,
+    "booking": true,
+    "footer_year": 2015
+   },
+   "lh_error": "Command '['/opt/hostedtoolcache/node/22.23.5/x64/bin/lighthouse', 'http://dentistgreenwich.co.uk/', '--only-categories=p"
+  },
+  {
+   "name": "The Behrens Dental Practice",
+   "url": "https://behrensdentalpractice.com/",
+   "domain": "behrensdentalpractice.com",
+   "page": {
+    "final_url": "https://behrensdentalpractice.com/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": 2026
+   },
+   "lh": {
+    "score": 51,
+    "lcp_s": 4.7,
+    "weight_mb": 1.5
+   }
+  },
+  {
+   "name": "NHS Dentist",
+   "url": "https://www.nhsdentist.com/",
+   "domain": "nhsdentist.com",
+   "page": {
+    "final_url": "https://www.nhsdentist.com/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": 2018
+   },
+   "lh": {
+    "score": 60,
+    "lcp_s": 2.8,
+    "weight_mb": 6.3
+   }
+  },
+  {
+   "name": "Hermes London Dental Clinic",
+   "url": "https://hermeslondondentalclinic.com",
+   "domain": "hermeslondondentalclinic.com",
+   "page": {
+    "final_url": "https://hermeslondondentalclinic.com",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": null
+   },
+   "lh": {
+    "score": 71,
+    "lcp_s": 3.5,
+    "weight_mb": 1.0
+   }
+  },
+  {
+   "name": "Chrysanth Dental Care",
+   "url": "https://www.chrysanth.london/",
+   "domain": "chrysanth.london",
+   "page": {
+    "final_url": "https://chrysanth.london/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": 2026
+   },
+   "lh": {
+    "score": 74,
+    "lcp_s": 7.2,
+    "weight_mb": 1.0
+   }
+  },
+  {
+   "name": "W9 Dental Health",
+   "url": "https://www.w9dentalhealth.co.uk/",
+   "domain": "w9dentalhealth.co.uk",
+   "page": {
+    "final_url": "https://www.w9dentalhealth.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": null
+   },
+   "lh": {
+    "score": 58,
+    "lcp_s": 11.9,
+    "weight_mb": 2.1
+   }
+  },
+  {
+   "name": "Keep Smiling Dental Practice",
+   "url": "https://www.keepsmilinguk.co.uk/",
+   "domain": "keepsmilinguk.co.uk",
+   "page": {
+    "final_url": "https://www.keepsmilinguk.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": null
+   },
+   "lh": {
+    "score": 76,
+    "lcp_s": 4.2,
+    "weight_mb": 0.3
+   }
+  },
+  {
+   "name": "The Fulham Dentist",
+   "url": "https://www.thefulhamdentist.co.uk/",
+   "domain": "thefulhamdentist.co.uk",
+   "page": {
+    "final_url": "https://www.thefulhamdentist.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": false,
+    "booking": true,
+    "footer_year": null
+   },
+   "lh": {
+    "score": 62,
+    "lcp_s": 4.5,
+    "weight_mb": 1.5
+   }
+  },
+  {
+   "name": "Abi Dental Care",
+   "url": "https://www.abidental.co.uk/",
+   "domain": "abidental.co.uk",
+   "page": {
+    "final_url": "https://abidental.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": null
+   },
+   "lh": {
+    "score": 83,
+    "lcp_s": 3.4,
+    "weight_mb": 0.3
+   }
+  },
+  {
+   "name": "Dentist @ W2",
+   "url": "https://www.dentistw2.co.uk/",
+   "domain": "dentistw2.co.uk",
+   "page": {
+    "final_url": "https://paddingtonsmiles.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": 2026
+   },
+   "lh_error": "Command '['/opt/hostedtoolcache/node/22.23.5/x64/bin/lighthouse', 'https://paddingtonsmiles.co.uk/', '--only-categories="
+  },
+  {
+   "name": "The Dental Practice",
+   "url": "http://www.thedentalpractice.info",
+   "domain": "thedentalpractice.info",
+   "page": {
+    "final_url": "http://www.thedentalpractice.info",
+    "https": false,
+    "viewport": false,
+    "tel": false,
+    "booking": false,
+    "footer_year": null
+   },
+   "lh": {
+    "score": 76,
+    "lcp_s": 3.7,
+    "weight_mb": 0.2
+   }
+  },
+  {
+   "name": "Dentist By The Green",
+   "url": "https://dentistbythegreen.co.uk/",
+   "domain": "dentistbythegreen.co.uk",
+   "page": {
+    "final_url": "https://www.dentistbythegreen.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": null
+   },
+   "lh": {
+    "score": 47,
+    "lcp_s": 7.7,
+    "weight_mb": 1.4
+   }
+  },
+  {
+   "name": "Moira Wong Orthodontics",
+   "url": "https://moirawongorthodontics.co.uk/",
+   "domain": "moirawongorthodontics.co.uk",
+   "page": {
+    "final_url": "https://moirawongorthodontics.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": 2026
+   },
+   "lh": {
+    "score": 33,
+    "lcp_s": 6.8,
+    "weight_mb": 4.0
+   }
+  },
+  {
+   "name": "Maidavale Dentist",
+   "url": "https://maidavaledentist.co.uk/",
+   "domain": "maidavaledentist.co.uk",
+   "page": {
+    "final_url": "https://maidavaledentist.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": 2026
+   },
+   "lh": {
+    "score": 32,
+    "lcp_s": 31.8,
+    "weight_mb": 5.2
+   }
+  },
+  {
+   "name": "Chelsea Dental Studio",
+   "url": "https://chelseadentalstudio.co.uk",
+   "domain": "chelseadentalstudio.co.uk",
+   "page": {
+    "final_url": "https://chelseadentalstudio.co.uk",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": null
+   },
+   "lh": {
+    "score": 100,
+    "lcp_s": 1.3,
+    "weight_mb": 0.3
+   }
+  },
+  {
+   "name": "William Place Dental Aesthetics",
+   "url": "https://www.williamplacedental.co.uk/",
+   "domain": "williamplacedental.co.uk",
+   "page": {
+    "final_url": "https://www.williamplacedental.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": 2026
+   },
+   "lh": {
+    "score": 92,
+    "lcp_s": 3.3,
+    "weight_mb": 0.4
+   }
+  },
+  {
+   "name": "SmileUp Dental",
+   "url": "https://smileupdental.co.uk",
+   "domain": "smileupdental.co.uk",
+   "page": {
+    "final_url": "https://smileupdental.co.uk",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": null
+   },
+   "lh_error": "'numericValue'"
+  },
+  {
+   "name": "Keith Burns Associates",
+   "url": "https://keithburnsdentist.co.uk/",
+   "domain": "keithburnsdentist.co.uk",
+   "page": {
+    "final_url": "https://metrosmile.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": 2025
+   },
+   "lh_error": "Command '['/opt/hostedtoolcache/node/22.23.5/x64/bin/lighthouse', 'https://metrosmile.co.uk/', '--only-categories=perfor"
+  },
+  {
+   "name": "38 Devonshire Street",
+   "url": "https://38devonshirestreet.co.uk/",
+   "domain": "38devonshirestreet.co.uk",
+   "page": {
+    "final_url": "https://38devonshirestreet.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": 2026
+   },
+   "lh": {
+    "score": 51,
+    "lcp_s": 4.5,
+    "weight_mb": 2.5
+   }
+  },
+  {
+   "name": "E-Line Orthodontics",
+   "url": "https://elineorthodontics.com/",
+   "domain": "elineorthodontics.com",
+   "page": {
+    "final_url": "https://elineorthodontics.com/",
+    "https": true,
+    "viewport": true,
+    "tel": false,
+    "booking": true,
+    "footer_year": null
+   },
+   "lh": {
+    "score": 6,
+    "lcp_s": 20.6,
+    "weight_mb": 5.8
+   }
+  },
+  {
+   "name": "Esthetique",
+   "url": "https://www.esthetique.org.uk/",
+   "domain": "esthetique.org.uk",
+   "page_error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  {
+   "name": "Greenwich Dental Practice",
+   "url": "https://www.greenwichdental.uk/",
+   "domain": "greenwichdental.uk",
+   "page_error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>"
+  },
+  {
+   "name": "Dental Beauty",
+   "url": "https://dentalbeautydulwich.co.uk/",
+   "domain": "dentalbeautydulwich.co.uk",
+   "page": {
+    "final_url": "https://dentalbeautydulwich.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": 2026
+   },
+   "lh": {
+    "score": 8,
+    "lcp_s": 20.7,
+    "weight_mb": 6.6
+   }
+  },
+  {
+   "name": "iCare Dental",
+   "url": "https://www.icaredental.co.uk/",
+   "domain": "icaredental.co.uk",
+   "page": {
+    "final_url": "https://icaredental.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": 2026
+   },
+   "lh": {
+    "score": 27,
+    "lcp_s": 13.2,
+    "weight_mb": 3.0
+   }
+  },
+  {
+   "name": "Bhuva Dental Care",
+   "url": "https://www.bhuvadentalcare.co.uk/",
+   "domain": "bhuvadentalcare.co.uk",
+   "page_error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  {
+   "name": "The Cosmic Dental Gallery",
+   "url": "https://www.thecosmeticdentalgallery.co.uk/",
+   "domain": "thecosmeticdentalgallery.co.uk",
+   "page": {
+    "final_url": "https://thecosmeticdentalgallery.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": 2025
+   },
+   "lh": {
+    "score": 48,
+    "lcp_s": 4.5,
+    "weight_mb": 8.0
+   }
+  },
+  {
+   "name": "Irmadent",
+   "url": "https://www.irmadent.co.uk/",
+   "domain": "irmadent.co.uk",
+   "page": {
+    "final_url": "https://irmadent.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": false,
+    "booking": true,
+    "footer_year": 2026
+   },
+   "lh_error": "Command '['/opt/hostedtoolcache/node/22.23.5/x64/bin/lighthouse', 'https://irmadent.co.uk/', '--only-categories=performa"
+  },
+  {
+   "name": "Blue Dental Care",
+   "url": "https://bluedentalcare.co.uk",
+   "domain": "bluedentalcare.co.uk",
+   "page": {
+    "final_url": "https://bluedentalcare.co.uk",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": null
+   },
+   "lh": {
+    "score": 100,
+    "lcp_s": 1.6,
+    "weight_mb": 0.6
+   }
+  },
+  {
+   "name": "128 Harley Street Dental Clinic",
+   "url": "https://www.128harleystreetdentalclinic.co.uk/",
+   "domain": "128harleystreetdentalclinic.co.uk",
+   "page": {
+    "final_url": "https://www.128harleystreetdentalclinic.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": null
+   },
+   "lh": {
+    "score": 48,
+    "lcp_s": 9.1,
+    "weight_mb": 2.8
+   }
+  },
+  {
+   "name": "St. John's Wood Orthodontic Clinic",
+   "url": "https://www.orthodontist.co.uk/",
+   "domain": "orthodontist.co.uk",
+   "page": {
+    "final_url": "https://www.orthodontist.co.uk/",
+    "https": true,
+    "viewport": false,
+    "tel": false,
+    "booking": true,
+    "footer_year": null
+   },
+   "lh": {
+    "score": 82,
+    "lcp_s": 3.6,
+    "weight_mb": 0.2
+   }
+  },
+  {
+   "name": "Oracare Dental",
+   "url": "https://www.oracaredental.co.uk/",
+   "domain": "oracaredental.co.uk",
+   "page": {
+    "final_url": "https://oracaredental.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": null
+   },
+   "lh": {
+    "score": 56,
+    "lcp_s": 15.4,
+    "weight_mb": 2.3
+   }
+  },
+  {
+   "name": "Envy Smile",
+   "url": "https://www.envysmile.co.uk/",
+   "domain": "envysmile.co.uk",
+   "page": {
+    "final_url": "https://www.envysmile.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": null
+   },
+   "lh_error": "Command '['/opt/hostedtoolcache/node/22.23.5/x64/bin/lighthouse', 'https://www.envysmile.co.uk/', '--only-categories=per"
+  },
+  {
+   "name": "Maida Smiles",
+   "url": "https://maidasmiles.co.uk/",
+   "domain": "maidasmiles.co.uk",
+   "page": {
+    "final_url": "https://maidasmiles.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": 2026
+   },
+   "lh": {
+    "score": 42,
+    "lcp_s": 6.4,
+    "weight_mb": 13.0
+   }
+  },
+  {
+   "name": "Oakwood Dental Practice",
+   "url": "https://www.oakwooddental.co.uk/",
+   "domain": "oakwooddental.co.uk",
+   "page": {
+    "final_url": "https://www.oakwooddental.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": null
+   },
+   "lh": {
+    "score": 53,
+    "lcp_s": 13.0,
+    "weight_mb": 3.0
+   }
+  },
+  {
+   "name": "Chelsea Dental Lounge",
+   "url": "http://chelseadentalgroup.co.uk/",
+   "domain": "chelseadentalgroup.co.uk",
+   "page": {
+    "final_url": "http://chelseadentalgroup.co.uk/",
+    "https": false,
+    "viewport": false,
+    "tel": false,
+    "booking": false,
+    "footer_year": null
+   },
+   "lh_error": "Command '['/opt/hostedtoolcache/node/22.23.5/x64/bin/lighthouse', 'http://chelseadentalgroup.co.uk/', '--only-categories"
+  },
+  {
+   "name": "Predent Dental Clinic",
+   "url": "https://predentdentistkensington.co.uk/",
+   "domain": "predentdentistkensington.co.uk",
+   "page": {
+    "final_url": "https://predentdentistkensington.co.uk/",
+    "https": true,
+    "viewport": false,
+    "tel": false,
+    "booking": false,
+    "footer_year": null
+   },
+   "lh": {
+    "score": 96,
+    "lcp_s": 2.1,
+    "weight_mb": 0.0
+   }
+  },
+  {
+   "name": "InnovaDent Dental Clinic",
+   "url": "https://www.innovadent.co.uk/",
+   "domain": "innovadent.co.uk",
+   "page": {
+    "final_url": "https://www.innovadent.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": 2026
+   },
+   "lh": {
+    "score": 29,
+    "lcp_s": 13.6,
+    "weight_mb": 3.1
+   }
+  },
+  {
+   "name": "Practice on the Hill",
+   "url": "https://practiceonthehill.co.uk/",
+   "domain": "practiceonthehill.co.uk",
+   "page_error": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "name": "Ravenscourt Dental Practice",
+   "url": "https://rdpholistic.co.uk/",
+   "domain": "rdpholistic.co.uk",
+   "page": {
+    "final_url": "https://rdpholistic.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": 2026
+   },
+   "lh": {
+    "score": 28,
+    "lcp_s": 26.5,
+    "weight_mb": 2.9
+   }
+  },
+  {
+   "name": "The Baker Street Dental Clinic",
+   "url": "https://www.bakerstreetdental.com/",
+   "domain": "bakerstreetdental.com",
+   "page": {
+    "final_url": "https://www.bakerstreetdental.com/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": 2026
+   },
+   "lh": {
+    "score": 67,
+    "lcp_s": 5.5,
+    "weight_mb": 0.8
+   }
+  },
+  {
+   "name": "Bloomsbury Dental Practice",
+   "url": "https://www.bloomsburydental.co.uk/",
+   "domain": "bloomsburydental.co.uk",
+   "page": {
+    "final_url": "https://www.bloomsburydental.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": false,
+    "booking": true,
+    "footer_year": null
+   },
+   "lh": {
+    "score": 61,
+    "lcp_s": 11.3,
+    "weight_mb": 2.0
+   }
+  },
+  {
+   "name": "Aspire Dental Clinic",
+   "url": "https://www.aspire-dental.com/",
+   "domain": "aspire-dental.com",
+   "page": {
+    "final_url": "https://aspire-dental.com/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": null
+   },
+   "lh_error": "Command '['/opt/hostedtoolcache/node/22.23.5/x64/bin/lighthouse', 'https://aspire-dental.com/', '--only-categories=perfo"
+  },
+  {
+   "name": "Kensal Rise Dental Practise",
+   "url": "https://kensalrisedental.com",
+   "domain": "kensalrisedental.com",
+   "page": {
+    "final_url": "https://kensalrisedental.com",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": null
+   },
+   "lh": {
+    "score": 92,
+    "lcp_s": 3.1,
+    "weight_mb": 1.0
+   }
+  },
+  {
+   "name": "SmileMore Dental Care",
+   "url": "https://www.smilemoredentalcare.com/",
+   "domain": "smilemoredentalcare.com",
+   "page": {
+    "final_url": "https://www.smilemoredentalcare.com/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": 2026
+   },
+   "lh": {
+    "score": 33,
+    "lcp_s": 17.3,
+    "weight_mb": 2.8
+   }
+  },
+  {
+   "name": "KT Dental",
+   "url": "https://ktdental.co.uk",
+   "domain": "ktdental.co.uk",
+   "page": {
+    "final_url": "https://www.ktdental.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": 2026
+   },
+   "lh_error": "Command '['/opt/hostedtoolcache/node/22.23.5/x64/bin/lighthouse', 'https://www.ktdental.co.uk/', '--only-categories=perf"
+  },
+  {
+   "name": "Number 1 Dental Clinic",
+   "url": "http://www.no1dentalclinic.co.uk/",
+   "domain": "no1dentalclinic.co.uk",
+   "page": {
+    "final_url": "http://www.no1dentalclinic.co.uk/",
+    "https": false,
+    "viewport": false,
+    "tel": false,
+    "booking": false,
+    "footer_year": null
+   },
+   "lh_error": "Command '['/opt/hostedtoolcache/node/22.23.5/x64/bin/lighthouse', 'http://www.no1dentalclinic.co.uk/', '--only-categorie"
+  },
+  {
+   "name": "Shirland Dental Practice",
+   "url": "https://www.shirlanddentalpractice.co.uk/",
+   "domain": "shirlanddentalpractice.co.uk",
+   "page": {
+    "final_url": "https://www.shirlanddentalpractice.co.uk/",
+    "https": true,
+    "viewport": true,
+    "tel": false,
+    "booking": true,
+    "footer_year": 2026
+   },
+   "lh": {
+    "score": 19,
+    "lcp_s": 20.7,
+    "weight_mb": 7.5
+   }
+  },
+  {
+   "name": "One Dental",
+   "url": "https://onedentaluk.com/",
+   "domain": "onedentaluk.com",
+   "page": {
+    "final_url": "https://onedentaluk.com/",
+    "https": true,
+    "viewport": true,
+    "tel": true,
+    "booking": true,
+    "footer_year": 2025
+   },
+   "lh": {
+    "score": 50,
+    "lcp_s": 3.3,
+    "weight_mb": 12.7
+   }
+  }
+ ],
+ "stats": {
+  "slow_lcp": {
+   "short": "Over 4 s to load on a phone",
+   "value": 75,
+   "unit": "%",
+   "n": 51,
+   "label": "of 51 London dentists' websites take over 4 seconds to show their main content on a phone"
+  },
+  "poor_score": {
+   "short": "Lighthouse phone score under 50",
+   "value": 45,
+   "unit": "%",
+   "n": 51,
+   "label": "of 51 London dentists' websites score under 50 out of 100 on Google's Lighthouse phone speed test"
+  },
+  "median_lcp": {
+   "short": "Median load time on a phone",
+   "value": 7.2,
+   "unit": "s",
+   "n": 51,
+   "label": "median time for London dentists' websites to show their main content on a phone (51 tested)"
+  },
+  "heavy": {
+   "short": "Homepage over 3 MB",
+   "value": 37,
+   "unit": "%",
+   "n": 51,
+   "label": "of 51 London dentists' homepages make a phone download more than 3 MB"
+  },
+  "no_tel": {
+   "short": "No tap-to-call link",
+   "value": 19,
+   "unit": "%",
+   "n": 63,
+   "label": "of 63 London dentists' websites have no tap-to-call link"
+  },
+  "no_https": {
+   "short": "No https",
+   "value": 8,
+   "unit": "%",
+   "n": 63,
+   "label": "of 63 London dentists' websites still load without a secure https connection"
+  },
+  "no_viewport": {
+   "short": "Not set up for phones",
+   "value": 8,
+   "unit": "%",
+   "n": 63,
+   "label": "of 63 London dentists' websites aren't set up to fit a phone screen"
+  },
+  "old_footer": {
+   "short": "Footer year 2024 or older",
+   "value": 9,
+   "unit": "%",
+   "n": 34,
+   "label": "of 34 London dentists' websites with a copyright year in the footer show 2024 or older"
+  }
+ },
+ "source_line": "Okuma Works test, 15 Dec 2026: dentists in central London, websites listed on OpenStreetMap; speed by Google Lighthouse (mobile)."
+}

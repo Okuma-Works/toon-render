@@ -1,0 +1,36 @@
+{
+ "v": 2,
+ "id": "data-01-dentists",
+ "format": "data",
+ "stage": "top",
+ "title": "London dentists' websites, tested on a phone",
+ "caption": "We tested 51 London dentists' websites on a phone, and 75% were slow to show anything useful.\n\nWe used Google's Lighthouse phone speed test on each homepage, from dentists listed with a website on OpenStreetMap (chains and social pages left out). The businesses aren't named.\n\nSend this to a dentist you know.\n\n#dentist #websitespeed #webdesign",
+ "sources": [],
+ "data": {"set": "london-dentists"},
+ "hook": {
+  "text": "51 London dentist sites. 75% were slow.",
+  "type": "cold-open-result",
+  "frame0": "the big 75% counting up with the hook above it",
+  "candidates": [
+   {"text": "51 London dentist sites. 75% were slow.", "type": "cold-open-result"},
+   {"text": "We tested 51 dentist sites. Ouch.", "type": "pattern-interrupt"},
+   {"text": "How slow is your dentist's website?", "type": "open-loop-question"},
+   {"text": "Most London dentist sites fail on a phone", "type": "bold-claim"},
+   {"text": "Own a clinic? Check this on your phone", "type": "call-out"}
+  ]
+ },
+ "traits": {"hook_type": "cold-open-result", "stat": "slow_lcp"},
+ "loops": [
+  "51 London dentist sites, 75% slow (how did we test?)",
+  "We opened each one on a phone (what's the cost of slow?)",
+  "Slow means people leave (what's the fix?)",
+  "Test yours on your phone (send this to a dentist)"
+ ],
+ "beats": [
+  {"kind": "slam", "text": "51 London dentist sites. 75% were slow.", "accent": "slow", "say": "We tested 51 London dentist sites. 75 percent were slow."},
+  {"kind": "number", "stat": "slow_lcp", "bars": ["poor_score", "heavy"], "say": "Google's own phone test, on every homepage. Three in four made you wait."},
+  {"kind": "slam", "text": "Slow means people leave.", "accent": "leave", "bg": "gel", "say": "And on a phone, slow means people leave. Before they ever see the booking button."},
+  {"kind": "slam", "text": "Test yours on your phone.", "accent": "yours", "bg": "ink", "say": "So open your own site on your phone right now. Count the wait."},
+  {"kind": "end", "text": "Send this to a dentist", "sub": "A new test of real business websites every week.", "say": "Send this to a dentist you know."}
+ ]
+}
