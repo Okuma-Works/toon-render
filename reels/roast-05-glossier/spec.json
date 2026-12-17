@@ -1,0 +1,44 @@
+{
+ "v": 2,
+ "id": "roast-05-glossier",
+ "format": "roast",
+ "stage": "top",
+ "title": "Homepage roast: Glossier",
+ "caption": "Does Glossier's homepage look as good as its products? We scored it.\n\nA signup popup covers the page the second you land, but the fragrance cards show price, size and Add to bag with no extra clicks. The footer is a lot of tiny links.\n\nWhat would you fix first? Follow for the next roast.\n\n#homepage #webdesign #roast",
+ "sources": ["https://www.glossier.com/"],
+ "hook": {
+  "text": "Does Glossier's homepage match its products?",
+  "type": "open-loop-question",
+  "frame0": "Glossier's real homepage in a browser window, the fragrance sale hero at the top",
+  "candidates": [
+   {"text": "Does Glossier's homepage match its products?", "type": "open-loop-question"},
+   {"text": "Glossier shows a popup before any product", "type": "cold-open-result"},
+   {"text": "A beauty brand hides its own sale", "type": "pattern-interrupt"},
+   {"text": "Glossier's fragrance cards beat most shops", "type": "bold-claim"},
+   {"text": "Sell beauty online? Steal this product card", "type": "call-out"}
+  ]
+ },
+ "traits": {"hook_type": "open-loop-question", "field": "beauty", "domain": "glossier.com"},
+ "loops": [
+  "Does Glossier's homepage match its products? (does it?)",
+  "A popup asks for an email before any product (is the rest better?)",
+  "Products first, email second (is anything strong?)",
+  "The cards show price, size and Add to bag (what is weak?)",
+  "The footer is tiny links (so what's the score?)",
+  "6/10 (what would you fix? follow for the next roast)"
+ ],
+ "shots": [{"key": "home", "url": "https://www.glossier.com/"}],
+ "beats": [
+  {"kind": "site", "shot": "home", "domain": "glossier.com", "text": "Does Glossier's homepage match its products?", "y": [0, 0.05], "zoom": [1, 1.12],
+   "say": "Glossier's products look amazing. Does the homepage keep up?"},
+  {"kind": "site", "shot": "home", "domain": "glossier.com", "mark": {"y": 0.045, "h": 0.115, "good": false, "label": "Popup before products", "at": 0.25}, "y": [0.08, 0.1], "zoom": [1.1, 1.3],
+   "say": "First thing you get is a popup asking for your email. The fragrance sale sits dimmed behind it."},
+  {"kind": "slam", "text": "Products first. Email second.", "accent": "first", "bg": "gel", "say": "Products first. Email second."},
+  {"kind": "site", "shot": "home", "domain": "glossier.com", "mark": {"y": 0.19, "h": 0.13, "good": true, "label": "Price, size, Add to bag", "at": 0.3}, "y": [0.2, 0.26],
+   "say": "But scroll, and the product cards are great. Price, size, add to bag, all right there."},
+  {"kind": "site", "shot": "home", "domain": "glossier.com", "mark": {"y": 0.835, "h": 0.075, "good": false, "label": "Tiny footer links", "at": 0.2}, "y": [0.78, 0.86],
+   "say": "The footer, though, is a pile of tiny links. Nobody reads that."},
+  {"kind": "score", "score": "6/10", "line": "Lovely cards. Pushy popup.", "say": "Six out of ten. Lovely product cards, pushy popup."},
+  {"kind": "end", "text": "Follow for the next roast", "sub": "One famous homepage, scored, every day.", "say": "Follow for tomorrow's roast. Whose homepage should we do next?"}
+ ]
+}
