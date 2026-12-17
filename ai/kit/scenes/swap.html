@@ -1,0 +1,64 @@
+<template>
+  <!-- swap: a proposal sheet slides in on cue proposal and sits there; on cue work a homepage plate (a first version) slams in from the right,
+       knocks the sheet off to the left, and settles with its tag. Calm until then: one sheet, one owner.
+       cues: proposal, work (default proposal + 1.4)
+       text: title (on the sheet, "PROPOSAL"), sub (small line under it), url, head [up to two lines on the homepage], tag (on the plate) -->
+  <style>
+    @font-face { font-family: "Host Grotesk"; src: url("assets/fonts/host-grotesk.woff2") format("woff2"); font-weight: 400 700; }
+    #root { position: absolute; inset: 0; background: #0B0C0F; overflow: hidden; }
+    #__ID__-svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  </style>
+  <div id="root" data-composition-id="__ID__" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <svg id="__ID__-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg" data-layout-ignore></svg>
+  </div>
+  <script>
+    (function () {
+      const P = __PROPS__, T = P.text || {}, C = P.cues;
+      const I = window.Ink, DUR = P.dur, svg = document.getElementById("__ID__-svg");
+      const PRO = C.proposal, WORK = C.work ?? PRO + 1.4;
+      const IN = Math.min(0.35, Math.max(0.05, PRO)), HIT = Math.min(0.28, Math.max(0.08, WORK - PRO - 0.2));
+      const owner = I.owner({
+        seed: 21, blinkSeed: 4,
+        base: { x: 540, y: 1235, s: 1.0, lookY: -1, tilt: 3, aL1: 12, aL2: 18, aR1: 10, aR2: 20 },
+        moods: [[0, "neutral"], [PRO + 0.3, "stressed"], [WORK + 0.06, "delighted"]],
+        pose: [
+          [WORK, { aL1: 150, aL2: 24, aR1: 160, aR2: -18, tilt: -3, lookY: -0.8 }, 0.2, "back"],
+        ],
+      });
+      function draw(t) {
+        const k = I.tick(t) * 7 + 2, o = [];
+        const sh = I.shake(t, WORK, 16, 9);
+        o.push(`<g transform="translate(${sh[0].toFixed(1)} ${sh[1].toFixed(1)})">`);
+        o.push(owner(t));
+        o.push(I.desk(t, 1210));
+        // the proposal sheet: slides in from the left, droops a little, is knocked away on "work"
+        if (t > PRO - IN) {
+          let x = 540, y = 600, rot = -3;
+          if (t < PRO) { const u = I.eases.out((t - (PRO - IN)) / IN); x = -300 + 840 * u; rot = -14 + 11 * u; }
+          else if (t >= WORK) {
+            const u = I.eases.in(Math.min(1, (t - WORK) / 0.5));
+            x = 540 - 1050 * u; y = 600 + 240 * u; rot = -3 - 55 * u;
+          }
+          if (x > -420) {
+            let s = I.paper(t, 9, 470, 620, { head: true, lines: 7 });
+            s += I.text(-195, -210, T.title || "PROPOSAL", 70, I.BLACK);
+            s += I.text(-195, -150, T.sub || "For your review", 34, I.STEEL);
+            o.push(`<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${rot.toFixed(2)})">${s}</g>`);
+          }
+        }
+        // the homepage plate: in from the right, lands on the sheet at the word
+        if (t > WORK - HIT) {
+          const u = I.eases.in(Math.min(1, (t - (WORK - HIT)) / HIT));
+          const x = 540 + 900 * (1 - u), s = 0.95 + 0.12 * (1 - u);
+          const settle = t >= WORK ? 1 + 0.05 * Math.exp(-(t - WORK) * 9) * Math.cos((t - WORK) * 26) : 1;
+          o.push(I.browser(t, x.toFixed(1), 640, (s * settle).toFixed(3), T.tag || "First version", 400,
+            { url: T.url || "yourbusiness.com", head: T.head || ["Your business,", "online."] }));
+        }
+        o.push(`</g>`);
+        o.push(I.grain(t, "__ID__-grain"));
+        svg.innerHTML = o.join("");
+      }
+      I.scene("__ID__", DUR, draw);
+    })();
+  </script>
+</template>

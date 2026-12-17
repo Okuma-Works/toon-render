@@ -1,0 +1,178 @@
+{
+ "format": "ai",
+ "accent": [
+  "answers",
+  "half one",
+  "eight",
+  "someone else",
+  "assistant",
+  "plays",
+  "proposals",
+  "forty-eight",
+  "nothing",
+  "first"
+ ],
+ "hold": 3.3,
+ "caption": {
+  "size": 80,
+  "muted": false
+ },
+ "scenes": [
+  {
+   "type": "night",
+   "start": {
+    "line": 0
+   },
+   "cues": {
+    "ping": {
+     "line": 0
+    },
+    "question": {
+     "line": 0
+    },
+    "tomorrow": {
+     "line": 2,
+     "word": "wakes"
+    },
+    "reply": {
+     "line": 2,
+     "word": "she's"
+    }
+   },
+   "text": {
+    "hook": [
+     "She asks.",
+     "He snores.",
+     "She leaves."
+    ],
+    "time1": "01:35",
+    "time2": "08:00",
+    "question": [
+     "Can you redo",
+     "my sofa by May?"
+    ],
+    "reply": [
+     "Sorry, just saw this!"
+    ],
+    "phone": [
+     "1 new",
+     "message"
+    ],
+    "cam": {
+     "x": 540,
+     "y": 900,
+     "s": 1.18
+    }
+   }
+  },
+  {
+   "type": "call",
+   "start": {
+    "line": 3
+   },
+   "cues": {
+    "tap": {
+     "line": 3,
+     "word": "talk",
+     "offset": 0.06
+    },
+    "pick": {
+     "line": 3,
+     "word": "assistant"
+    },
+    "readback": {
+     "line": 4,
+     "word": "customers"
+    }
+   },
+   "text": {
+    "shots": [
+     {
+      "at": 2.2,
+      "x": 450,
+      "y": 700,
+      "s": 1.3
+     },
+     {
+      "at": 3.9,
+      "x": 600,
+      "y": 640,
+      "s": 1.1
+     },
+     {
+      "at": 6.0,
+      "x": 540,
+      "y": 960,
+      "s": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "swap",
+   "start": {
+    "line": 5
+   },
+   "cues": {
+    "proposal": {
+     "line": 5,
+     "word": "proposals"
+    },
+    "work": {
+     "line": 5,
+     "word": "first"
+    }
+   },
+   "text": {
+    "title": "PROPOSAL",
+    "sub": "For your review",
+    "url": "yourworkshop.com",
+    "head": [
+     "Sofas,",
+     "online."
+    ],
+    "tag": "First version"
+   }
+  },
+  {
+   "type": "zero",
+   "start": {
+    "line": 6
+   },
+   "cues": {
+    "nothing": {
+     "line": 6,
+     "word": "nothing"
+    },
+    "until": {
+     "line": 6,
+     "word": "until"
+    },
+    "seen": {
+     "line": 6,
+     "word": "seen"
+    }
+   }
+  },
+  {
+   "type": "cta",
+   "start": {
+    "line": 7
+   },
+   "cues": {
+    "hit": {
+     "line": 7,
+     "word": "first"
+    }
+   },
+   "text": {
+    "keyword": "FIRST",
+    "head": "Comment",
+    "sub": [
+     "We'll make the first version",
+     "of your homepage. Free, in 48 hours."
+    ]
+   }
+  }
+ ]
+}

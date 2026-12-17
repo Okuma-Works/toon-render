@@ -283,6 +283,25 @@
    "opens": false,
    "fixed": "last",
    "added": "2026-11-30"
+  },
+  {
+   "type": "swap",
+   "name": "Swap sheet",
+   "shows": "A proposal sheet slides in on one word; a homepage plate (a first version) slams in on the next word, knocks the sheet off and settles with its tag.",
+   "not_for": "More than one sheet, a price or page count, a before and after of the same page, any claim about what a rival's document says beyond its title.",
+   "cues": [
+    "proposal",
+    "work"
+   ],
+   "text": [
+    "title",
+    "sub",
+    "url",
+    "head",
+    "tag"
+   ],
+   "opens": false,
+   "added": "2026-12-17"
   }
  ]
 }
