@@ -1,0 +1,104 @@
+{
+ "v": 2,
+ "id": "build-05-salon-v2",
+ "format": "build",
+ "stage": "middle",
+ "title": "What a salon's homepage needs",
+ "caption": "Run a salon? Here's a homepage built the way a stranger decides to book.\n\nOne promise and one button on top, prices in plain sight, and a booking button you never have to hunt for.\n\nThe salon is invented, made for this reel. Save this for your next website.\n\n#webdesign #salon #homepage",
+ "business": "Thistle & Comb, a hair studio (invented)",
+ "sources": [],
+ "hook": {
+  "text": "Run a salon? Build your homepage like this",
+  "type": "call-out",
+  "frame0": "the salon homepage already about 60% built in the browser window (hero, Book a cut button, £48 / £95 / £12 prices on screen), still building, the hook line below the window",
+  "candidates": [
+   {
+    "text": "Run a salon? Build your homepage like this",
+    "type": "call-out"
+   },
+   {
+    "text": "What does a salon homepage need?",
+    "type": "open-loop-question"
+   },
+   {
+    "text": "Salons hide prices. Don't.",
+    "type": "bold-claim"
+   },
+   {
+    "text": "A salon homepage in five sections",
+    "type": "number-reveal"
+   },
+   {
+    "text": "Watch a salon site grow from nothing",
+    "type": "pattern-interrupt"
+   }
+  ],
+  "top": 1300
+ },
+ "traits": {
+  "hook_type": "call-out",
+  "niche": "salon"
+ },
+ "loops": [
+  "Run a salon? Build your homepage like this (what's first?)",
+  "Top: one promise, one button (what next?)",
+  "Prices in plain sight (why show them?)",
+  "Nobody books while guessing the bill (what else?)",
+  "A booking button that follows the page (so what is the rule? save it)"
+ ],
+ "shots": [],
+ "beats": [
+  {
+   "kind": "build",
+   "page": "page.html",
+   "domain": "thistleandcomb.com",
+   "text": "Run a salon? Build your homepage like this",
+   "say": "Run a salon? Watch a homepage build, and see why every part is there.",
+   "from": 0.6
+  },
+  {
+   "kind": "slam",
+   "text": "One promise. One button.",
+   "accent": "button",
+   "bg": "gel",
+   "say": "First, one promise and one button."
+  },
+  {
+   "kind": "build",
+   "page": "page.html",
+   "domain": "thistleandcomb.com",
+   "from": 1,
+   "focus": ".hero",
+   "pulse": ".hero .btn",
+   "say": "A cut you'll love, and a way to book it."
+  },
+  {
+   "kind": "build",
+   "page": "page.html",
+   "domain": "thistleandcomb.com",
+   "say": "Next, prices in plain sight."
+  },
+  {
+   "kind": "build",
+   "page": "page.html",
+   "domain": "thistleandcomb.com",
+   "from": 1,
+   "focus": ".menu",
+   "pulse": ".menu .rows",
+   "say": "Nobody books while guessing the bill."
+  },
+  {
+   "kind": "slam",
+   "text": "Repeat the booking button.",
+   "accent": "button",
+   "bg": "ink",
+   "say": "Then repeat the booking button at the end, so the decision is one tap away."
+  },
+  {
+   "kind": "end",
+   "text": "Save this for your next website.",
+   "sub": "One homepage, built start to finish, every day.",
+   "say": "Save this for your next website."
+  }
+ ]
+}
