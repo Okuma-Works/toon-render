@@ -1,0 +1,144 @@
+{
+ "v": 2,
+ "id": "fact-04-roto-rooter-v2",
+ "format": "fact",
+ "stage": "top",
+ "title": "Potato peels and the birth of Roto-Rooter",
+ "caption": "Potato peels blocked his son's sewer, and a drain-cleaning brand was born.\n\nWest Des Moines, Iowa, 1934. Samuel Blanc and his son Milton freed the clog with a flexible metal cable. Blanc then built an electric cleaner with a spinning steel coil, and his wife Lettie named it Roto-Rooter.\n\nWe work the same way: before you pay anything, we make the first version of your homepage. Comment FIRST and we'll make yours. okumaworks.com\n\n#plumber #businesshistory #smallbusiness",
+ "sources": [
+  "https://www.fundinguniverse.com/company-histories/roto-rooter-inc-history/"
+ ],
+ "hook": {
+  "text": "Potato peels blocked his son's sewer",
+  "type": "in-medias-res",
+  "frame0": "big hook text over a moving rusty pipes photo, cut to a second photo by 1.5 s",
+  "candidates": [
+   {
+    "text": "Potato peels blocked his son's sewer",
+    "type": "in-medias-res"
+   },
+   {
+    "text": "Drain, spelled backwards, sold a machine",
+    "type": "pattern-interrupt"
+   },
+   {
+    "text": "Plumber? A clog built this brand",
+    "type": "call-out"
+   },
+   {
+    "text": "Who named Roto-Rooter?",
+    "type": "open-loop-question"
+   },
+   {
+    "text": "One clogged drain, one patent",
+    "type": "number-reveal"
+   }
+  ]
+ },
+ "traits": {
+  "hook_type": "in-medias-res",
+  "niche": "trades"
+ },
+ "loops": [
+  "Potato peels blocked his son's sewer (then what?)",
+  "Iowa 1934, Blanc and Milton used a cable (was that enough?)",
+  "He wanted a better way (what did he build?)",
+  "Spinning steel coil with blades, even through tree roots (what then?)",
+  "Advertising and a patent before the year ended; wife Lettie named it Roto-Rooter (and the small kitchen model?)",
+  "Niard, drain backwards (closed)"
+ ],
+ "photos": [
+  {
+   "key": "a",
+   "id": "Assortment of rusty pipes 1.jpg"
+  },
+  {
+   "key": "b",
+   "id": "Various tools hanging on a pegboard in a workshop setting with natural light filtering in.jpg"
+  },
+  {
+   "key": "c",
+   "id": "Railway workshop museum exhibition in Ljubljana, Slovenia.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "kind": "photo",
+   "photo": "a",
+   "pan": 1,
+   "text": "Potato peels blocked his son's sewer",
+   "say": "Potato peels blocked his son's sewer."
+  },
+  {
+   "kind": "photo",
+   "photo": "b",
+   "pan": -1,
+   "say": "West Des Moines, Iowa, 1934."
+  },
+  {
+   "kind": "slam",
+   "text": "A flexible metal cable.",
+   "accent": "cable",
+   "bg": "ink",
+   "say": "Samuel Blanc and his son Milton freed it with a flexible metal cable."
+  },
+  {
+   "kind": "photo",
+   "photo": "c",
+   "pan": 1,
+   "say": "Blanc wanted a better way."
+  },
+  {
+   "kind": "photo",
+   "photo": "a",
+   "pan": -1,
+   "say": "He'd studied engineering by mail."
+  },
+  {
+   "kind": "slam",
+   "text": "A spinning steel coil.",
+   "accent": "coil",
+   "bg": "gel",
+   "say": "So he built an electric cleaner with a spinning steel coil."
+  },
+  {
+   "kind": "photo",
+   "photo": "b",
+   "pan": 1,
+   "say": "Blades on the end cut through almost any blockage."
+  },
+  {
+   "kind": "slam",
+   "text": "Even tree roots.",
+   "accent": "roots",
+   "bg": "ink",
+   "say": "Even tree roots."
+  },
+  {
+   "kind": "photo",
+   "photo": "c",
+   "pan": -1,
+   "say": "Before the year was out, he was advertising it and had applied for a patent."
+  },
+  {
+   "kind": "slam",
+   "text": "His wife named it Roto-Rooter.",
+   "accent": "Roto-Rooter",
+   "bg": "gel",
+   "say": "His wife Lettie named it Roto-Rooter. And the small kitchen model?"
+  },
+  {
+   "kind": "slam",
+   "text": "Niard. Drain, backwards.",
+   "accent": "Niard",
+   "bg": "ink",
+   "say": "Niard. That's drain, backwards."
+  },
+  {
+   "kind": "end",
+   "text": "Send this to a plumber",
+   "sub": "One true business story, every day.",
+   "say": "Send this to a plumber."
+  }
+ ]
+}
