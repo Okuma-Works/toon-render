@@ -1,0 +1,128 @@
+{
+ "v": 2,
+ "id": "fact-07-nix-tomato",
+ "format": "fact",
+ "stage": "top",
+ "title": "Three dictionaries went to court over a tomato",
+ "caption": "Three dictionaries went to the Supreme Court over one tomato.\n\nIn 1883 a law taxed imported vegetables 10 percent and let fruit in free. The Nix family, who imported tomatoes, sued New York's tax collector Edward Hedden and said a tomato is a fruit. In 1893 the Court ruled unanimously against them: botanically a fruit, but served with dinner, not dessert.\n\nSend this to a lawyer who loves a strange case.\n\n#lawyer #businesshistory #smallbusiness",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Nix_v._Hedden",
+  "https://www.smithsonianmag.com/smart-news/even-supreme-court-maintains-tomato-vegetable-180963133/",
+  "https://leagle.com/decision/1893453149us3041417"
+ ],
+ "hook": {
+  "text": "Three dictionaries went to court over a tomato",
+  "type": "number-reveal",
+  "frame0": "big hook text over a slowly moving vegetable stall photo",
+  "candidates": [
+   {
+    "text": "Three dictionaries went to court over a tomato",
+    "type": "number-reveal"
+   },
+   {
+    "text": "A family sued the taxman over a tomato",
+    "type": "in-medias-res"
+   },
+   {
+    "text": "Is a tomato a fruit? A court decided",
+    "type": "open-loop-question"
+   },
+   {
+    "text": "Lawyers argued vegetables, peas and squash",
+    "type": "pattern-interrupt"
+   },
+   {
+    "text": "Win a case by calling lunch fruit",
+    "type": "bold-claim"
+   }
+  ]
+ },
+ "traits": {
+  "hook_type": "number-reveal",
+  "niche": "law"
+ },
+ "loops": [
+  "Three dictionaries went to court over a tomato (why, and who won?)",
+  "1883 law taxed vegetables 10%, fruit free (so what did the importers do?)",
+  "The Nix family imported tomatoes, collector Hedden charged them (and then?)",
+  "So they sued: a tomato is a fruit (can they prove it?)",
+  "Webster's, Worcester's, Imperial; Hedden answered with peas, cucumbers, squash (who won?)",
+  "1893 Supreme Court ruled unanimously for Hedden (on what grounds?)",
+  "Botanically a fruit, but served with dinner not dessert (closed)"
+ ],
+ "photos": [
+  {
+   "key": "a",
+   "id": "Matin ensoleillé au marché de la Terrasse.jpg"
+  },
+  {
+   "key": "b",
+   "id": "Old Books 01.JPG"
+  },
+  {
+   "key": "c",
+   "id": "Bookshelf Prunksaal OeNB Vienna AT matl00786ch.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "kind": "photo",
+   "photo": "a",
+   "pan": 1,
+   "say": "Three dictionaries went to court over a tomato.",
+   "text": "Three dictionaries went to court over a tomato"
+  },
+  {
+   "kind": "slam",
+   "text": "Vegetables taxed. Fruit free.",
+   "accent": "taxed",
+   "bg": "gel",
+   "say": "In 1883, a law taxed imported vegetables ten percent. Fruit paid nothing."
+  },
+  {
+   "kind": "photo",
+   "photo": "b",
+   "pan": -1,
+   "say": "The Nix family imported tomatoes. New York's tax collector, Edward Hedden, charged them."
+  },
+  {
+   "kind": "slam",
+   "text": "So they sued. A tomato is a fruit.",
+   "accent": "fruit",
+   "bg": "ink",
+   "say": "So they sued. A tomato is a fruit."
+  },
+  {
+   "kind": "photo",
+   "photo": "c",
+   "pan": 1,
+   "say": "Webster's, Worcester's, the Imperial Dictionary. Hedden's side answered with peas, cucumbers and squash."
+  },
+  {
+   "kind": "slam",
+   "text": "Unanimous.",
+   "accent": "Unanimous",
+   "bg": "gel",
+   "say": "In 1893, the Supreme Court ruled unanimously for Hedden."
+  },
+  {
+   "kind": "photo",
+   "photo": "a",
+   "pan": -1,
+   "say": "Justice Gray agreed it's botanically a fruit. But people serve it with dinner, not dessert."
+  },
+  {
+   "kind": "slam",
+   "text": "Botany lost. Dinner won.",
+   "accent": "Dinner",
+   "bg": "ink",
+   "say": "Botany lost. Dinner won."
+  },
+  {
+   "kind": "end",
+   "text": "Send this to a lawyer",
+   "sub": "One true business story, every day.",
+   "say": "Send this to a lawyer."
+  }
+ ]
+}
