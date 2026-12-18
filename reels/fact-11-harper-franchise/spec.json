@@ -1,0 +1,133 @@
+{
+ "v": 2,
+ "id": "fact-11-harper-franchise",
+ "format": "fact",
+ "stage": "top",
+ "title": "The house servant who franchised a business before McDonald's",
+ "caption": "Who franchised a business before McDonald's existed? A house servant.\n\nMartha Matilda Harper put her $360 savings into a Rochester hair parlor in 1888. Her floor-length hair was her advertising. In 1891 she began letting other women own Harper shops, many from backgrounds like hers, repaying the fee as a loan.\n\nSend this to a salon owner.\n\n#salonowner #businesshistory #smallbusiness",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Martha_Matilda_Harper",
+  "https://thehustle.co/martha-matilda-harper-inventor-of-franchising",
+  "https://www.pbs.org/wgbh/theymadeamerica/whomade/harper_hi.html"
+ ],
+ "hook": {
+  "text": "Who franchised a business before McDonald's existed?",
+  "type": "open-loop-question",
+  "frame0": "the question slams in over the moving blue gel frame",
+  "candidates": [
+   {
+    "text": "Who franchised a business before McDonald's existed?",
+    "type": "open-loop-question"
+   },
+   {
+    "text": "A servant put $360 into a hair parlor",
+    "type": "number-reveal"
+   },
+   {
+    "text": "Her hair touched the floor. It was her ad.",
+    "type": "pattern-interrupt"
+   },
+   {
+    "text": "A house servant opened a salon in 1888",
+    "type": "in-medias-res"
+   },
+   {
+    "text": "Salon owners: a servant invented your model",
+    "type": "call-out"
+   }
+  ]
+ },
+ "traits": {
+  "hook_type": "open-loop-question",
+  "niche": "beauty"
+ },
+ "loops": [
+  "Who franchised a business before McDonald's existed? (who?)",
+  "A house servant (what did she do?)",
+  "She saved $360 (for what?)",
+  "1888, a hair shop in Rochester (how did she get customers?)",
+  "Her floor-length hair was the ad (what else?)",
+  "She invented the reclining shampoo chair (then?)",
+  "1891: other women owned shops (which women?)",
+  "Many were servants like her; fee repaid as a loan (so who is she?)",
+  "Martha Harper, the mother of franchising (closed)"
+ ],
+ "photos": [
+  {
+   "key": "a",
+   "id": "Suitcase BW 2025-08-17 14-54-11.jpg"
+  },
+  {
+   "key": "b",
+   "id": "Hands and threads.jpg"
+  },
+  {
+   "key": "c",
+   "id": "Sabor Espana shop interior Cala Millor.jpg"
+  },
+  {
+   "key": "d",
+   "id": "Tailor´s shop - Werkstatt 2.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "kind": "slam",
+   "text": "Who franchised a business before McDonald's existed?",
+   "say": "Who franchised a business before McDonald's existed?",
+   "accent": "franchised",
+   "bg": "gel"
+  },
+  {
+   "kind": "photo",
+   "photo": "a",
+   "pan": -1,
+   "say": "The answer was a house servant. She saved $360."
+  },
+  {
+   "kind": "slam",
+   "text": "Rochester, 1888.",
+   "say": "In 1888 she opened a hair parlor in Rochester, New York.",
+   "accent": "1888",
+   "bg": "ink"
+  },
+  {
+   "kind": "photo",
+   "photo": "b",
+   "pan": 1,
+   "say": "Her hair hung to the floor, and it was her best advertising."
+  },
+  {
+   "kind": "slam",
+   "text": "A reclining shampoo chair.",
+   "say": "She even invented the reclining shampoo chair.",
+   "accent": "reclining",
+   "bg": "gel"
+  },
+  {
+   "kind": "photo",
+   "photo": "c",
+   "pan": -1,
+   "say": "Then in 1891 she let other women own shops with her name on them. Many came from backgrounds like hers."
+  },
+  {
+   "kind": "photo",
+   "photo": "d",
+   "pan": 1,
+   "say": "And they could repay the fee as a loan."
+  },
+  {
+   "kind": "slam",
+   "text": "The mother of franchising.",
+   "say": "Martha Harper. Historians call her the mother of franchising.",
+   "accent": "franchising",
+   "bg": "gel"
+  },
+  {
+   "kind": "end",
+   "text": "Send this to a salon owner",
+   "sub": "One true business story, every day.",
+   "say": "Send this to a salon owner."
+  }
+ ]
+}
