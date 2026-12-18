@@ -1,0 +1,134 @@
+{
+ "v": 2,
+ "id": "fact-08-morrison-floss-v2",
+ "format": "fact",
+ "stage": "top",
+ "title": "The dentist who sold 68,655 helpings of sugar",
+ "caption": "A tooth doctor co-built a sugar-selling machine.\n\nWilliam Morrison of Nashville and confectioner John Wharton made a machine that spun sugar into threads. At the 1904 St. Louis World's Fair they sold it as fairy floss, 25 cents a box, 68,655 helpings in all. You know it as cotton candy.\n\nSend this to a dentist.\n\n#dentist #businesshistory #smallbusiness",
+ "sources": [
+  "https://www.nationalgeographic.com/culture/article/the-sticky-sweet-history-of-cotton-candy",
+  "https://www.smithsonianmag.com/smart-news/people-worlds-fair-paid-half-admission-box-cotton-candy-180961332/",
+  "https://en.wikipedia.org/wiki/William_Morrison_(dentist)"
+ ],
+ "hook": {
+  "text": "A dentist built a machine to sell sugar",
+  "type": "pattern-interrupt",
+  "frame0": "the hook text slams in over the moving blue 'gel' frame, sugar spinning into threads",
+  "candidates": [
+   {
+    "text": "A dentist built a machine to sell sugar",
+    "type": "pattern-interrupt"
+   },
+   {
+    "text": "68,655 helpings of sugar, from a dentist",
+    "type": "number-reveal"
+   },
+   {
+    "text": "Dentist, meet the world's sweetest idea",
+    "type": "bold-claim"
+   },
+   {
+    "text": "Who sold sugar to 20 million visitors?",
+    "type": "open-loop-question"
+   },
+   {
+    "text": "Nashville dentist spins sugar into threads",
+    "type": "in-medias-res"
+   }
+  ]
+ },
+ "traits": {
+  "hook_type": "pattern-interrupt",
+  "niche": "health"
+ },
+ "loops": [
+  "A dentist built a machine to sell sugar (what machine?)",
+  "William Morrison of Nashville, with confectioner John Wharton (what did it do?)",
+  "It melted sugar and forced it through a wire screen into threads (where did they sell it?)",
+  "Debut at the 1904 St. Louis World's Fair (did it sell?)",
+  "Fairy floss, 25 cents a box, half the entry price (how many?)",
+  "68,655 helpings to an estimated 20 million visitors (so what is it now?)",
+  "A dentist invented cotton candy (closed)"
+ ],
+ "photos": [
+  {
+   "key": "a",
+   "id": "Arc-en-ciel comestible.jpg"
+  },
+  {
+   "key": "b",
+   "id": "Sabor Espana shop interior Cala Millor.jpg"
+  },
+  {
+   "key": "c",
+   "id": "Woodshop.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "kind": "slam",
+   "text": "A dentist built a machine to sell sugar",
+   "accent": "sugar",
+   "bg": "gel",
+   "say": "A dentist built a machine to sell sugar."
+  },
+  {
+   "kind": "photo",
+   "photo": "b",
+   "pan": -1,
+   "say": "William Morrison of Nashville and confectioner John Wharton built it."
+  },
+  {
+   "kind": "slam",
+   "text": "Sugar, spun into threads.",
+   "accent": "threads",
+   "bg": "gel",
+   "say": "It melted sugar and forced it through a wire screen, into threads."
+  },
+  {
+   "kind": "photo",
+   "photo": "c",
+   "pan": 1,
+   "say": "They launched it at the 1904 World's Fair in St. Louis."
+  },
+  {
+   "kind": "slam",
+   "text": "25 cents a box.",
+   "accent": "25",
+   "bg": "ink",
+   "say": "They called it fairy floss and sold it for 25 cents a box."
+  },
+  {
+   "kind": "photo",
+   "photo": "a",
+   "pan": -1,
+   "say": "Half the price to get into the fair."
+  },
+  {
+   "kind": "photo",
+   "photo": "b",
+   "pan": 1,
+   "say": "An estimated 20 million visitors came."
+  },
+  {
+   "kind": "slam",
+   "text": "68,655 helpings.",
+   "accent": "68,655",
+   "bg": "ink",
+   "say": "They sold 68,655 helpings."
+  },
+  {
+   "kind": "slam",
+   "text": "A dentist invented cotton candy.",
+   "accent": "dentist",
+   "bg": "gel",
+   "say": "Yes. A dentist invented cotton candy."
+  },
+  {
+   "kind": "end",
+   "text": "Send this to a dentist",
+   "sub": "One true business story, every day.",
+   "say": "Send this to a dentist."
+  }
+ ]
+}
