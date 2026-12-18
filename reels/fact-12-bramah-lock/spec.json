@@ -1,0 +1,132 @@
+{
+ "v": 2,
+ "id": "fact-12-bramah-lock",
+ "format": "fact",
+ "stage": "top",
+ "title": "The locksmith who dared London to pick his lock",
+ "caption": "A locksmith dared all of London to open his lock.\n\nIn 1790 Joseph Bramah put a lock in his Piccadilly window with a sign: 200 guineas to whoever could pick it. In 1851 American locksmith Alfred Hobbs spent 51 hours over 16 days on it, and a panel awarded him the prize, though Bramah's side argued about how.\n\nSend this to a locksmith.\n\n#locksmith #businesshistory #smallbusiness",
+ "sources": [
+  "https://www.mentalfloss.com/history/man-who-picked-victorian-londons-unpickable-lock",
+  "https://en.wikipedia.org/wiki/Bramah_lock",
+  "https://en.wikipedia.org/wiki/Alfred_Charles_Hobbs"
+ ],
+ "hook": {
+  "text": "A locksmith dared London to pick his lock",
+  "type": "in-medias-res",
+  "frame0": "the hook slams in over the moving blue gel frame",
+  "candidates": [
+   {
+    "text": "A locksmith dared London to pick his lock",
+    "type": "in-medias-res"
+   },
+   {
+    "text": "200 guineas to whoever could open this",
+    "type": "number-reveal"
+   },
+   {
+    "text": "A shop window sign nobody could answer",
+    "type": "pattern-interrupt"
+   },
+   {
+    "text": "Who finally picked the unpickable lock?",
+    "type": "open-loop-question"
+   },
+   {
+    "text": "Locksmiths: how good is your best lock?",
+    "type": "call-out"
+   }
+  ]
+ },
+ "traits": {
+  "hook_type": "in-medias-res",
+  "niche": "trades"
+ },
+ "loops": [
+  "A locksmith dared London to pick his lock (what was the prize?)",
+  "Bramah hung it in his Piccadilly window in 1790 (what did the sign say?)",
+  "200 guineas to whoever opened it (did anyone?)",
+  "Years passed, Bramah died, nobody collected (then?)",
+  "1851: American Alfred Hobbs arrives (how long?)",
+  "51 hours over 16 days (who checked?)",
+  "A panel opened it with the original key, no damage (so was it fair?)",
+  "Bramah's side said he forced it; he got the prize (closed)"
+ ],
+ "photos": [
+  {
+   "key": "a",
+   "id": "Key ring.jpg"
+  },
+  {
+   "key": "b",
+   "id": "Solex 99 30 padlock with keys (DSCF2659).jpg"
+  },
+  {
+   "key": "c",
+   "id": "001 2019 06 23 Schluessel und Schluesselloecher.jpg"
+  },
+  {
+   "key": "d",
+   "id": "003 2019 06 25 Schluessel und Schluesselloecher.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "kind": "slam",
+   "text": "A locksmith dared London to pick his lock",
+   "say": "A locksmith dared London to pick his lock",
+   "accent": "dared",
+   "bg": "gel"
+  },
+  {
+   "kind": "photo",
+   "photo": "a",
+   "pan": -1,
+   "say": "Joseph Bramah hung it in his shop window on Piccadilly in 1790."
+  },
+  {
+   "kind": "slam",
+   "text": "200 guineas.",
+   "say": "The sign said 200 guineas to whoever could open it.",
+   "accent": "200",
+   "bg": "ink"
+  },
+  {
+   "kind": "photo",
+   "photo": "b",
+   "pan": 1,
+   "say": "Years went by. Bramah died. Nobody collected."
+  },
+  {
+   "kind": "photo",
+   "photo": "c",
+   "pan": -1,
+   "say": "Then in 1851 an American locksmith named Alfred Hobbs showed up."
+  },
+  {
+   "kind": "slam",
+   "text": "51 hours. 16 days.",
+   "say": "He worked at it for 51 hours, spread over 16 days.",
+   "accent": "51",
+   "bg": "gel"
+  },
+  {
+   "kind": "photo",
+   "photo": "d",
+   "pan": 1,
+   "say": "A panel opened it with the original key. The keyhole was undamaged."
+  },
+  {
+   "kind": "slam",
+   "text": "Put your best work in the window.",
+   "say": "Bramah's side said he forced it. He got the prize anyway.",
+   "accent": "window",
+   "bg": "ink"
+  },
+  {
+   "kind": "end",
+   "text": "Send this to a locksmith",
+   "sub": "One true business story, every day.",
+   "say": "Send this to a locksmith."
+  }
+ ]
+}
