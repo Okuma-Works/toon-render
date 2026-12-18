@@ -1,0 +1,14 @@
+{
+ "bed": "ai/motions.mp3",
+ "title": "Motions",
+ "offset": 0.18,
+ "mode": "under",
+ "beat": "free",
+ "bpm": 123.0,
+ "events": 18,
+ "on_beat": 0.444,
+ "on_half": 0.667,
+ "starts_on_beat": 0.75,
+ "before": 0.167,
+ "of": "scene starts and cues"
+}
