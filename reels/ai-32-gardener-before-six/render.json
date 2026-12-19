@@ -1,0 +1,215 @@
+{
+ "format": "ai",
+ "accent": [
+  "lawns",
+  "ten to six",
+  "eight",
+  "another gardener",
+  "button",
+  "any hour",
+  "budget",
+  "first version",
+  "two days",
+  "nothing",
+  "first"
+ ],
+ "hold": 3.3,
+ "caption": {
+  "size": 80,
+  "muted": false,
+  "top": 1400
+ },
+ "scenes": [
+  {
+   "type": "night",
+   "start": {
+    "line": 0
+   },
+   "cues": {
+    "ping": {
+     "line": 0
+    },
+    "question": {
+     "line": 0
+    },
+    "tomorrow": {
+     "line": 2,
+     "word": "eight"
+    },
+    "reply": {
+     "line": 2,
+     "word": "another"
+    }
+   },
+   "text": {
+    "hook": [
+     "He sleeps.",
+     "Someone else mows."
+    ],
+    "time1": "05:52",
+    "time2": "08:10",
+    "question": [
+     "Can you mow before",
+     "Saturday's party?"
+    ],
+    "reply": [
+     "Morning! Yes, I can."
+    ],
+    "phone": [
+     "1 new",
+     "message"
+    ],
+    "bubbleScale": 1.5,
+    "shots": [
+     {
+      "at": 0,
+      "x": 540,
+      "y": 1000,
+      "s": 1.1
+     },
+     {
+      "at": 3.0,
+      "x": 540,
+      "y": 850,
+      "s": 1.0
+     },
+     {
+      "at": 5.2,
+      "x": 760,
+      "y": 1000,
+      "s": 1.15
+     },
+     {
+      "at": 7.2,
+      "x": 540,
+      "y": 1000,
+      "s": 1.15
+     },
+     {
+      "at": 8.4,
+      "x": 540,
+      "y": 950,
+      "s": 1.1
+     },
+     {
+      "at": 9.9,
+      "x": 540,
+      "y": 850,
+      "s": 1.0
+     },
+     {
+      "at": 11.2,
+      "x": 540,
+      "y": 880,
+      "s": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "call",
+   "start": {
+    "line": 3
+   },
+   "cues": {
+    "tap": {
+     "line": 3,
+     "word": "talk",
+     "offset": 0.06
+    },
+    "pick": {
+     "line": 3,
+     "word": "assistant"
+    },
+    "readback": {
+     "line": 4,
+     "word": "heard"
+    }
+   },
+   "text": {
+    "shots": [
+     {
+      "at": 1.4,
+      "x": 450,
+      "y": 700,
+      "s": 1.3
+     },
+     {
+      "at": 4.0,
+      "x": 600,
+      "y": 640,
+      "s": 1.1
+     },
+     {
+      "at": 8.0,
+      "x": 540,
+      "y": 960,
+      "s": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "clock",
+   "start": {
+    "line": 5
+   },
+   "cues": {
+    "h48": {
+     "line": 5,
+     "word": "within"
+    },
+    "work": {
+     "line": 5,
+     "word": "first"
+    },
+    "biz": {
+     "line": 5,
+     "word": "shaped"
+    }
+   }
+  },
+  {
+   "type": "zero",
+   "start": {
+    "line": 6
+   },
+   "cues": {
+    "nothing": {
+     "line": 6,
+     "word": "nothing"
+    },
+    "until": {
+     "line": 6,
+     "word": "until"
+    },
+    "seen": {
+     "line": 6,
+     "word": "seen"
+    }
+   }
+  },
+  {
+   "type": "cta",
+   "start": {
+    "line": 7
+   },
+   "cues": {
+    "hit": {
+     "line": 7,
+     "word": "first"
+    }
+   },
+   "text": {
+    "keyword": "FIRST",
+    "head": "Comment",
+    "sub": [
+     "We'll make the first version",
+     "of your homepage. Free, in 48 hours."
+    ],
+    "send": "Send this to a gardener\nwho sleeps till eight",
+    "sendSize": 54
+   }
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "loudness": {
+  "ok": true,
+  "before_lufs": -19.74,
+  "before_tp": -3.4,
+  "after_lufs": -14.23,
+  "after_tp": -0.83
+ },
+ "pace": {
+  "ok": true,
+  "cuts": 2,
+  "cues": 17,
+  "duration": 36.9,
+  "gaps": [],
+  "longest_still": 4.87,
+  "still_at": 32.0
+ },
+ "voice": {
+  "ok": true,
+  "words": 80,
+  "seconds": 33.58,
+  "talking": 29.14,
+  "wps": 2.75,
+  "onsets_per_s": 4.53,
+  "longest_pause": 0.53,
+  "pauses_over_0.4": 3
+ },
+ "beat": {
+  "ok": null,
+  "bed": "ai/funshine.mp3",
+  "title": "Funshine",
+  "offset": 0.27,
+  "mode": "under",
+  "beat": "free",
+  "bpm": 95.7,
+  "events": 18,
+  "on_beat": 0.389,
+  "on_half": 0.5,
+  "starts_on_beat": 0.25,
+  "before": 0.167,
+  "of": "scene starts and cues"
+ }
+}
