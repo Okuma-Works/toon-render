@@ -1,0 +1,115 @@
+{
+ "v": 2,
+ "id": "fact-14-ben-and-jerrys-v2",
+ "format": "fact",
+ "stage": "top",
+ "title": "Two friends learned ice cream by mail",
+ "caption": "Two friends learned ice cream by post.\n\nBen Cohen and Jerry Greenfield wanted to sell bagels, but the equipment cost too much. So they split a $5 correspondence course in ice cream, and in May 1978 opened in a renovated gas station in Burlington, Vermont.\n\nWe work the same way: before you pay anything, we make the first version of your homepage. Comment FIRST and we'll make yours. okumaworks.com\n\n#businesshistory #smallbusiness",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ben_%26_Jerry%27s",
+  "https://www.psu.edu/news/york/story/ice-cream-maker-talks-business-shares-ice-cream"
+ ],
+ "hook": {
+  "text": "Two friends learned ice cream by mail",
+  "type": "in-medias-res",
+  "frame0": "the hook sits over the ice cream photo, already panning",
+  "candidates": [
+   {
+    "text": "Two friends learned ice cream by mail",
+    "type": "in-medias-res"
+   },
+   {
+    "text": "A 5 dollar course started an empire",
+    "type": "number-reveal"
+   },
+   {
+    "text": "They wanted bagels. Equipment said no.",
+    "type": "pattern-interrupt"
+   },
+   {
+    "text": "Why did two bagel fans sell ice cream?",
+    "type": "open-loop-question"
+   },
+   {
+    "text": "Shop owners: your plan B might win",
+    "type": "call-out"
+   }
+  ]
+ },
+ "traits": {
+  "hook_type": "in-medias-res",
+  "niche": "retail"
+ },
+ "loops": [
+  "Two friends learned ice cream by mail (why?)",
+  "They wanted to sell bagels (what stopped them?)",
+  "The equipment cost too much (so?)",
+  "A five dollar course, split between them (then?)",
+  "May 1978, a gas station in Burlington (what did it cost?)",
+  "12,000 dollars in all (what next?)",
+  "A free cone day on the anniversary (how long?)",
+  "It ran 1979 to 2019 (closed)"
+ ],
+ "photos": [
+  {
+   "key": "a",
+   "id": "Apple cake with vanilla ice cream 2.jpg"
+  },
+  {
+   "key": "b",
+   "id": "Sabor Espana shop interior Cala Millor.jpg"
+  },
+  {
+   "key": "c",
+   "id": "Tokio Obsttorte Modell-20091020-RM-101223.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "kind": "photo",
+   "photo": "a",
+   "pan": -1,
+   "text": "Two friends learned ice cream by mail",
+   "say": "Two friends learned ice cream by mail. Ben Cohen and Jerry Greenfield wanted to sell bagels."
+  },
+  {
+   "kind": "slam",
+   "text": "Too expensive.",
+   "say": "But the bagel equipment cost too much.",
+   "accent": "expensive",
+   "bg": "ink"
+  },
+  {
+   "kind": "photo",
+   "photo": "b",
+   "pan": 1,
+   "say": "So they split a five dollar correspondence course in ice cream making."
+  },
+  {
+   "kind": "slam",
+   "text": "A gas station.",
+   "say": "In May 1978 they opened in a renovated gas station.",
+   "accent": "gas",
+   "bg": "gel"
+  },
+  {
+   "kind": "photo",
+   "photo": "c",
+   "pan": -1,
+   "say": "In Burlington, Vermont. The whole investment was 12,000 dollars."
+  },
+  {
+   "kind": "slam",
+   "text": "Free Cone Day",
+   "say": "A year later they gave cones away.",
+   "accent": "Free",
+   "bg": "ink"
+  },
+  {
+   "kind": "end",
+   "text": "Send this to whoever runs a bakery",
+   "sub": "One true business story, every day.",
+   "say": "Send this to whoever runs a bakery."
+  }
+ ]
+}
