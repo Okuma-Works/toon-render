@@ -1,0 +1,129 @@
+{
+ "v": 2,
+ "id": "fact-13-piggly-wiggly-v2",
+ "format": "fact",
+ "stage": "top",
+ "title": "The grocer who put a turnstile at the door",
+ "caption": "Grocers, there was a time you fetched every can for every customer.\n\nIn 1916 a shopper handed a clerk a list. Then Clarence Saunders opened Piggly Wiggly in Memphis with a turnstile and 605 items to grab yourself. In 1922 he tried to corner his own stock and reportedly lost $9 million.\n\nSend this to a grocer.\n\n#grocery #businesshistory #smallbusiness",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Piggly_Wiggly"
+ ],
+ "hook": {
+  "text": "A grocer put a turnstile at his door",
+  "type": "in-medias-res",
+  "frame0": "the shop-with-turnstile photo panning from frame 0, hook over it",
+  "candidates": [
+   {
+    "text": "Grocers: you used to fetch every can",
+    "type": "call-out"
+   },
+   {
+    "text": "A grocer put a turnstile at his door",
+    "type": "in-medias-res"
+   },
+   {
+    "text": "605 items and no clerk to ask",
+    "type": "number-reveal"
+   },
+   {
+    "text": "The shop where you served yourself",
+    "type": "pattern-interrupt"
+   },
+   {
+    "text": "Who let shoppers grab their own food?",
+    "type": "open-loop-question"
+   }
+  ]
+ },
+ "traits": {
+  "hook_type": "in-medias-res",
+  "niche": "food"
+ },
+ "loops": [
+  "A grocer put a turnstile at his door (why?)",
+  "A shopper handed a clerk a list in 1916 (who changed it?)",
+  "Clarence Saunders, a turnstile in Memphis (what was inside?)",
+  "Four aisles, 605 items, grab them yourself (did it last?)",
+  "Patented 1917, named Piggly Wiggly (then?)",
+  "1922 he cornered his own stock, 40 to 120 (what happened?)",
+  "Exchange ruled it a corner, he reportedly lost 9 million (closed)"
+ ],
+ "photos": [
+  {
+   "key": "a",
+   "id": "Apples in basket 2018 G1.jpg"
+  },
+  {
+   "key": "b",
+   "id": "Sabor Espana shop interior Cala Millor.jpg"
+  },
+  {
+   "key": "c",
+   "id": "Winterswijk (NL), Wochenmarkt -- 2016 -- 4139.jpg"
+  },
+  {
+   "key": "d",
+   "id": "Dülmen, Privatrösterei Schröer -- 2018 -- 0553.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "kind": "photo",
+   "photo": "b",
+   "pan": 1,
+   "text": "A grocer put a turnstile at his door",
+   "say": "A grocer put a turnstile at his door."
+  },
+  {
+   "kind": "photo",
+   "photo": "a",
+   "pan": -1,
+   "say": "In 1916 you handed a clerk a list and he collected it."
+  },
+  {
+   "kind": "photo",
+   "photo": "b",
+   "pan": -1,
+   "say": "Then Clarence Saunders opened a store in Memphis with a turnstile at the door."
+  },
+  {
+   "kind": "slam",
+   "text": "605 items. Help yourself.",
+   "say": "Four aisles, 605 items, and you grabbed them yourself.",
+   "accent": "605",
+   "bg": "ink"
+  },
+  {
+   "kind": "photo",
+   "photo": "c",
+   "pan": -1,
+   "say": "He patented the idea in 1917 and called the store Piggly Wiggly."
+  },
+  {
+   "kind": "slam",
+   "text": "Then he went too far.",
+   "say": "In 1922 he tried to corner his own stock",
+   "accent": "far",
+   "bg": "gel"
+  },
+  {
+   "kind": "photo",
+   "photo": "d",
+   "pan": -1,
+   "say": "and pushed the price from 40 to 120."
+  },
+  {
+   "kind": "slam",
+   "text": "Reportedly lost 9 million.",
+   "say": "The exchange ruled it a corner, and he reportedly lost 9 million dollars.",
+   "accent": "9",
+   "bg": "ink"
+  },
+  {
+   "kind": "end",
+   "text": "Send this to a grocer",
+   "sub": "One true business story, every day.",
+   "say": "Send this to a grocer."
+  }
+ ]
+}
