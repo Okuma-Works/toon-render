@@ -1,0 +1,31 @@
+{
+ "loudness": {
+  "ok": true,
+  "before_lufs": -14.46,
+  "before_tp": -1.23,
+  "after_lufs": -13.88,
+  "after_tp": -0.78
+ },
+ "pace": {
+  "ok": false,
+  "cuts": 8,
+  "cues": 0,
+  "duration": 32.63,
+  "gaps": [
+   [
+    21.13,
+    27.57
+   ]
+  ],
+  "longest_still": 6.17,
+  "still_at": 21.37
+ },
+ "voice": {
+  "ok": null,
+  "note": "no voice-over (a music-led reel); voice gate skipped"
+ },
+ "beat": {
+  "ok": null,
+  "note": "no music.json (the bed was not laid by music/mix.py)"
+ }
+}
