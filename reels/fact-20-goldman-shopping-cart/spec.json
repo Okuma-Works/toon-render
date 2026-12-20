@@ -1,0 +1,42 @@
+{
+ "v": 2, "id": "fact-20-goldman-shopping-cart", "format": "fact", "stage": "top",
+ "title": "He hired people to push empty shopping carts",
+ "caption": "A grocer hired people to push empty shopping carts around his store.\n\nIn 1937 Sylvan Goldman launched the first shopping cart at his Humpty Dumpty supermarkets in Oklahoma City. Men found it unmanly and women saw a baby carriage, so nobody used it. He hired actors, even some \"manly bachelors\", to push carts through the aisles. Within weeks every store had them in use.\n\nSend this to a shop owner who needs a first customer.\n\n#businesshistory #retail",
+ "sources": ["https://en.wikipedia.org/wiki/Sylvan_Goldman", "https://www.history.com/articles/shopping-cart-inventor-sylvan-goldman-supermarkets"],
+ "hook": {"text": "He hired people to push empty shopping carts", "type": "in-medias-res",
+  "frame0": "a shop interior with wooden shelves, hook over it, slowly moving",
+  "candidates": [
+   {"text": "He hired people to push empty shopping carts", "type": "in-medias-res"},
+   {"text": "Shop owners: nobody wants to be your first customer", "type": "call-out"},
+   {"text": "Nobody would touch his shopping carts. Then he cheated.", "type": "pattern-interrupt"},
+   {"text": "1937: the shopping cart nearly flopped", "type": "number-reveal"},
+   {"text": "How do you sell something nobody has seen?", "type": "open-loop-question"}]},
+ "traits": {"hook_type": "in-medias-res", "niche": "retail"},
+ "loops": [
+  "He hired people to push empty carts (why?)",
+  "Oklahoma City, 1937, nobody would use the cart (why not?)",
+  "Men thought it unmanly, women saw a baby carriage (so what did he do?)",
+  "He hired actors, even manly bachelors, to push them (did it work?)",
+  "Within weeks every store used carts (closed)",
+  "Nobody wants to be first (the lesson, closed)"],
+ "photos": [
+  {"key": "a", "id": "Sabor Espana shop interior Cala Millor.jpg"},
+  {"key": "b", "id": "Winterswijk (NL), Wochenmarkt -- 2016 -- 4139.jpg"},
+  {"key": "c", "id": "Comté Cheese.jpg"}],
+ "beats": [
+  {"kind": "photo", "photo": "a", "pan": -1, "text": "He hired people to push empty shopping carts",
+   "say": "He hired people to push empty shopping carts around his store. Why?"},
+  {"kind": "slam", "text": "Nobody would use them.", "accent": "Nobody", "bg": "ink",
+   "say": "Oklahoma City, 1937. Sylvan Goldman had just invented the shopping cart. And nobody would touch it."},
+  {"kind": "photo", "photo": "b", "pan": 1,
+   "say": "Men thought pushing one was unmanly. Women thought it looked like pushing a baby carriage again."},
+  {"kind": "slam", "text": "So he faked the crowd.", "accent": "faked", "bg": "gel",
+   "say": "So he hired actors, even some manly bachelors, to push carts around."},
+  {"kind": "photo", "photo": "c", "pan": -1,
+   "say": "Shoppers saw other people doing it. Within weeks, carts were in use in every one of his stores."},
+  {"kind": "slam", "text": "Nobody wants to be first.", "accent": "first", "bg": "ink",
+   "say": "Nobody wants to be first. So he gave them somebody to follow."},
+  {"kind": "end", "text": "Send this to a shop owner", "sub": "One true business story, every day.",
+   "say": "Send this to a shop owner who needs a first customer."}
+ ]
+}
