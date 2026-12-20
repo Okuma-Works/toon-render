@@ -1,0 +1,14 @@
+{
+ "bed": "ai/and-just-like-that.mp3",
+ "title": "And Just Like That",
+ "offset": 0.22,
+ "mode": "under",
+ "beat": "free",
+ "bpm": 123.0,
+ "events": 20,
+ "on_beat": 0.6,
+ "on_half": 0.75,
+ "starts_on_beat": 0.5,
+ "before": 0.05,
+ "of": "scene starts and cues"
+}
