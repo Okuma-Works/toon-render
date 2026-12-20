@@ -1,0 +1,42 @@
+{
+ "v": 2, "id": "fact-19-bates-divorce-ad", "format": "fact", "stage": "top",
+ "title": "A $175 divorce ad got two lawyers disciplined",
+ "caption": "Two lawyers priced a divorce at $175 in a newspaper ad, and their own bar went after them.\n\nIn 1976 John Bates and Van O'Steen ran one ad in the Arizona Republic: divorce $175, adoption $225, name change $95. Lawyers weren't allowed to publicize themselves. A committee recommended six months' suspension; the Arizona Supreme Court settled on censure. In 1977 the US Supreme Court ruled lawyer ads are protected speech.\n\nSend this to a lawyer who still thinks ads are beneath them.\n\n#businesshistory #law",
+ "sources": ["https://en.wikipedia.org/wiki/Bates_v._State_Bar_of_Arizona", "https://firstamendment.mtsu.edu/article/bates-v-state-bar-of-arizona/", "https://law.justia.com/cases/arizona/supreme-court/1976/113-ariz-394-1.html"],
+ "hook": {"text": "A $175 divorce ad got two lawyers disciplined", "type": "number-reveal",
+  "frame0": "an old typewriter in close-up, hook over it, slowly moving",
+  "candidates": [
+   {"text": "A $175 divorce ad got two lawyers disciplined", "type": "number-reveal"},
+   {"text": "Two lawyers ran one ad. Their bar wanted them suspended.", "type": "in-medias-res"},
+   {"text": "Lawyers: would you risk your license for an ad?", "type": "call-out"},
+   {"text": "Why can lawyers advertise at all?", "type": "open-loop-question"},
+   {"text": "Lawyers were banned from saying their prices", "type": "pattern-interrupt"}]},
+ "traits": {"hook_type": "number-reveal", "niche": "law"},
+ "loops": [
+  "A $175 divorce ad got two lawyers disciplined (why would a price be a crime?)",
+  "Lawyers weren't allowed to advertise (so what did these two do?)",
+  "One ad in the Arizona Republic, 1976 (and the bar's answer?)",
+  "A committee wanted six months suspended (did it stick?)",
+  "They took it to the US Supreme Court (who won?)",
+  "In 1977 they won: lawyers can advertise (closed)"],
+ "photos": [
+  {"key": "a", "id": "Olympia Simplex.jpg"},
+  {"key": "b", "id": "BlackInkBottle.JPG"},
+  {"key": "c", "id": "\"Tibattant\" Desk MET DP291946.jpg"}],
+ "beats": [
+  {"kind": "photo", "photo": "a", "pan": -1, "text": "A $175 divorce ad got two lawyers disciplined",
+   "say": "A $175 divorce ad got two lawyers disciplined. Yes, for a price."},
+  {"kind": "slam", "text": "Lawyers couldn't advertise.", "accent": "couldn't", "bg": "ink",
+   "say": "Back then, a lawyer advertising broke the rules."},
+  {"kind": "photo", "photo": "b", "pan": 1,
+   "say": "In 1976, John Bates and Van O'Steen ran one anyway, in the Arizona Republic. Divorce, $175. Name change, $95."},
+  {"kind": "slam", "text": "Suspended for six months?", "accent": "six months", "bg": "gel",
+   "say": "The bar went after them. One committee wanted six months suspended."},
+  {"kind": "photo", "photo": "c", "pan": -1,
+   "say": "They fought it all the way to the US Supreme Court. And in 1977, they won."},
+  {"kind": "slam", "text": "Every lawyer ad exists because of it.", "accent": "because", "bg": "ink",
+   "say": "That ruling is why lawyers can advertise at all."},
+  {"kind": "end", "text": "Send this to a lawyer", "sub": "One true business story, every day.",
+   "say": "Send this to a lawyer who still thinks ads are beneath them."}
+ ]
+}
