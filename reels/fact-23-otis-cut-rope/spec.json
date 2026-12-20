@@ -1,0 +1,121 @@
+{
+ "v": 2,
+ "id": "fact-23-otis-cut-rope",
+ "format": "fact",
+ "stage": "top",
+ "title": "Elisha Otis had his own rope cut at the 1854 world's fair",
+ "caption": "A man stood on a platform and ordered the rope that held it cut.\n\nIn 1854, at the New York world's fair in the Crystal Palace, Elisha Otis rode a platform high in the air and had its rope cut with an axe. His safety brake stopped it after a few inches. Hoists were seen as unsafe, and his sales had been slow; afterwards his orders doubled every year.\n\nSend this to someone who has to earn trust before they can sell.\n\n#businesshistory #trust",
+ "sources": [
+  "https://www.asme.org/topics-resources/content/elisha-graves-otis",
+  "https://www.scientificamerican.com/blog/anecdotes-from-the-archive/hold-the-elevator-how-otis-s-early-systems-worked/",
+  "https://en.wikipedia.org/wiki/Elisha_Otis"
+ ],
+ "hook": {
+  "text": "He ordered the rope cut while standing on it",
+  "type": "in-medias-res",
+  "frame0": "the hook as one big line on a dark slide, 'rope cut' in colour, whole at frame 0",
+  "candidates": [
+   {
+    "text": "He ordered the rope cut while standing on it",
+    "type": "in-medias-res"
+   },
+   {
+    "text": "Nobody would ride a lift. He cut its rope.",
+    "type": "pattern-interrupt"
+   },
+   {
+    "text": "Orders doubled every year after one axe swing",
+    "type": "number-reveal"
+   },
+   {
+    "text": "Would you buy from someone who won't test it on himself?",
+    "type": "call-out"
+   },
+   {
+    "text": "How do you sell something people fear?",
+    "type": "open-loop-question"
+   }
+  ]
+ },
+ "loops": [
+  "He ordered the rope cut while standing on it (why?)",
+  "New York, 1854, a world's fair (what was he selling?)",
+  "Hoists were seen as unsafe; cables snapped (so who would buy one?)",
+  "His safety brake wasn't selling (what could change that?)",
+  "He had the rope cut with an axe (did he fall?)",
+  "It dropped a few inches and stopped (and then?)",
+  "Orders doubled every year (closed)"
+ ],
+ "traits": {
+  "hook_type": "in-medias-res",
+  "niche": "manufacturing"
+ },
+ "photos": [
+  {
+   "key": "a",
+   "id": "Palm House, Royal Botanic Garden Edinburgh.JPG"
+  },
+  {
+   "key": "b",
+   "id": "Very rusty chain in rain 4.jpg"
+  },
+  {
+   "key": "c",
+   "id": "Chairlift La Crusc 01.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "kind": "slam",
+   "text": "He ordered the rope cut while standing on it",
+   "accent": "rope cut",
+   "bg": "ink",
+   "say": "He ordered the rope cut while standing on it."
+  },
+  {
+   "kind": "photo",
+   "photo": "a",
+   "pan": -1,
+   "say": "New York, 1854. A world's fair, and Elisha Otis had something to sell."
+  },
+  {
+   "kind": "slam",
+   "text": "Hoists were seen as unsafe.",
+   "accent": "unsafe.",
+   "bg": "gel",
+   "say": "Back then, hoists were seen as unsafe. If the cable broke, you fell."
+  },
+  {
+   "kind": "photo",
+   "photo": "b",
+   "pan": 1,
+   "say": "Otis had built a brake to catch the platform. Nobody was buying."
+  },
+  {
+   "kind": "slam",
+   "text": "Cut the rope. With an axe.",
+   "accent": "axe.",
+   "bg": "ink",
+   "say": "So he rode the platform high in the air, and had the rope cut with an axe."
+  },
+  {
+   "kind": "photo",
+   "photo": "c",
+   "pan": -1,
+   "say": "It dropped a few inches. Then it stopped. The crowd cheered."
+  },
+  {
+   "kind": "slam",
+   "text": "Orders doubled every year.",
+   "accent": "doubled",
+   "bg": "gel",
+   "say": "After that, his orders doubled every year."
+  },
+  {
+   "kind": "end",
+   "text": "Send this to someone who sells trust",
+   "sub": "One true business story, every day.",
+   "say": "He didn't say it was safe. He stood on it. Send this to someone who has to earn trust."
+  }
+ ]
+}
