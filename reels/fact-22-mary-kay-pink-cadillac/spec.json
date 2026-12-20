@@ -1,0 +1,121 @@
+{
+ "v": 2,
+ "id": "fact-22-mary-kay-pink-cadillac",
+ "format": "fact",
+ "stage": "top",
+ "title": "Mary Kay had a Cadillac painted to match her makeup",
+ "caption": "A founder matched a car to her blush, after a dealer told her to bring her husband.\n\nMary Kay Ash first asked a Lincoln dealer for a custom car and heard \"Little lady, go home and get your husband.\" A Cadillac dealer matched her blush to a paint called Mountain Laurel. In 1969 she gave her top five sellers pink Cadillacs; more than 24,000 have earned one since (company figure, 2019).\n\nSend this to a salon owner who was once told no.\n\n#businesshistory #beauty",
+ "sources": [
+  "https://www.mentalfloss.com/article/80034/story-behind-mary-kay-pink-cadillac",
+  "https://newsroom.marykay.com/media/top-beauty-brand-celebrates-50-years-of-an-american-icon-the-mary-kay-pink-cadillac/",
+  "https://en.wikipedia.org/wiki/Mary_Kay_Cosmetics"
+ ],
+ "hook": {
+  "text": "She had a Cadillac painted to match her makeup",
+  "type": "pattern-interrupt",
+  "frame0": "the hook as one big line on a dark slide, 'Cadillac' in colour, whole at frame 0",
+  "candidates": [
+   {
+    "text": "She had a Cadillac painted to match her makeup",
+    "type": "pattern-interrupt"
+   },
+   {
+    "text": "A dealer told her: bring your husband",
+    "type": "in-medias-res"
+   },
+   {
+    "text": "24,000 people earned a pink Cadillac",
+    "type": "number-reveal"
+   },
+   {
+    "text": "Ever been told to bring a man to a meeting?",
+    "type": "call-out"
+   },
+   {
+    "text": "Why are Mary Kay's cars pink?",
+    "type": "open-loop-question"
+   }
+  ]
+ },
+ "loops": [
+  "She had a Cadillac painted to match her makeup (why would she?)",
+  "Mary Kay Ash wanted a custom car, so she asked a Lincoln dealer (what did he say?)",
+  "\"Little lady, go home and get your husband.\" (so what did she do?)",
+  "She went to a Cadillac dealer and showed her blush (could they match it?)",
+  "They matched it from their paint archive: Mountain Laurel (and then?)",
+  "In 1969 her top five sellers got pink Cadillacs (how many since?)",
+  "More than 24,000 have earned one (closed)"
+ ],
+ "traits": {
+  "hook_type": "pattern-interrupt",
+  "niche": "beauty"
+ },
+ "photos": [
+  {
+   "key": "a",
+   "id": "Suitcase BW 2025-08-17 14-54-11.jpg"
+  },
+  {
+   "key": "b",
+   "id": "Nizza-Soap-4070848.jpg"
+  },
+  {
+   "key": "c",
+   "id": "Rosa canina focus stacked-20220522-RM-123334.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "kind": "slam",
+   "text": "She had a Cadillac painted to match her makeup",
+   "accent": "Cadillac",
+   "bg": "ink",
+   "say": "She had a Cadillac painted to match her makeup."
+  },
+  {
+   "kind": "photo",
+   "photo": "a",
+   "pan": -1,
+   "say": "Mary Kay Ash ran a cosmetics company in Dallas. First, she asked a Lincoln dealer."
+  },
+  {
+   "kind": "slam",
+   "text": "\"Little lady, go home and get your husband.\"",
+   "accent": "husband.\"",
+   "bg": "gel",
+   "say": "He told her, \"Little lady, go home and get your husband.\""
+  },
+  {
+   "kind": "photo",
+   "photo": "b",
+   "pan": 1,
+   "say": "So she went to a Cadillac dealer and showed him the blush from her compact."
+  },
+  {
+   "kind": "slam",
+   "text": "Matched from their paint archive: Mountain Laurel.",
+   "accent": "Mountain Laurel.",
+   "bg": "ink",
+   "say": "They matched it from their paint archive. Mountain Laurel."
+  },
+  {
+   "kind": "photo",
+   "photo": "c",
+   "pan": -1,
+   "say": "In 1969, she gave her top five sellers pink Cadillacs of their own."
+  },
+  {
+   "kind": "slam",
+   "text": "24,000+ sellers have earned one.",
+   "accent": "24,000+",
+   "bg": "gel",
+   "say": "Since then, more than 24,000 sellers have earned one."
+  },
+  {
+   "kind": "end",
+   "text": "Send this to a salon owner",
+   "sub": "One true business story, every day.",
+   "say": "The dealer wanted her husband. She built a fleet. Send this to a salon owner who was once told no."
+  }
+ ]
+}
