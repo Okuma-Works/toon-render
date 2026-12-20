@@ -1,0 +1,233 @@
+{
+ "format": "ai",
+ "accent": [
+  "first",
+  "puppy",
+  "asleep",
+  "another",
+  "answers",
+  "repeats",
+  "forty-eight",
+  "nothing"
+ ],
+ "hold": 3.3,
+ "caption": {
+  "size": 96,
+  "muted": false,
+  "top": 1350
+ },
+ "scenes": [
+  {
+   "type": "night",
+   "start": {
+    "line": 0
+   },
+   "cues": {
+    "ping": {
+     "line": 0,
+     "word": "reply"
+    },
+    "question": {
+     "line": 0
+    },
+    "tomorrow": {
+     "line": 2,
+     "word": "seven"
+    },
+    "reply": {
+     "line": 2,
+     "word": "another"
+    }
+   },
+   "text": {
+    "hook": [
+     "Puppy eats sofa.",
+     "Trainer sleeps."
+    ],
+    "time1": "20:50",
+    "time2": "07:00",
+    "question": [
+     "Puppy chewed my sofa.",
+     "Any slots this week?"
+    ],
+    "reply": [
+     "Sorry, just saw this!"
+    ],
+    "phone": [
+     "1 new",
+     "message"
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "x": 540,
+      "y": 1020,
+      "s": 1
+     },
+     {
+      "at": 1.5,
+      "x": 580,
+      "y": 1030,
+      "s": 1.08
+     },
+     {
+      "at": 3.0,
+      "x": 500,
+      "y": 1020,
+      "s": 1.14
+     },
+     {
+      "at": 4.5,
+      "x": 560,
+      "y": 1040,
+      "s": 1.1
+     },
+     {
+      "at": 6.2,
+      "x": 520,
+      "y": 1020,
+      "s": 1.14
+     },
+     {
+      "at": 8.0,
+      "x": 560,
+      "y": 1030,
+      "s": 1.06
+     },
+     {
+      "at": 9.6,
+      "x": 540,
+      "y": 1020,
+      "s": 1
+     },
+     {
+      "at": 10.7,
+      "x": 530,
+      "y": 1030,
+      "s": 1.1
+     },
+     {
+      "at": 11.8,
+      "x": 540,
+      "y": 1020,
+      "s": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "call",
+   "start": {
+    "line": 3
+   },
+   "cues": {
+    "tap": {
+     "line": 3,
+     "word": "talk",
+     "offset": 0.06
+    },
+    "pick": {
+     "line": 3,
+     "word": "now",
+     "offset": 0.3
+    },
+    "readback": {
+     "line": 4,
+     "word": "repeats"
+    }
+   },
+   "text": {
+    "shots": [
+     {
+      "at": 2.2,
+      "x": 450,
+      "y": 700,
+      "s": 1.3
+     },
+     {
+      "at": 3.9,
+      "x": 600,
+      "y": 640,
+      "s": 1.1
+     },
+     {
+      "at": 6.0,
+      "x": 540,
+      "y": 960,
+      "s": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "clock",
+   "start": {
+    "line": 5
+   },
+   "cues": {
+    "h24": {
+     "line": 5,
+     "word": "halfway"
+    },
+    "frames": {
+     "line": 5,
+     "word": "frames"
+    },
+    "h48": {
+     "line": 5,
+     "word": "forty"
+    },
+    "work": {
+     "line": 5,
+     "word": "homepage"
+    },
+    "biz": {
+     "line": 5,
+     "word": "homepage",
+     "offset": 0.5
+    }
+   }
+  },
+  {
+   "type": "zero",
+   "start": {
+    "line": 6
+   },
+   "cues": {
+    "nothing": {
+     "line": 6,
+     "word": "nothing"
+    },
+    "until": {
+     "line": 6,
+     "word": "until"
+    },
+    "seen": {
+     "line": 6,
+     "word": "seen"
+    }
+   }
+  },
+  {
+   "type": "cta",
+   "start": {
+    "line": 7
+   },
+   "cues": {
+    "hit": {
+     "line": 7,
+     "word": "first"
+    }
+   },
+   "text": {
+    "keyword": "FIRST",
+    "head": "Comment",
+    "sub": [
+     "We'll make the first version",
+     "of your homepage. Free, in 48 hours."
+    ],
+    "send": "Send this to a dog trainer who sleeps with the phone off"
+   }
+  }
+ ]
+}
