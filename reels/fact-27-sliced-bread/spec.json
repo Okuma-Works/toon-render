@@ -1,0 +1,120 @@
+{
+ "v": 2,
+ "id": "fact-27-sliced-bread",
+ "format": "fact",
+ "stage": "top",
+ "title": "Bakers said sliced bread would go stale",
+ "caption": "Bakers told a jeweler his bread slicer would never work.\n\nOtto Rohwedder sold his three jewelry shops to build it. A fire in 1917 burned his first machine and every blueprint. In 1928 a baker friend, Frank Bench in Chillicothe, Missouri, put the slicer to work. Sliced loaves went stale faster, so he held each loaf together with a U-shaped pin. By 1933, American bakeries made more sliced loaves than whole ones.\n\nSend this to a baker.\n\n#bakery #businesshistory #smallbusiness",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Otto_Frederick_Rohwedder",
+  "https://www.history.com/articles/who-invented-sliced-bread",
+  "https://time.com/3946461/sliced-bread-history/"
+ ],
+ "hook": {
+  "text": "Bakers said sliced bread would go stale",
+  "type": "call-out",
+  "frame0": "the hook as one big line on a dark slide, 'stale' in colour, whole at frame 0",
+  "candidates": [
+   {
+    "text": "Bakers said sliced bread would go stale",
+    "type": "call-out"
+   },
+   {
+    "text": "A jeweler sold three shops to slice bread",
+    "type": "in-medias-res"
+   },
+   {
+    "text": "The loaf that needed a pin",
+    "type": "pattern-interrupt"
+   },
+   {
+    "text": "Why did every baker doubt sliced bread?",
+    "type": "open-loop-question"
+   },
+   {
+    "text": "By 1933 sliced bread had won",
+    "type": "number-reveal"
+   }
+  ]
+ },
+ "loops": [
+  "Bakers said sliced bread would go stale (who made it anyway?)",
+  "A jeweler sold three shops to build a slicer (did it survive?)",
+  "A fire burned the machine and every blueprint (and then?)",
+  "A baker friend said yes in 1928 (did the bakers have a point?)",
+  "Sliced loaves went stale faster (what fixed it?)",
+  "A U-shaped pin held each loaf together (did it work?)",
+  "By 1933 sliced beat whole (closed)"
+ ],
+ "traits": {
+  "hook_type": "call-out",
+  "niche": "food"
+ },
+ "photos": [
+  {
+   "key": "a",
+   "id": "Jewellery Workshop, University for the Creative Arts (Farnham Campus), Surrey - September 2025 - 01.jpg"
+  },
+  {
+   "key": "b",
+   "id": "Kneading bread by hand.jpg"
+  },
+  {
+   "key": "c",
+   "id": "Sourdough bread.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "kind": "slam",
+   "text": "Bakers said sliced bread would go stale",
+   "accent": "stale",
+   "bg": "ink",
+   "say": "Bakers said sliced bread would go stale."
+  },
+  {
+   "kind": "photo",
+   "photo": "a",
+   "pan": -1,
+   "say": "So a jeweler in Missouri sold his three shops to build a bread slicer."
+  },
+  {
+   "kind": "photo",
+   "photo": "b",
+   "pan": 1,
+   "say": "A fire in 1917 burned his first machine and every blueprint. He built another."
+  },
+  {
+   "kind": "slam",
+   "text": "A baker friend said yes.",
+   "accent": "yes.",
+   "bg": "gel",
+   "say": "In 1928 his friend Frank Bench, a baker in Chillicothe, said yes."
+  },
+  {
+   "kind": "photo",
+   "photo": "c",
+   "pan": -1,
+   "say": "The doubters were half right. Sliced loaves went stale faster."
+  },
+  {
+   "kind": "slam",
+   "text": "His fix was a pin.",
+   "accent": "pin.",
+   "bg": "ink",
+   "say": "His fix was a pin. A U-shaped pin held each loaf together in its wrapper."
+  },
+  {
+   "kind": "photo",
+   "photo": "a",
+   "pan": 1,
+   "say": "By 1933, American bakeries made more sliced loaves than whole ones."
+  },
+  {
+   "kind": "end",
+   "text": "Send this to a baker",
+   "sub": "One true business story, every day.",
+   "say": "Send this to a baker who says it won't work."
+  }
+ ]
+}
