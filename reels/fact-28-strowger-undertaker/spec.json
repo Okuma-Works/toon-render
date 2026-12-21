@@ -1,0 +1,119 @@
+{
+ "v": 2,
+ "id": "fact-28-strowger-undertaker",
+ "format": "fact",
+ "stage": "top",
+ "title": "The undertaker who thought the operator stole his funerals",
+ "caption": "An undertaker was sure the phone operator was sending his customers to a rival.\n\nAs the story goes, Almon Strowger in Kansas City believed the operator was his competitor's wife. He built an automatic telephone exchange, reportedly from a collar box and straight pins. He got the patent in 1891, and the first exchange opened in La Porte, Indiana in 1892.\n\nSend this to an owner who blames the system.\n\nWe work the same way: before you pay anything, we make the first version of your homepage. Comment FIRST and we'll make yours. okumaworks.com\n\n#smallbusiness #history",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Almon_Strowger",
+  "https://www.ebsco.com/research-starters/history/strowger-patents-automatic-dial-telephone-system/",
+  "https://www.sparkmuseum.org/almon-b-strowger-the-undertaker-who-revolutionized-telephone-technology/"
+ ],
+ "hook": {
+  "text": "He thought the phone operator stole his funerals",
+  "type": "in-medias-res",
+  "frame0": "the hook as one big line on a dark slide, 'stole' in colour, whole at frame 0",
+  "candidates": [
+   {
+    "text": "He thought the phone operator stole his funerals",
+    "type": "in-medias-res"
+   },
+   {
+    "text": "An undertaker reinvented the telephone",
+    "type": "pattern-interrupt"
+   },
+   {
+    "text": "Undertakers: your phone line is not safe",
+    "type": "call-out"
+   },
+   {
+    "text": "Who sent the funeral to his rival?",
+    "type": "open-loop-question"
+   },
+   {
+    "text": "A collar box and straight pins",
+    "type": "number-reveal"
+   }
+  ]
+ },
+ "loops": [
+  "He thought the operator stole his funerals (why?)",
+  "An undertaker in Kansas City, every call by operator (so?)",
+  "He believed she was his rival's wife (what did he do?)",
+  "He built a phone with no operator (from what?)",
+  "A collar box and straight pins (did it get anywhere?)",
+  "Patent 1891, exchange 1892 (closed)"
+ ],
+ "traits": {
+  "hook_type": "in-medias-res",
+  "niche": "funeral"
+ },
+ "photos": [
+  {
+   "key": "a",
+   "id": "Phone Repair 02.jpg"
+  },
+  {
+   "key": "b",
+   "id": "Wood Type close-up.jpg"
+  },
+  {
+   "key": "c",
+   "id": "Network switches.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "kind": "slam",
+   "text": "He thought the phone operator stole his funerals",
+   "accent": "stole",
+   "bg": "ink",
+   "say": "He thought the phone operator stole his funerals."
+  },
+  {
+   "kind": "photo",
+   "photo": "a",
+   "pan": -1,
+   "say": "Almon Strowger was an undertaker in Kansas City. Every call went through an operator."
+  },
+  {
+   "kind": "photo",
+   "photo": "b",
+   "pan": 1,
+   "say": "He believed she was his rival's wife, sending his calls to her husband."
+  },
+  {
+   "kind": "slam",
+   "text": "A phone with no operator.",
+   "accent": "no operator.",
+   "bg": "gel",
+   "say": "So he built a phone system with no operator."
+  },
+  {
+   "kind": "photo",
+   "photo": "c",
+   "pan": -1,
+   "say": "The first model was reportedly a collar box and straight pins."
+  },
+  {
+   "kind": "photo",
+   "photo": "a",
+   "pan": 1,
+   "say": "He got a patent in 1891. In 1892 the first exchange opened in Indiana."
+  },
+  {
+   "kind": "slam",
+   "text": "Most owners curse the phone. He reinvented it.",
+   "accent": "reinvented it.",
+   "bg": "ink",
+   "say": "Most owners curse the phone. He reinvented it."
+  },
+  {
+   "kind": "end",
+   "text": "Send this to an owner who blames the system",
+   "sub": "One true business story, every day.",
+   "say": "Send this to an owner who blames the system."
+  }
+ ]
+}
