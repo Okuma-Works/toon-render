@@ -1,0 +1,120 @@
+{
+ "v": 2,
+ "id": "fact-25-lincoln-almanac",
+ "format": "fact",
+ "stage": "top",
+ "title": "Lincoln won a murder trial with an almanac",
+ "caption": "A lawyer opened a book in court and a murder case fell apart.\n\nIn 1858 in Illinois, Duff Armstrong stood trial for murder. The main witness said the moon was bright as day, so he saw the blow. His lawyer, Abraham Lincoln, showed the jury an almanac: the moon was low on the horizon, nearly set. Armstrong was found not guilty, and Lincoln is said to have taken no fee.\n\nSend this to a lawyer who likes proof.\n\nWe work the same way: before you pay anything, we make the first version of your homepage. Comment FIRST and we'll make yours. okumaworks.com\n\n#lawyers #history",
+ "sources": [
+  "https://presidentlincoln.illinois.gov/Blog/Posts/9/Abraham-Lincoln/2020/7/People-v-Armstrong/blog-post/",
+  "https://en.wikipedia.org/wiki/Duff_Armstrong",
+  "https://www.almanac.com/abraham-lincoln-almanac-and-murder-trial"
+ ],
+ "hook": {
+  "text": "He opened an almanac in a murder trial",
+  "type": "in-medias-res",
+  "frame0": "the hook as one big line on a dark slide, 'almanac' in colour, whole at frame 0",
+  "candidates": [
+   {
+    "text": "He opened an almanac in a murder trial",
+    "type": "in-medias-res"
+   },
+   {
+    "text": "A lawyer beat a murder charge with a calendar",
+    "type": "pattern-interrupt"
+   },
+   {
+    "text": "The witness swore the moon was bright as day",
+    "type": "bold-claim"
+   },
+   {
+    "text": "Can a calendar acquit a man of murder?",
+    "type": "open-loop-question"
+   },
+   {
+    "text": "Every lawyer should steal this courtroom move",
+    "type": "call-out"
+   }
+  ]
+ },
+ "loops": [
+  "He opened an almanac in a murder trial (why?)",
+  "Illinois, 1858, Duff Armstrong on trial for murder (what did the witness say?)",
+  "The witness swore the moon was bright as day (so?)",
+  "Armstrong's lawyer was Abraham Lincoln (what did he do?)",
+  "The almanac showed the moon nearly set (and the jury?)",
+  "Not guilty, no fee (closed)"
+ ],
+ "traits": {
+  "hook_type": "in-medias-res",
+  "niche": "law"
+ },
+ "photos": [
+  {
+   "key": "a",
+   "id": "Dülmen, Umland -- 2014 -- 7056.jpg"
+  },
+  {
+   "key": "b",
+   "id": "Old Books 01.JPG"
+  },
+  {
+   "key": "c",
+   "id": "13-11-02-olb-by-RalfR-03.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "kind": "slam",
+   "text": "He opened an almanac in a murder trial",
+   "accent": "almanac",
+   "bg": "ink",
+   "say": "He opened an almanac in a murder trial."
+  },
+  {
+   "kind": "photo",
+   "photo": "a",
+   "pan": -1,
+   "say": "Illinois, 1858. Duff Armstrong is on trial for murder."
+  },
+  {
+   "kind": "slam",
+   "text": "The moon was bright as day.",
+   "accent": "bright as day.",
+   "bg": "gel",
+   "say": "The main witness swore the moon was bright as day. He saw everything."
+  },
+  {
+   "kind": "photo",
+   "photo": "b",
+   "pan": 1,
+   "say": "Armstrong's lawyer was Abraham Lincoln. And Lincoln had a book."
+  },
+  {
+   "kind": "slam",
+   "text": "The moon was nearly set.",
+   "accent": "nearly set.",
+   "bg": "ink",
+   "say": "He showed the jury the almanac. The moon was low on the horizon, nearly set."
+  },
+  {
+   "kind": "photo",
+   "photo": "c",
+   "pan": -1,
+   "say": "Not guilty. Lincoln is said to have taken no fee."
+  },
+  {
+   "kind": "slam",
+   "text": "Don't argue it. Show the page.",
+   "accent": "Show the page.",
+   "bg": "gel",
+   "say": "Don't argue it. Show the page."
+  },
+  {
+   "kind": "end",
+   "text": "Send this to a lawyer who likes proof",
+   "sub": "One true business story, every day.",
+   "say": "The best proof is the one anyone can check. Send this to a lawyer who likes proof."
+  }
+ ]
+}
