@@ -1,0 +1,120 @@
+{
+ "v": 2,
+ "id": "fact-24-master-lock-bullet-v2",
+ "format": "fact",
+ "stage": "top",
+ "title": "Master Lock shot its own padlock in a Super Bowl ad",
+ "caption": "A lock company put a rifle bullet through its own product on live TV.\n\nIn January 1974, Master Lock spent almost its whole year's marketing budget on one Super Bowl ad: a sharpshooter fires at a padlock, and the lock holds. \"Tough under fire\" ran in the game for ten years. The company began with a traveling locksmith, Harry Soref, and a lock made from layers of steel.\n\nSend this to someone who sells something solid.\n\n#businesshistory #trades",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Master_Lock",
+  "https://www.adweek.com/brand-marketing/the-super-bowl-ad-that-worked-so-well-it-no-longer-needs-to-be-in-the-big-game/"
+ ],
+ "hook": {
+  "text": "Why shoot your own padlock on live TV?",
+  "type": "open-loop-question",
+  "frame0": "the hook as one big line on a dark slide, 'shoot your own padlock' in colour, whole at frame 0",
+  "candidates": [
+   {
+    "text": "Why shoot your own padlock on live TV?",
+    "type": "open-loop-question"
+   },
+   {
+    "text": "A lock company fired a rifle at its own product",
+    "type": "in-medias-res"
+   },
+   {
+    "text": "One ad ate almost their whole marketing budget",
+    "type": "number-reveal"
+   },
+   {
+    "text": "Would you buy a lock nobody dared shoot?",
+    "type": "call-out"
+   },
+   {
+    "text": "A locksmith bet his year on one gunshot",
+    "type": "pattern-interrupt"
+   }
+  ]
+ },
+ "loops": [
+  "Why shoot your own padlock on live TV? (why would they?)",
+  "Super Bowl, January 1974, Master Lock had one chance (what did it do?)",
+  "It spent almost its whole marketing budget on one ad (on what?)",
+  "A sharpshooter fired a rifle at a padlock on screen (what happened?)",
+  "The shot hit and the lock held (why did it hold?)",
+  "Founder Harry Soref, a traveling locksmith, built it from layers of steel (so what did they say?)",
+  "Tough under fire, ten Super Bowls (closed)"
+ ],
+ "traits": {
+  "hook_type": "open-loop-question",
+  "niche": "trades"
+ },
+ "photos": [
+  {
+   "key": "a",
+   "id": "Solex 99 30 padlock with keys (DSCF2659).jpg"
+  },
+  {
+   "key": "b",
+   "id": "Key ring.jpg"
+  },
+  {
+   "key": "c",
+   "id": "001 2019 06 23 Schluessel und Schluesselloecher.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "kind": "photo",
+   "photo": "a",
+   "pan": -1,
+   "text": "Why shoot your own padlock on live TV?",
+   "say": "Why shoot your own padlock on live TV?"
+  },
+  {
+   "kind": "photo",
+   "photo": "b",
+   "pan": 1,
+   "say": "Super Bowl, January 1974. Master Lock gets one shot at showing off its padlock."
+  },
+  {
+   "kind": "slam",
+   "text": "Almost its whole ad budget. One ad.",
+   "accent": "One ad.",
+   "bg": "gel",
+   "say": "It spent almost its entire year of marketing on a single ad."
+  },
+  {
+   "kind": "slam",
+   "text": "A sharpshooter. A rifle. The lock.",
+   "accent": "rifle.",
+   "bg": "ink",
+   "say": "On screen, a sharpshooter fired a rifle straight at a padlock."
+  },
+  {
+   "kind": "photo",
+   "photo": "c",
+   "pan": -1,
+   "say": "The shot hit. The lock held."
+  },
+  {
+   "kind": "photo",
+   "photo": "a",
+   "pan": 1,
+   "say": "Founder Harry Soref, a traveling locksmith, built that lock from layers of steel."
+  },
+  {
+   "kind": "slam",
+   "text": "Tough under fire.",
+   "accent": "Tough",
+   "bg": "gel",
+   "say": "Tough under fire. They ran it in the Super Bowl for ten years."
+  },
+  {
+   "kind": "end",
+   "text": "Send this to a locksmith or a hardware-store owner",
+   "sub": "One true business story, every day.",
+   "say": "Don't say it's strong. Shoot it. Send this to a locksmith or a hardware-store owner."
+  }
+ ]
+}
