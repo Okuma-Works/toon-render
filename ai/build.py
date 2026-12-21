@@ -42,6 +42,7 @@ music/mix.py would pick for its id, or "bed": "ai/<file>.mp3" (a file in music/l
   half-beat between two moves onto that (never to before its own scene starts). The captions stay on the spoken words.
 - "caption": {"size": 80, "muted": false} makes the captions bigger and drops the dimmed not-yet-spoken words (default 66, dimmed).
   "top": 820 puts the caption band's top at that y (default 1236, the desk line); optional.
+  "from": 1.0 holds the captions back until that second (words already spoken light then); optional.
 - "transition": "iris" | "pixel-dissolve" | "diamond-wipe" | "blinds" lays a pixel-art screen transition over every
   cut but the one into the comment card (kit/overlays/wipe.html, pixelfx): closed exactly on the cut, 0.9 s in all.
   Leave it out for hard cuts, which is what every reel had before.
@@ -145,13 +146,13 @@ def caption_groups(words):
     return merged
 
 
-def captions_html(words, accent, until, top=CAPTION_TOP, stops=(), size=66, muted=True):
+def captions_html(words, accent, until, top=CAPTION_TOP, stops=(), size=66, muted=True, frm=0.0):
     """stops: times where a scene that draws its own words begins; a caption never hangs over into one."""
     words = [w for w in words if w["s"] < until]
     gs = caption_groups(words)
     clips, tw = [], []
     for gi, g in enumerate(gs):
-        start = max(0.0, g[0]["s"] - 0.06)
+        start = max(frm, g[0]["s"] - 0.06)
         nxt = gs[gi + 1][0]["s"] - 0.06 if gi + 1 < len(gs) else until
         end = min([nxt, g[-1]["e"] + 0.9, until] + [t for t in stops if t > start])
         used, spans = False, []
@@ -160,8 +161,8 @@ def captions_html(words, accent, until, top=CAPTION_TOP, stops=(), size=66, mute
             if clean(w["w"]) in accent and not used and len(g) > 1:
                 cls, used = " acc", True
             spans.append(f'<span id="cap-{gi}-{wi}" class="w{cls}">{html.escape(w["w"].replace(chr(34), ""))}</span>')
-            tw.append(f'tl.set("#cap-{gi}-{wi}", {{ opacity: 1 }}, 0);' if w["s"] < 0.05 else
-                      f'tl.to("#cap-{gi}-{wi}", {{ opacity: 1, duration: 0.08, ease: "none" }}, {w["s"]:.3f});')
+            tw.append(f'tl.set("#cap-{gi}-{wi}", {{ opacity: 1 }}, 0);' if w["s"] < 0.05 and frm <= 0 else
+                      f'tl.to("#cap-{gi}-{wi}", {{ opacity: 1, duration: 0.08, ease: "none" }}, {max(w["s"], frm):.3f});')
         # each group is shown and hidden by the timeline, not a timed clip of its own (a file with 20+ timed
         # elements fails `check --strict` with timeline_track_too_dense)
         clips.append(f'    <div id="cap-{gi}" class="grp" data-layout-allow-safe-zone><div class="inner" id="cap-in-{gi}">{" ".join(spans)}</div></div>')
@@ -384,7 +385,7 @@ def main():
     until = cta_start if cta_start is not None else total
     spoken = [w for w in W.words if not any(a <= w["s"] < b for a, b in typed)] if spec.get("captions", True) else []
     cap, n = captions_html(spoken, {a.lower() for a in spec.get("accent", [])}, until, stops=[a for a, _ in typed],
-                         **{k: v for k, v in (("size", spec.get("caption", {}).get("size")), ("muted", spec.get("caption", {}).get("muted")), ("top", spec.get("caption", {}).get("top"))) if v is not None})
+                         **{k: v for k, v in (("size", spec.get("caption", {}).get("size")), ("muted", spec.get("caption", {}).get("muted")), ("top", spec.get("caption", {}).get("top")), ("frm", spec.get("caption", {}).get("from"))) if v is not None})
     (out / "compositions" / "captions.html").write_text(cap, encoding="utf-8")
     hosts.append(f'      <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" class="clip"\n'
                  f'        data-start="0" data-duration="{until}" data-track-index="2" data-track-kind="captions" data-width="1080" '
