@@ -4,6 +4,8 @@
        Optional (a redo's picture notes; a scene without them draws as before): text.hook [lines] = the hook, big in the top third from frame 0,
        with the bubble at full size from frame 0 and the clock small beside it; text.cam {x, y, s} = a camera close on that point; text.pop = true: the bubble springs in at cue question instead of showing from frame 0; text.time1b + text.tickAt = the clock ticks to time1b at that scene second; text.bubbleScale = the chat bubbles' size (default 1); text.shots [{at,x,y,s}] = hard-cut camera shots (scene seconds), each held until the next, replacing text.cam.
        text.replySolo = true: the question leaves as the reply arrives (no overlap); text.replyY = the reply bubble's top (default 600); text.seenSize = the size of the seen line (default 34).
+       text.castle = true: a big bouncy castle wobbles beside him from frame 0 and sags at cue sag; he sits further right to make room.
+       text.askScale / askW / askY = the question bubble's own size, width and top; text.askFixed = it holds still while the camera moves; text.clockAt [x, y] = where the small clock sits.
        text: time1 "23:00", time2 "09:14", question [lines], reply [lines], phone [lines], seen "Seen 09:14" -->
   <style>
     @font-face { font-family: "Host Grotesk"; src: url("assets/fonts/host-grotesk.woff2") format("woff2"); font-weight: 400 700; }
@@ -43,26 +45,50 @@
         return o;
       }
       const H = T.hook, BS = T.bubbleScale || 1;
+      const SAG = C.sag ?? 1e9, DX = T.castle ? 110 : 0;
+      // the bouncy castle, drawn about its ground point: it wobbles on its air, then goes soft at cue sag
+      function castle(t) {
+        const k = I.tick(t) * 5 + 41, u = t > SAG ? I.spring(t - SAG, 1.1, 4.5) : 0;
+        const skew = 3.2 * Math.cos(t * 2 * Math.PI * 1.15) * (1 - 0.6 * Math.min(1, u));
+        const sy = 1 + 0.03 * Math.sin(t * 2 * Math.PI * 2.3) - 0.3 * u;
+        const shape = (pts, fill, amp = 1.6) => `<path d="${I.poly(I.jitter(pts, k, amp), true)}" fill="${fill}" stroke="#F1EFEA" stroke-width="8" stroke-linejoin="round"/>`;
+        let o = "";
+        o += shape([[-150, -90], [-150, -300], [-95, -300], [-95, -265], [-35, -265], [-35, -300], [35, -300], [35, -265], [95, -265], [95, -300], [150, -300], [150, -90]], "#3B5BFF");
+        for (const side of [-1, 1]) {
+          o += `<g transform="translate(${side * 165} -80) rotate(${(side * 15 * u).toFixed(2)})">`;
+          o += shape([[-52, 0], [-48, -290], [48, -290], [52, 0]], "#2236B8");
+          for (const y of [-100, -195]) o += `<path d="M-48,${y} Q0,${y + 18} 48,${y}" fill="none" stroke="#F1EFEA" stroke-width="6"/>`;
+          o += shape([[-66, -286], [-6 + side * 50 * u, -410 + 80 * u], [66, -286]], "#F1EFEA");
+          o += `</g>`;
+        }
+        o += `<path d="M-68,-90 V-160 C-68,-250 68,-250 68,-160 V-90 Z" fill="#0B0C0F" stroke="#F1EFEA" stroke-width="8"/>`;
+        o += `<rect x="-232" y="-96" width="464" height="98" rx="46" fill="#3B5BFF" stroke="#F1EFEA" stroke-width="8"/>`;
+        for (const x of [-116, 0, 116]) o += `<path d="M${x},-92 Q${x + 14},-48 ${x},-2" fill="none" stroke="#F1EFEA" stroke-width="6"/>`;
+        return `<g transform="translate(272 1190) skewX(${skew.toFixed(2)}) scale(${(1 + 0.08 * u).toFixed(3)} ${sy.toFixed(3)})">${o}</g>`;
+      }
       function draw(t) {
         let CAM = T.cam;
         for (const sh of T.shots || []) if (t >= sh.at) CAM = sh;
-        const o = [H ? `<g transform="translate(745 505) scale(0.42)">` + clock(t) + `</g>` : clock(t)];
+        const CK = T.clockAt || [745, 505], ask = [];
+        const o = [H ? `<g transform="translate(${CK[0]} ${CK[1]}) scale(0.42)">` + clock(t) + `</g>` : clock(t)];
         if (H && !T.shots) H.forEach((ln, i) => o.push(I.text(540, 250 + i * 112, ln, 104, I.INK, "middle")));
-        o.push(owner(t));
+        if (T.castle) o.push(castle(t));
+        o.push(`<g transform="translate(${DX} 0)">` + owner(t));
         // z's rise from him while he sleeps (his breath, not decoration)
         if (t < TM) for (let j = 0; j < 3; j++) {
           const ph = ((t / 1.8) + j / 3) % 1;
           o.push(`<g opacity="${(Math.sin(ph * Math.PI) * 0.9).toFixed(3)}">` + I.text(700 + ph * 60 + j * 14, 760 - ph * 150, "z", 40 + j * 12, I.STEEL) + `</g>`);
         }
+        o.push(`</g>`);
         o.push(I.desk(t));
         // the phone on the desk lights up at the question and keeps buzzing, unanswered
         const on = t >= PING && t < TM && ((t - PING) % 1.4) < 0.42;
         const bx = on ? 6 * Math.sin(t * 22 * 6.283) : 0;
-        o.push(`<g transform="translate(${(880 + bx).toFixed(1)} 1050) scale(0.55)">` + I.phone(t, 0, 0, on ? 2 * Math.sin(t * 19 * 6.283) : 0, on ? 1 : 0, T.phone || ["1 new", "message"]) + `</g>`);
+        o.push(`<g transform="translate(${(880 + (T.castle ? 50 : 0) + bx).toFixed(1)} 1050) scale(0.55)">` + I.phone(t, 0, 0, on ? 2 * Math.sin(t * 19 * 6.283) : 0, on ? 1 : 0, T.phone || ["1 new", "message"]) + `</g>`);
         // the question
         if (t > Q - 0.05 && !(CAM && CAM.s > 1.3) && !(T.replySolo && t > REPLY - 0.05)) {
           const s = H && !T.pop ? 1 : I.spring(t - Q + 0.05, 1.5, 6);
-          o.push(`<g transform="translate(80 ${((H ? 540 : 440) + (1 - s) * 60).toFixed(1)}) scale(${(Math.min(1, 0.6 + 0.4 * s) * BS).toFixed(3)})">` + I.bubble(t, T.question || ["Hi! Are you free", "next week?"], false, 3, 640) + `</g>`);
+          (T.askFixed ? ask : o).push(`<g transform="translate(80 ${((T.askY || (H ? 540 : 440)) + (1 - s) * (T.askScale ? 170 : 60)).toFixed(1)}) scale(${(Math.min(1, 0.6 + 0.4 * s) * (T.askScale || BS)).toFixed(3)})">` + I.bubble(t, T.question || ["Hi! Are you free", "next week?"], false, 3, T.askW || 640) + `</g>`);
         }
         // the answer, next morning
         if (t > REPLY - 0.05) {
@@ -72,6 +98,7 @@
         }
         o.push(I.grain(t, "__ID__-grain"));
         if (CAM) { const k = CAM.s * (1 + 0.05 * t / DUR); o.unshift(`<g transform="translate(540 960) scale(${k.toFixed(4)}) translate(${-CAM.x} ${-CAM.y})">`); o.push(`</g>`); }
+        o.push(...ask);
         if (H && T.shots) H.forEach((ln, i) => o.push(I.text(540, 250 + i * 112, ln, 104, I.INK, "middle")));   // with shots the hook card stays put while the camera cuts
         svg.innerHTML = o.join("");
       }
