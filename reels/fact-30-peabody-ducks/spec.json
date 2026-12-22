@@ -1,0 +1,119 @@
+{
+ "v": 2,
+ "id": "fact-30-peabody-ducks",
+ "format": "fact",
+ "stage": "top",
+ "title": "The hotel that rolls out a red carpet for ducks",
+ "caption": "Twice a day, ducks march through a Memphis hotel lobby.\n\nThe story goes back to the 1930s: the Peabody's general manager came home from a hunting trip after a bit too much whiskey and put live duck decoys in the lobby fountain. Guests loved it. In 1940 a bellman and former circus animal trainer taught the ducks to march. Stock photos, not the Peabody.\n\nSend this to someone who runs a hotel.\n\n#hotels #memphis",
+ "sources": [
+  "https://www.peabodymemphis.com/peabody-ducks",
+  "https://www.audubon.org/magazine/tennessees-most-historic-hotel-also-home-greatest-duck-tradition"
+ ],
+ "hook": {
+  "text": "A hotel unrolls red carpet for ducks",
+  "type": "cold-open-result",
+  "frame0": "the hook as big words on a light slide, 'ducks' in colour",
+  "candidates": [
+   {
+    "text": "A hotel unrolls red carpet for ducks",
+    "type": "cold-open-result"
+   },
+   {
+    "text": "These ducks take the hotel elevator",
+    "type": "pattern-interrupt"
+   },
+   {
+    "text": "A whiskey prank still runs this lobby",
+    "type": "in-medias-res"
+   },
+   {
+    "text": "Why does this hotel employ a Duckmaster?",
+    "type": "open-loop-question"
+   },
+   {
+    "text": "One bellman drilled ducks for fifty years",
+    "type": "number-reveal"
+   }
+  ]
+ },
+ "loops": [
+  "A hotel unrolls red carpet for ducks (why?)",
+  "The Peabody, twice a day, across the lobby (how did this start?)",
+  "A manager, a hunting trip, too much whiskey (what did he do?)",
+  "Live decoys in the fountain (what happened?)",
+  "Guests loved it, then a circus animal trainer stepped in (what did he become?)",
+  "Duckmaster for over 50 years (what is the prank now?)",
+  "The thing the hotel is famous for (closed)"
+ ],
+ "traits": {
+  "hook_type": "cold-open-result",
+  "niche": "hospitality"
+ },
+ "photos": [
+  {
+   "key": "a",
+   "id": "Symmetric view of the staircase at The Fullerton Hotel Singapore.jpg"
+  },
+  {
+   "key": "b",
+   "id": "Cognac glass.jpg"
+  },
+  {
+   "key": "c",
+   "id": "Entrance lobby of Amantaka luxury Resort & Hotel at blue hour in Luang Prabang Laos.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "kind": "slam",
+   "text": "A hotel unrolls red carpet for ducks",
+   "accent": "ducks",
+   "say": "This hotel rolls out a red carpet. For ducks.",
+   "bg": "ink"
+  },
+  {
+   "kind": "photo",
+   "photo": "a",
+   "pan": 1,
+   "say": "The Peabody, in Memphis. Twice a day, they march across the lobby."
+  },
+  {
+   "kind": "photo",
+   "photo": "b",
+   "pan": -1,
+   "say": "It started in the 1930s. The manager got back from hunting, full of whiskey."
+  },
+  {
+   "kind": "slam",
+   "text": "Live decoys. In the fountain.",
+   "accent": "In the fountain.",
+   "say": "He thought it'd be funny to put live duck decoys in the lobby fountain.",
+   "bg": "gel"
+  },
+  {
+   "kind": "photo",
+   "photo": "c",
+   "pan": 1,
+   "say": "Guests loved it. Then in 1940, a bellman who'd trained circus animals stepped in."
+  },
+  {
+   "kind": "slam",
+   "text": "The Duckmaster.",
+   "accent": "Duckmaster.",
+   "say": "He taught them to march and became the Duckmaster. For over 50 years."
+  },
+  {
+   "kind": "slam",
+   "text": "A prank became the landmark.",
+   "accent": "landmark.",
+   "say": "One silly night became the thing that hotel is famous for.",
+   "bg": "gel"
+  },
+  {
+   "kind": "end",
+   "text": "Send this to someone who runs a hotel",
+   "sub": "One true business story, every day.",
+   "say": "Send this to someone who runs a hotel."
+  }
+ ]
+}
