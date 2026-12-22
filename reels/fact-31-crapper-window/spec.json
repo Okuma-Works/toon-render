@@ -1,0 +1,118 @@
+{
+ "v": 2,
+ "id": "fact-31-crapper-window",
+ "format": "fact",
+ "stage": "top",
+ "title": "The plumber who put toilets in his shop window",
+ "caption": "A Victorian plumber showed off the one thing people didn't show.\n\nThomas Crapper set up in Chelsea in 1861 and put toilet pans behind big plate-glass windows. It was said ladies fainted at the sight. His firm went on to hold four royal warrants. He didn't invent the flush toilet. Stock photos, not his shop.\n\nSend this to a plumber who does good work quietly.\n\n#plumbing #history",
+ "sources": [
+  "https://www.gracesguide.co.uk/Thomas_Crapper_and_Co",
+  "https://en.wikipedia.org/wiki/Thomas_Crapper"
+ ],
+ "hook": {
+  "text": "A plumber put toilets in his window",
+  "type": "in-medias-res",
+  "frame0": "the hook as big words on a dark slide, 'toilets' in colour",
+  "candidates": [
+   {
+    "text": "A plumber put toilets in his window",
+    "type": "in-medias-res"
+   },
+   {
+    "text": "Ladies fainted at this shop window",
+    "type": "pattern-interrupt"
+   },
+   {
+    "text": "Four royal warrants for one plumber",
+    "type": "number-reveal"
+   },
+   {
+    "text": "Would you put a toilet on display?",
+    "type": "open-loop-question"
+   },
+   {
+    "text": "Plumbers, this one showed off his work",
+    "type": "call-out"
+   }
+  ]
+ },
+ "loops": [
+  "A plumber put toilets in his window (who?)",
+  "Thomas Crapper, Chelsea (how did people take it?)",
+  "It was said ladies fainted (did it ruin him?)",
+  "The royals hired him, four warrants (was he the inventor?)",
+  "He didn't invent the flush toilet (then what did he do?)",
+  "He dared to show it (closed)"
+ ],
+ "traits": {
+  "hook_type": "in-medias-res",
+  "niche": "trades"
+ },
+ "photos": [
+  {
+   "key": "a",
+   "id": "Assortment of rusty pipes 1.jpg"
+  },
+  {
+   "key": "b",
+   "id": "Various tools hanging on a pegboard in a workshop setting with natural light filtering in.jpg"
+  },
+  {
+   "key": "c",
+   "id": "Keramik Vase BW 2026-04-04 18-45-36.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "kind": "slam",
+   "text": "A plumber put toilets in his window",
+   "accent": "toilets",
+   "say": "A plumber filled his shop window with toilets."
+  },
+  {
+   "kind": "photo",
+   "photo": "a",
+   "pan": 1,
+   "say": "Chelsea, London, in Victorian times. His name was Thomas Crapper. Yes, really."
+  },
+  {
+   "kind": "slam",
+   "text": "Big glass. Full view.",
+   "accent": "Full view.",
+   "say": "He put the bowls right behind huge plate-glass windows, for the whole street.",
+   "bg": "ink"
+  },
+  {
+   "kind": "slam",
+   "text": "Ladies fainted. So they said.",
+   "accent": "fainted.",
+   "say": "It was said Victorian ladies fainted on the pavement at the sight.",
+   "bg": "gel"
+  },
+  {
+   "kind": "photo",
+   "photo": "b",
+   "pan": -1,
+   "say": "Bad for business? The royal family hired him."
+  },
+  {
+   "kind": "photo",
+   "photo": "c",
+   "pan": 1,
+   "say": "His firm went on to hold four royal warrants. For plumbing."
+  },
+  {
+   "kind": "slam",
+   "text": "He didn't invent the toilet.",
+   "accent": "didn't invent",
+   "say": "And he didn't even invent the flush toilet. He just dared to show it.",
+   "bg": "ink"
+  },
+  {
+   "kind": "end",
+   "text": "Send this to a plumber who hides good work",
+   "sub": "One true business story, every day.",
+   "say": "Send this to a plumber who does great work and never shows it."
+  }
+ ]
+}
