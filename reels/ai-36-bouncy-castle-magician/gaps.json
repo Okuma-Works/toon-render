@@ -1,0 +1,5 @@
+{"gaps": [{"name": "rival gets job", "line": "He answers over breakfast. She's booked a magician.",
+  "idea": "A magician visibly taking the party while the castle man sleeps.", "closest": "night",
+  "why_not": "The night scene shows only the owner and his late reply; the magician is just a small line of text under it.",
+  "options": [{"name": "split night", "how": "The frame splits: the sleeping owner below, a magician's hat popping up above with a booked tag, on the word 'magician'."},
+              {"name": "reply race", "how": "Two reply bubbles race up from the parent's message; the magician's lands first and the owner's is crossed out on 'booked'."}]}]}

@@ -1,0 +1,14 @@
+{
+ "bed": "ai/from-page-to-practice.mp3",
+ "title": "From Page to Practice",
+ "offset": 0.42,
+ "mode": "under",
+ "beat": "free",
+ "bpm": 107.7,
+ "events": 18,
+ "on_beat": 0.278,
+ "on_half": 0.389,
+ "starts_on_beat": 1.0,
+ "before": 0.278,
+ "of": "scene starts and cues"
+}
