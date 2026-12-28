@@ -1,0 +1,45 @@
+{
+ "v": 2,
+ "id": "fact-32-selfridge-plane",
+ "format": "fact",
+ "stage": "top",
+ "title": "The shopkeeper who put a plane in his store",
+ "caption": "One London shopkeeper got an airplane onto the shop floor.\n\nIn 1909 Louis Blériot made the first airplane flight across the English Channel. Harry Gordon Selfridge, whose store had opened that March, put the plane on display. About 150,000 people saw it in four days. Stock photos, not the store or the plane.\n\nSend this to a shop owner who needs people through the door.\n\n#businesshistory #retail",
+ "sources": ["https://en.wikipedia.org/wiki/Selfridges", "https://en.wikipedia.org/wiki/Bl%C3%A9riot_XI", "https://en.wikipedia.org/wiki/Harry_Gordon_Selfridge"],
+ "hook": {
+  "text": "A shopkeeper parked a plane indoors",
+  "type": "pattern-interrupt",
+  "frame0": "a shop interior with wooden shelves, the hook over it, slowly moving",
+  "candidates": [
+   {"text": "A shopkeeper parked a plane indoors", "type": "pattern-interrupt"},
+   {"text": "150,000 people visited a shop for this", "type": "number-reveal"},
+   {"text": "His shop's star attraction was an airplane", "type": "in-medias-res"},
+   {"text": "Shop owners, steal this 1909 crowd trick", "type": "call-out"},
+   {"text": "What gets 150,000 people into a shop?", "type": "open-loop-question"}
+  ]
+ },
+ "loops": [
+  "A shopkeeper parked a plane indoors (which plane?)",
+  "The first one to fly the Channel (who flew it?)",
+  "Blériot, who broke a propeller blade landing (who was the shopkeeper?)",
+  "Selfridge, store four months old (did anyone come?)",
+  "About 150,000 in four days (why did it work?)",
+  "They needed a reason to walk in (closed)"
+ ],
+ "traits": {"hook_type": "pattern-interrupt", "niche": "retail"},
+ "photos": [
+  {"key": "a", "id": "Sabor Espana shop interior Cala Millor.jpg"},
+  {"key": "b", "id": "Cumulus clouds as seen from an airplane.JPG"},
+  {"key": "c", "id": "English queue - Flickr - gagilas.jpg"}
+ ],
+ "beats": [
+  {"kind": "photo", "photo": "a", "pan": -1, "text": "A shopkeeper parked a plane indoors", "say": "A London shopkeeper put an actual airplane inside his store."},
+  {"kind": "photo", "photo": "b", "pan": 1, "say": "Not just any plane. The first one ever to fly across the English Channel."},
+  {"kind": "slam", "text": "July 1909. Louis Blériot.", "accent": "Blériot.", "bg": "ink", "say": "July 1909. Louis Blériot lands so hard he breaks a propeller blade."},
+  {"kind": "slam", "text": "His shop was four months old.", "accent": "four months", "bg": "gel", "say": "The shopkeeper was Harry Selfridge, an American with a four month old store."},
+  {"kind": "photo", "photo": "c", "pan": -1, "say": "He got the plane, patched up, on show. And people poured in."},
+  {"kind": "slam", "text": "150,000 people. Four days.", "accent": "150,000", "say": "About 150,000 people in four days. To a shop."},
+  {"kind": "slam", "text": "A reason to walk in.", "accent": "reason", "bg": "ink", "say": "Nobody needed an airplane. They needed a reason to walk in."},
+  {"kind": "end", "text": "Send this to a shop owner", "sub": "One true business story, every day.", "say": "Send this to a shop owner who needs people through the door."}
+ ]
+}
