@@ -1,0 +1,46 @@
+{
+ "v": 2,
+ "id": "fact-33-eads-elephant",
+ "format": "fact",
+ "stage": "top",
+ "title": "The bridge that got an elephant test",
+ "caption": "Before St. Louis opened this bridge, an elephant walked onto it.\n\nJames Eads had no bridge-building experience. In June 1874 a circus elephant crossed his new bridge over the Mississippi while a crowd cheered. Many people believed elephants wouldn't step on anything unsafe. Then came 14 locomotives. It still carries traffic. Stock photos, not the Eads Bridge.\n\nSend this to a builder who lets the work do the talking. #businesshistory #engineering\n\nWe work the same way: before you pay anything, we make the first version of your homepage. Comment FIRST and we'll make yours. okumaworks.com",
+ "sources": ["https://en.wikipedia.org/wiki/Eads_Bridge", "https://www.pbs.org/wgbh/americanexperience/features/eads-st-louis-bridge-opening-and-disasters/"],
+ "hook": {
+  "text": "A circus elephant tested his bridge",
+  "type": "in-medias-res",
+  "frame0": "a lit bridge pylon at night, the hook over it, slowly moving",
+  "candidates": [
+   {"text": "A circus elephant tested his bridge", "type": "in-medias-res"},
+   {"text": "He had never built a bridge before", "type": "pattern-interrupt"},
+   {"text": "Would you trust an elephant's opinion?", "type": "open-loop-question"},
+   {"text": "Builders, this was one unusual inspection", "type": "call-out"},
+   {"text": "14 locomotives on one new bridge", "type": "number-reveal"}
+  ]
+ },
+ "loops": [
+  "A circus elephant tested his bridge (whose bridge?)",
+  "Eads had never built one (did people trust it?)",
+  "Railway bridges kept collapsing (why an elephant?)",
+  "Elephants were said to refuse unsafe ground (did it cross?)",
+  "It crossed and the crowd cheered (was that enough?)",
+  "14 locomotives went back and forth (did it hold up?)",
+  "It still carries traffic (closed)"
+ ],
+ "traits": {"hook_type": "in-medias-res", "niche": "trades"},
+ "photos": [
+  {"key": "a", "id": "Ada Bridge pylon (Sava river, Belgrade).jpg"},
+  {"key": "b", "id": "Construction workers in Mexico.jpg"},
+  {"key": "c", "id": "Steam locomotive gear (JŽ 06-018; Slovenia).jpg"}
+ ],
+ "beats": [
+  {"kind": "photo", "photo": "a", "pan": -1, "text": "A circus elephant tested his bridge", "say": "A circus elephant walked onto this man's brand new bridge."},
+  {"kind": "photo", "photo": "b", "pan": 1, "say": "St. Louis, 1874. James Eads had never built a bridge before."},
+  {"kind": "slam", "text": "Bridges kept collapsing.", "accent": "collapsing.", "bg": "ink", "say": "And back then, railway bridges kept collapsing. So why an elephant?"},
+  {"kind": "slam", "text": "Elephants know. People said.", "accent": "know.", "bg": "gel", "say": "People believed an elephant wouldn't set foot on anything unsafe."},
+  {"kind": "photo", "photo": "a", "pan": 1, "say": "This one walked right out toward Illinois while a big crowd cheered."},
+  {"kind": "photo", "photo": "c", "pan": -1, "say": "Then came the serious test. 14 locomotives, driven back and forth."},
+  {"kind": "slam", "text": "Still carrying traffic.", "accent": "Still", "bg": "ink", "say": "The bridge opened that July. It's still carrying traffic today."},
+  {"kind": "end", "text": "Send this to a builder", "sub": "One true business story, every day.", "say": "Send this to a builder who lets the work do the talking."}
+ ]
+}
