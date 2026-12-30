@@ -1,0 +1,48 @@
+{
+ "v": 2,
+ "id": "fact-36-belville-time",
+ "format": "fact",
+ "stage": "top",
+ "title": "The woman who sold the time",
+ "caption": "Her whole business was letting people look at her watch.\n\nRuth Belville checked an old pocket watch against the clock at Greenwich Observatory, then took the right time round to paying customers in London. In 1908 a rival mocked her in public. The newspapers noticed, and her sales went up. Stock photos, not her or her watch.\n\nSend this to someone whose rival keeps talking about them. #businesshistory #london",
+ "sources": ["https://en.wikipedia.org/wiki/Ruth_Belville", "https://www.rmg.co.uk/stories/time/greenwich-time-lady-ruth-belville"],
+ "hook": {
+  "text": "She sold the time from her handbag",
+  "type": "in-medias-res",
+  "frame0": "an open antique pocket watch, the hook over it",
+  "candidates": [
+   {"text": "She sold the time from her handbag", "type": "in-medias-res"},
+   {"text": "Her product was a look at her watch", "type": "pattern-interrupt"},
+   {"text": "Her rival's insult brought her customers", "type": "cold-open-result"},
+   {"text": "Watchmakers: she delivered time by hand", "type": "call-out"},
+   {"text": "Would you pay to see a watch?", "type": "open-loop-question"}
+  ]
+ },
+ "loops": [
+  "She sold the time from her handbag (how?)",
+  "She set her watch at Greenwich (who was it for?)",
+  "Customers paid to look at it (did anyone compete?)",
+  "A rival sent time by telegraph (what did he do?)",
+  "He mocked her in a speech (did it hurt her?)",
+  "The papers picked it up (what happened to sales?)",
+  "Sales went up and she kept going until 1940 (closed)"
+ ],
+ "traits": {"hook_type": "in-medias-res", "niche": "trades"},
+ "photos": [
+  {"key": "a", "id": "Longines 4 Grand Prix pocket watch - clockwork visible - enhanced resolution DSF3402-PSMS.jpg"},
+  {"key": "b", "id": "London Big Ben Inner Clock Face 1070925-PSD.jpg"},
+  {"key": "c", "id": "Handmade historical medieval reconstruction bag 02.jpg"},
+  {"key": "d", "id": "Dülmen, Heilig-Kreuz-Kirche, Uhrwerk -- 2019 -- 3056.jpg"}
+ ],
+ "beats": [
+  {"kind": "photo", "photo": "a", "pan": -1, "text": "She sold the time from her handbag", "say": "This woman carried the time around London in her handbag."},
+  {"kind": "photo", "photo": "b", "pan": 1, "say": "Ruth Belville set her old pocket watch at Greenwich Observatory."},
+  {"kind": "photo", "photo": "c", "pan": -1, "say": "Then she visited her customers, who paid to look at it."},
+  {"kind": "photo", "photo": "d", "pan": 1, "say": "A rival company sent time by telegraph. Its director wasn't a fan."},
+  {"kind": "slam", "text": "Old-fashioned, he said.", "accent": "Old-fashioned,", "bg": "ink", "say": "In 1908 he gave a speech calling her methods old-fashioned."},
+  {"kind": "slam", "text": "And he got personal.", "accent": "personal.", "bg": "gel", "say": "He even hinted she got business by being a woman."},
+  {"kind": "photo", "photo": "a", "pan": 1, "say": "The Times printed it, the story spread, and her sales went up."},
+  {"kind": "slam", "text": "Free advertising.", "accent": "Free", "bg": "gel", "say": "She called it free advertising. And she kept selling time until 1940."},
+  {"kind": "end", "text": "Send this to someone with a loud rival", "sub": "One true business story, every day.", "say": "Send this to someone whose rival won't stop talking."}
+ ]
+}
