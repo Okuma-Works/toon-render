@@ -1,0 +1,50 @@
+{
+ "v": 2,
+ "id": "fact-35-nathans-doctors-v2",
+ "format": "fact",
+ "stage": "top",
+ "title": "The hot dog stand and the doctors",
+ "caption": "Why would a hot dog stand need white coats?\n\nIn 1916 Nathan Handwerker sold franks on Coney Island for 5 cents, half what his old employer Feltman's charged. As the story goes, he hired men in white coats to eat them, and passersby took them for hospital doctors. Accounts differ on who the men were. Stock photos, not Nathan's.\n\nSend this to a friend who sells food. #businesshistory #restaurantowner",
+ "sources": ["https://mashed.com/176270/the-untold-truth-of-nathans-famous-hot-dogs", "https://mashed.com/222169/the-sneaky-way-nathans-famous-got-people-to-eat-more-hot-dogs", "https://en.wikipedia.org/wiki/Nathan%27s_Famous"],
+ "hook": {
+  "text": "Why did this stand need white coats?",
+  "type": "open-loop-question",
+  "frame0": "a cook in a white cap at a steaming food-stall griddle, pushing in, the hook over it",
+  "candidates": [
+   {"text": "Food sellers: he hired fake doctors", "type": "call-out"},
+   {"text": "He hired doctors to eat hot dogs", "type": "in-medias-res"},
+   {"text": "Fake doctors sold his hot dogs", "type": "pattern-interrupt"},
+   {"text": "A 5 cent hot dog looked suspicious", "type": "number-reveal"},
+   {"text": "Why did this stand need white coats?", "type": "open-loop-question"}
+  ]
+ },
+ "loops": [
+  "A stand needed white coats (why would it?)",
+  "His price was half his old boss's (did that work?)",
+  "People got suspicious (what did he do?)",
+  "Men in white coats started eating (who did people think they were?)",
+  "Passersby took them for doctors (were they?)",
+  "Accounts differ on who they were (did the stand last?)",
+  "The stand is still on that spot (closed)"
+ ],
+ "traits": {"hook_type": "open-loop-question", "niche": "food"},
+ "photos": [
+  {"key": "a", "id": "The Stethoscope, Peru.jpg"},
+  {"key": "b", "id": "Steam stacks at Broadway and Dey (91441).jpg"},
+  {"key": "c", "id": "English queue - Flickr - gagilas.jpg"},
+  {"key": "d", "id": "China-Beijing-pancakemaker-1230619.jpg"}
+ ],
+ "beats": [
+  {"kind": "photo", "photo": "d", "pan": 1, "text": "Why did this stand need white coats?", "say": "Why did this stand"},
+  {"kind": "slam", "text": "Why did this stand need white coats?", "accent": "white coats?", "bg": "ink", "say": "need white coats?"},
+  {"kind": "photo", "photo": "b", "pan": 1, "say": "Coney Island, 1916."},
+  {"kind": "number", "value": "5", "unit": "¢", "label": "a hot dog, 1916", "say": "Nathan Handwerker charges 5 cents a dog."},
+  {"kind": "slam", "text": "Half his old boss's price.", "accent": "Half", "bg": "ink", "say": "That's half what Feltman's charged, where he used to slice rolls."},
+  {"kind": "photo", "photo": "d", "pan": -1, "say": "And people got suspicious. Why's this one so cheap?"},
+  {"kind": "slam", "text": "So he hired white coats.", "accent": "white", "bg": "gel", "say": "So, the story goes, he hired men in white coats to stand there eating."},
+  {"kind": "photo", "photo": "a", "pan": 1, "say": "People walking past took them for doctors from the local hospital."},
+  {"kind": "slam", "text": "If doctors eat them...", "accent": "doctors", "bg": "ink", "say": "And if doctors eat them, they've got to be fine, right?"},
+  {"kind": "photo", "photo": "c", "pan": -1, "say": "Accounts differ on who those men were. The stand? Still on that spot."},
+  {"kind": "end", "text": "Send this to a food seller", "sub": "One true business story, every day.", "say": "Send this to a friend who sells food."}
+ ]
+}
