@@ -1,0 +1,32 @@
+{
+ "v": 2, "id": "fact-39-stark-suit", "format": "fact", "stage": "top",
+ "title": "Hit the tailor's sign, win a suit",
+ "caption": "A Brooklyn clothier promised a free suit to any player who could hit his ballpark sign on the fly.\n\nAbe Stark's sign sat under the scoreboard in right field at Ebbets Field from 1931 to 1957. The name it made him helped carry him to Brooklyn borough president. Stock photos, not Stark or his shop.\n\nSend this to a shop owner with a clever sign. We work the same way: before you pay anything, we make the first version of your homepage. Comment FIRST and we'll make yours. okumaworks.com",
+ "sources": ["https://en.wikipedia.org/wiki/Abe_Stark", "https://sabr.org/bioproj/person/abe-stark/", "https://sabr.org/bioproj/topic/who-hit-abe-starks-iconic-sign-at-ebbets-field-in-brooklyn/"],
+ "hook": {"text": "Hit his sign, win a suit", "type": "in-medias-res", "frame0": "tailor's shears and tape on a cutting table, the hook over it",
+  "candidates": [
+   {"text": "Hit his sign, win a suit", "type": "in-medias-res"},
+   {"text": "A tailor bet suits against ballplayers", "type": "pattern-interrupt"},
+   {"text": "One small sign made a tailor famous", "type": "cold-open-result"},
+   {"text": "Shop owners: would your ad pay out?", "type": "call-out"},
+   {"text": "Could you win this tailor's suit?", "type": "open-loop-question"}
+  ]},
+ "loops": ["A tailor dared ballplayers: hit his sign, win a suit (where was it?)", "Ebbets Field, under the scoreboard (how hard was it?)", "A hard line drive, on the fly (who stood in the way?)", "The right fielder, Carl Furillo (did anyone get past?)", "He didn't recall one hit while he was out there (so what did the sign win?)", "It made Stark's name (for what?)", "Brooklyn borough president (closed)"],
+ "traits": {"hook_type": "in-medias-res", "niche": "retail"},
+ "photos": [
+  {"key": "a", "id": "Tailor´s shop - Werkstatt 2.jpg"},
+  {"key": "b", "id": "Tailor's scissors - Macedonian tailoring craft.jpg"},
+  {"key": "c", "id": "Woman sewing a face mask with a Singer machine 14.jpg"}
+ ],
+ "beats": [
+  {"kind": "photo", "photo": "a", "text": "Hit his sign, win a suit", "say": "A Brooklyn tailor dared ballplayers: hit my sign, win a suit."},
+  {"kind": "photo", "photo": "b", "pan": 1, "say": "Abe Stark's sign sat under the scoreboard at Ebbets Field."},
+  {"kind": "slam", "text": "On the fly. No bounces.", "accent": "fly.", "bg": "ink", "say": "You had to hit it on the fly, with a hard line drive."},
+  {"kind": "photo", "photo": "c", "pan": -1, "say": "And guarding right field was Carl Furillo, a seriously good fielder."},
+  {"kind": "slam", "text": "\"I don't recall a ball ever hitting the sign.\"", "accent": "ever", "say": "Furillo said he didn't recall a ball ever hitting it while he was out there."},
+  {"kind": "photo", "photo": "a", "pan": 1, "say": "But fans kept seeing Stark's name, right up to 1957."},
+  {"kind": "slam", "text": "Then Brooklyn made him borough president.", "accent": "president.", "bg": "gel", "say": "That name helped make the tailor Brooklyn's borough president."},
+  {"kind": "slam", "text": "A good sign keeps working.", "accent": "working.", "bg": "ink", "say": "A good sign can do more than sell suits."},
+  {"kind": "end", "text": "Send this to a shop owner", "sub": "One true business story, every day.", "say": "Send this to a shop owner with a clever sign."}
+ ]
+}
