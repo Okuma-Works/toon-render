@@ -1,0 +1,141 @@
+{
+ "v": 2,
+ "id": "fact-38-harrods-brandy-v2",
+ "format": "fact",
+ "stage": "top",
+ "title": "The shop that served brandy after the escalator",
+ "caption": "At Harrods, a ride upstairs could end with a drink.\n\nIn November 1898 the London store opened England's first moving staircase, a leather belt that carried people up. Nervous customers were offered brandy at the top. Stock photos, not Harrods.\n\nSend this to a shop owner who's about to change something. #businesshistory #retail #london",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Harrods",
+  "https://en.wikipedia.org/wiki/Escalator"
+ ],
+ "hook": {
+  "text": "Harrods served brandy after the escalator",
+  "type": "pattern-interrupt",
+  "frame0": "a glass of cognac lit against black, the hook over it",
+  "candidates": [
+   {
+    "text": "Harrods served brandy after the escalator",
+    "type": "pattern-interrupt"
+   },
+   {
+    "text": "Shoppers needed brandy to go upstairs",
+    "type": "cold-open-result"
+   },
+   {
+    "text": "Why did Harrods pour shoppers brandy?",
+    "type": "open-loop-question"
+   },
+   {
+    "text": "A shopman waits upstairs holding cognac",
+    "type": "in-medias-res"
+   },
+   {
+    "text": "Shop owners: would you serve brandy?",
+    "type": "call-out"
+   }
+  ]
+ },
+ "loops": [
+  "Harrods served brandy after the escalator (why would a shop do that?)",
+  "London, 1898: England's first moving staircase (what was it like?)",
+  "No steps, just a leather belt going up (how did people take it?)",
+  "Some customers were nervous (what did the shop do?)",
+  "Staff waited at the top (holding what?)",
+  "Brandy to revive them (anything else?)",
+  "Smelling salts and cognac, free (closed, then the line to send)"
+ ],
+ "traits": {
+  "hook_type": "pattern-interrupt",
+  "niche": "retail"
+ },
+ "photos": [
+  {
+   "key": "a",
+   "id": "Cognac glass.jpg"
+  },
+  {
+   "key": "b",
+   "id": "Escalator, Public Hotel New York (2024)-L1005609.jpg"
+  },
+  {
+   "key": "c",
+   "id": "Escalators at Auber RER station in Paris, recently renovated, with clean and modern underground architecture.jpg"
+  },
+  {
+   "key": "d",
+   "id": "Escalator, Public Hotel New York (2024)-L1005609.jpg"
+  }
+ ],
+ "beats": [
+  {
+   "kind": "photo",
+   "photo": "a",
+   "text": "Harrods served brandy after the escalator",
+   "say": "Harrods once served brandy"
+  },
+  {
+   "kind": "photo",
+   "photo": "b",
+   "pan": 2,
+   "say": "to people for going upstairs."
+  },
+  {
+   "kind": "photo",
+   "photo": "b",
+   "pan": 2,
+   "say": "London, November 1898. The store switches on"
+  },
+  {
+   "kind": "photo",
+   "photo": "d",
+   "pan": 3,
+   "say": "England's first moving staircase."
+  },
+  {
+   "kind": "slam",
+   "text": "No steps. A leather belt.",
+   "accent": "leather",
+   "bg": "ink",
+   "say": "No steps. Just a leather belt, carrying you up."
+  },
+  {
+   "kind": "photo",
+   "photo": "c",
+   "pan": -1,
+   "say": "And some shoppers really didn't love the ride."
+  },
+  {
+   "kind": "slam",
+   "text": "So staff waited at the top.",
+   "accent": "top",
+   "say": "So the shop had people waiting at the top."
+  },
+  {
+   "kind": "photo",
+   "photo": "a",
+   "pan": 1,
+   "say": "Nervous customers got offered brandy, to recover from the ordeal."
+  },
+  {
+   "kind": "slam",
+   "text": "Free smelling salts and cognac.",
+   "accent": "cognac",
+   "bg": "gel",
+   "say": "One history says free smelling salts and cognac."
+  },
+  {
+   "kind": "slam",
+   "text": "New things need someone waiting at the top.",
+   "accent": "someone",
+   "bg": "ink",
+   "say": "Launching something new? Have someone waiting at the top."
+  },
+  {
+   "kind": "end",
+   "text": "Send this to a shop owner who's changing things",
+   "sub": "One true business story, every day.",
+   "say": "Send this to a shop owner who's changing things."
+  }
+ ]
+}
