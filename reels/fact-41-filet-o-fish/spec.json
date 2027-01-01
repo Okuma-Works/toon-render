@@ -1,0 +1,32 @@
+{"v": 2, "id": "fact-41-filet-o-fish", "format": "fact", "stage": "top",
+ "title": "The franchise owner who bet on fish",
+ "caption": "A McDonald's owner had slow Fridays, so he put a fish sandwich up against his boss's pineapple.\n\nLou Groen sold only beef in Cincinnati, where many customers skipped meat on Fridays. In 1962 Ray Kroc's Hula Burger took on Groen's fish. Reported score: 350 to 6. Stock photos, not Groen or his restaurant.\n\nSend this to a restaurant owner with one slow night.\n\n#businesshistory #restaurantowner",
+ "sources": ["https://en.wikipedia.org/wiki/Filet-O-Fish", "https://en.wikipedia.org/wiki/Lou_Groen", "https://www.thedailymeal.com/1213845/the-origin-story-of-the-mcdonalds-filet-o-fish", "https://ca.news.yahoo.com/ash-wednesday-mcdonalds-filet-o-174054036.html", "https://www.post-gazette.com/news/portfolio/2007/02/23/You-can-thank-Cincinnati-for-the-Fillet-O-Fish/stories/200702230176", "https://nkytribune.com/?p=419648"],
+ "hook": {"text": "Slow Fridays? He bet on fish", "type": "call-out", "frame0": "a row of fresh fish at a market, the hook over it",
+  "candidates": [
+   {"text": "Slow Fridays? He bet on fish", "type": "call-out"},
+   {"text": "Fish beat pineapple, 350 to 6", "type": "number-reveal"},
+   {"text": "He bet his boss a sandwich", "type": "in-medias-res"},
+   {"text": "McDonald's nearly sold pineapple burgers", "type": "pattern-interrupt"},
+   {"text": "Could one sandwich save his Fridays?", "type": "open-loop-question"}
+  ]},
+ "loops": ["A McDonald's owner bet the boss on a fish sandwich (why fish?)", "Beef only, and Catholics skipped meat on Fridays (where did they go?)", "A rival nearby sold fish (what did the boss want?)", "Pineapple and cheese on a bun (who decides?)", "The bigger seller goes on the menu (who won?)", "350 to 6 (so what happened to the fish?)", "It made the menu (who knew better?)", "The man at the counter knew his Fridays (closed)"],
+ "traits": {"hook_type": "call-out", "niche": "food"},
+ "photos": [
+  {"key": "a", "id": "Ensenada fish market 2.jpg"},
+  {"key": "b", "id": "Dülmen, Heilig-Kreuz-Kirche, Innenansicht -- 2019 -- 3022-6.jpg"},
+  {"key": "c", "id": "Oweston sting fish for sale at Tsukiji Fishmarket, Tokyo-30.jpg"},
+  {"key": "d", "id": "Eighth Army Chef of the Year competition (9182185).jpg"}
+ ],
+ "beats": [
+  {"kind": "photo", "photo": "a", "text": "Slow Fridays? He bet on fish", "say": "A McDonald's owner bet the big boss on a fish sandwich."},
+  {"kind": "photo", "photo": "b", "pan": 1, "say": "Lou Groen sold beef in Cincinnati. Catholics skipped meat on Fridays."},
+  {"kind": "photo", "photo": "c", "pan": -1, "say": "So on Fridays, they went to a rival nearby for fish."},
+  {"kind": "slam", "text": "Pineapple. Cheese. Cold bun.", "accent": "Pineapple.", "bg": "ink", "say": "The boss, Ray Kroc, wanted pineapple and cheese on a cold bun."},
+  {"kind": "photo", "photo": "d", "pan": 1, "say": "The deal: whichever sells more on a Friday makes the menu."},
+  {"kind": "slam", "text": "Fish: 350. Pineapple: 6.", "accent": "350.", "bg": "gel", "say": "Fish sold 350. Pineapple sold 6."},
+  {"kind": "photo", "photo": "a", "pan": 1, "say": "That's how the Filet-O-Fish got onto the McDonald's menu."},
+  {"kind": "slam", "text": "The owner knew his Fridays.", "accent": "Fridays.", "bg": "ink", "say": "Head office had an idea. The owner knew his Fridays."},
+  {"kind": "end", "text": "Send this to a restaurant owner", "sub": "One true business story, every day.", "say": "Send this to a restaurant owner with one slow night."}
+ ]
+}
