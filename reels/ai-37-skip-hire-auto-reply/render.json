@@ -1,0 +1,201 @@
+{
+ "format": "ai",
+ "accent": [
+  "nothing",
+  "midnight",
+  "thanks",
+  "matteo's",
+  "budget",
+  "forty-eight",
+  "pay"
+ ],
+ "hold": 2.4,
+ "scenes": [
+  {
+   "type": "night",
+   "start": {
+    "line": 0
+   },
+   "cues": {
+    "ping": {
+     "line": 0
+    },
+    "question": {
+     "line": 0
+    },
+    "reply": {
+     "line": 0,
+     "word": "auto"
+    },
+    "tomorrow": {
+     "line": 2,
+     "word": "keeps"
+    }
+   },
+   "text": {
+    "hook": [
+     "Skip wanted.",
+     "Robot says thanks."
+    ],
+    "time1": "23:45",
+    "time2": "07:10",
+    "question": [
+     "Can I get a",
+     "skip Friday?"
+    ],
+    "reply": [
+     "Thanks for your message!",
+     "(auto-reply)"
+    ],
+    "phone": [
+     "1 new",
+     "message"
+    ],
+    "askY": 430,
+    "askW": 520,
+    "replyY": 640,
+    "clockAt": [
+     760,
+     432
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "x": 540,
+      "y": 960,
+      "s": 1
+     },
+     {
+      "at": 2.82,
+      "x": 560,
+      "y": 982,
+      "s": 1.08
+     },
+     {
+      "at": 4.82,
+      "x": 540,
+      "y": 960,
+      "s": 1.0
+     },
+     {
+      "at": 7.56,
+      "x": 600,
+      "y": 988,
+      "s": 1.1
+     },
+     {
+      "at": 9.4,
+      "x": 540,
+      "y": 960,
+      "s": 1
+     }
+    ],
+    "askFixed": true,
+    "bubbleScale": 0.94,
+    "ownerDrop": 95
+   }
+  },
+  {
+   "type": "call",
+   "start": {
+    "line": 3
+   },
+   "cues": {
+    "tap": {
+     "line": 3,
+     "word": "talk",
+     "offset": 0.06
+    },
+    "pick": {
+     "line": 3,
+     "word": "matteo"
+    },
+    "readback": {
+     "line": 4,
+     "word": "work"
+    },
+    "tick1": {
+     "line": 4,
+     "word": "work"
+    },
+    "tick2": {
+     "line": 4,
+     "word": "buyers"
+    },
+    "tick3": {
+     "line": 4,
+     "word": "budget"
+    }
+   },
+   "text": {
+    "ask": {
+     "lines": [
+      "Still up at 23:45."
+     ],
+     "from": 0.06,
+     "until": 1.8
+    }
+   }
+  },
+  {
+   "type": "clock",
+   "start": {
+    "line": 5
+   },
+   "cues": {
+    "h48": {
+     "line": 5,
+     "word": "hour"
+    },
+    "work": {
+     "line": 5,
+     "word": "work"
+    },
+    "biz": {
+     "line": 5,
+     "word": "judge"
+    }
+   }
+  },
+  {
+   "type": "zero",
+   "start": {
+    "line": 6
+   },
+   "cues": {
+    "nothing": {
+     "line": 6,
+     "word": "nothing"
+    },
+    "until": {
+     "line": 6,
+     "word": "until"
+    },
+    "seen": {
+     "line": 6,
+     "word": "seen"
+    }
+   }
+  },
+  {
+   "type": "cta",
+   "start": {
+    "line": 7
+   },
+   "cues": {
+    "hit": {
+     "line": 7,
+     "word": "first"
+    }
+   },
+   "text": {
+    "keyword": "FIRST",
+    "head": "Comment",
+    "sub": [
+     "We'll make the first version",
+     "of your homepage. Free, in 48 hours."
+    ]
+   }
+  }
+ ]
+}
