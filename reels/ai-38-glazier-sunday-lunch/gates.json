@@ -1,0 +1,43 @@
+{
+ "loudness": {
+  "ok": true,
+  "before_lufs": -19.48,
+  "before_tp": -4.49,
+  "after_lufs": -14.14,
+  "after_tp": -0.89
+ },
+ "pace": {
+  "ok": true,
+  "cuts": 1,
+  "cues": 23,
+  "duration": 35.93,
+  "gaps": [],
+  "longest_still": 3.5,
+  "still_at": 32.4
+ },
+ "voice": {
+  "ok": true,
+  "words": 70,
+  "seconds": 33.92,
+  "talking": 30.16,
+  "wps": 2.32,
+  "onsets_per_s": 5.04,
+  "longest_pause": 0.51,
+  "pauses_over_0.4": 1
+ },
+ "beat": {
+  "ok": null,
+  "bed": "ai/advertime.mp3",
+  "title": "Advertime",
+  "offset": 0.27,
+  "mode": "under",
+  "beat": "free",
+  "bpm": 117.5,
+  "events": 23,
+  "on_beat": 0.391,
+  "on_half": 0.783,
+  "starts_on_beat": 0.75,
+  "before": 0.391,
+  "of": "scene starts and cues"
+ }
+}

@@ -1,0 +1,222 @@
+{
+ "format": "ai",
+ "accent": [
+  "sunday",
+  "glazier's",
+  "somebody",
+  "talk",
+  "matteo's",
+  "money",
+  "forty-eight",
+  "nothing"
+ ],
+ "hold": 2.0,
+ "scenes": [
+  {
+   "type": "pile",
+   "start": {
+    "line": 0
+   },
+   "items": [
+    {
+     "kind": "phone",
+     "lines": [
+      "Window's",
+      "smashed!"
+     ],
+     "cue": {
+      "line": 0,
+      "offset": 0.05
+     },
+     "y": 690
+    },
+    {
+     "kind": "note",
+     "tab": "1 PM",
+     "lines": [
+      "Can you",
+      "board it?"
+     ],
+     "cue": {
+      "line": 1,
+      "word": "glazier"
+     }
+    },
+    {
+     "kind": "invoice",
+     "title": "UNREAD",
+     "tab": "Lunch first",
+     "bury": true,
+     "cue": {
+      "line": 1,
+      "word": "roast"
+     }
+    },
+    {
+     "kind": "phone",
+     "lines": [
+      "Still",
+      "there?"
+     ],
+     "cue": {
+      "line": 2,
+      "word": "texts"
+     }
+    },
+    {
+     "kind": "stamp",
+     "title": "Asking elsewhere",
+     "cue": {
+      "line": 2,
+      "word": "somebody"
+     }
+    }
+   ],
+   "sweep": {
+    "line": 3,
+    "word": "press"
+   },
+   "text": {
+    "hook": [
+     "Window smashes.",
+     "Glazier eats lunch."
+    ],
+    "hookUntil": 4.35
+   }
+  },
+  {
+   "type": "call",
+   "start": {
+    "line": 3,
+    "offset": 0.2
+   },
+   "cues": {
+    "tap": {
+     "line": 3,
+     "word": "talk"
+    },
+    "pick": {
+     "line": 4,
+     "word": "matteo"
+    },
+    "readback": {
+     "line": 5,
+     "offset": -0.2
+    },
+    "tick1": {
+     "line": 5,
+     "word": "trade"
+    },
+    "tick2": {
+     "line": 5,
+     "word": "customers"
+    },
+    "tick3": {
+     "line": 5,
+     "word": "money"
+    }
+   },
+   "text": {
+    "notes": [
+     "Your trade",
+     "Your customers",
+     "Your money"
+    ],
+    "shots": [
+     {
+      "at": 0,
+      "x": 540,
+      "y": 960,
+      "s": 1
+     },
+     {
+      "at": 3.4,
+      "x": 500,
+      "y": 1010,
+      "s": 1.18
+     },
+     {
+      "at": 7.3,
+      "x": 540,
+      "y": 960,
+      "s": 1
+     },
+     {
+      "at": 10.0,
+      "x": 620,
+      "y": 1000,
+      "s": 1.12
+     },
+     {
+      "at": 12.1,
+      "x": 540,
+      "y": 960,
+      "s": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "clock",
+   "start": {
+    "line": 6
+   },
+   "cues": {
+    "h48": {
+     "line": 6,
+     "word": "forty"
+    },
+    "work": {
+     "line": 6,
+     "word": "judging"
+    },
+    "biz": {
+     "line": 6,
+     "word": "version"
+    }
+   }
+  },
+  {
+   "type": "zero",
+   "start": {
+    "line": 7
+   },
+   "cues": {
+    "nothing": {
+     "line": 7,
+     "word": "nothing"
+    },
+    "until": {
+     "line": 7,
+     "word": "until"
+    },
+    "seen": {
+     "line": 7,
+     "word": "seen"
+    }
+   }
+  },
+  {
+   "type": "cta",
+   "start": {
+    "line": 8
+   },
+   "cues": {
+    "hit": {
+     "line": 8,
+     "word": "first"
+    }
+   },
+   "text": {
+    "keyword": "FIRST",
+    "head": "Comment",
+    "sub": [
+     "We'll make the first version",
+     "of your homepage. Free, in 48 hours."
+    ],
+    "send": "Send this to\na glazier.",
+    "sendSize": 68
+   }
+  }
+ ]
+}

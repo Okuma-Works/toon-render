@@ -1,7 +1,8 @@
 <template>
   <!-- pile-up: things land on the owner one by one (each on its spoken word), the last "bury" item buries him,
        then a first version punches out of the heap (or the heap is swept away) and the card zooms into the next scene.
-       items: [{kind: doc|invoice|phone|note|site|stamp, title, tab, lines, fan, bury, at}], punch: {at, tag, head, url}, sweep -->
+       items: [{kind: doc|invoice|phone|note|site|stamp, title, tab, lines, fan, bury, y, at}], punch: {at, tag, head, url}, sweep.
+       optional text.hook [lines] = a card big in the top third from frame 0, until text.hookUntil (scene seconds) -->
   <style>
     @font-face { font-family: "Host Grotesk"; src: url("assets/fonts/host-grotesk.woff2") format("woff2"); font-weight: 400 700; }
     #root { position: absolute; inset: 0; background: #0B0C0F; overflow: hidden; }
@@ -29,6 +30,7 @@
         else if (it.kind === "site") Object.assign(it, { lx: 520, ly: 340, lr: -4 });   // above his head, big enough to read
         else if (it.kind === "stamp") Object.assign(it, { lx: 540, ly: 640, lr: -6 });
         else if (it.kind === "phone") Object.assign(it, { lx: phoneN++ % 2 ? 230 : 850, ly: 470, lr: 0 });
+        if (it.y != null) it.ly = it.y;                   // optional per item: land lower, e.g. to clear text.hook
         it.next = items[i + 1] ? items[i + 1].at : endAt != null ? endAt : DUR;
       });
 
@@ -151,6 +153,8 @@
           if (z > 0) { y = 420 + (1000 - 420) * zi; s = 0.8 + 2.8 * zi; }
           o.push(`<g transform="translate(${(cx * 0.5).toFixed(1)} 0)">` + I.browser(t, 540, y, s, punch.tag || "First version", punch.tagW || 300, { head: punch.head, url: punch.url }) + `</g>`);
         }
+        const T = P.text || {};   // optional text.hook [lines] = the card, big in the top third from frame 0 until text.hookUntil
+        if (T.hook && t < (T.hookUntil ?? DUR)) T.hook.forEach((l, i) => o.push(I.text(540, 250 + i * 104, l, T.hookSize || 92, I.INK, "middle")));
         o.push(I.grain(t, "__ID__-grain"));
         svg.innerHTML = o.join("");
       }

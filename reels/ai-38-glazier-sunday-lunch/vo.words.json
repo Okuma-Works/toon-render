@@ -1,0 +1,542 @@
+{
+"duration": 33.92,
+"lines": [
+{
+"voice": "narrator",
+"text": "Yes, windows break during Sunday lunch.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Hers did. Her glazier's busy with roast potatoes.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Three texts later, she's asking somebody else.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Press \"Talk to us now\", even right at lunchtime.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Matteo's AI assistant answers, inside your web browser.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Questions about trade, customers and money follow, then a recap.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Forty-eight hours, tops: you're judging a first version.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "And you pay nothing until you've seen it.",
+"beat": true
+},
+{
+"voice": "narrator",
+"text": "Comment FIRST, and we'll make yours.",
+"beat": false
+}
+],
+"words": [
+{
+"w": "Yes,",
+"s": 0.0,
+"e": 0.8,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "windows",
+"s": 0.88,
+"e": 1.28,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "break",
+"s": 1.44,
+"e": 1.76,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "during",
+"s": 1.84,
+"e": 2.08,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "Sunday",
+"s": 2.16,
+"e": 2.48,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "lunch.",
+"s": 2.56,
+"e": 3.28,
+"line": 0,
+"voice": "narrator"
+},
+{
+"w": "Hers",
+"s": 3.38,
+"e": 3.7,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "did.",
+"s": 3.78,
+"e": 4.42,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Her",
+"s": 4.5,
+"e": 4.58,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "glazier's",
+"s": 4.66,
+"e": 5.22,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "busy",
+"s": 5.3,
+"e": 5.54,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "with",
+"s": 5.62,
+"e": 5.7,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "roast",
+"s": 5.78,
+"e": 6.02,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "potatoes.",
+"s": 6.14,
+"e": 7.06,
+"line": 1,
+"voice": "narrator"
+},
+{
+"w": "Three",
+"s": 7.16,
+"e": 7.48,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "texts",
+"s": 7.56,
+"e": 7.96,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "later,",
+"s": 8.04,
+"e": 8.64,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "she's",
+"s": 8.68,
+"e": 8.92,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "asking",
+"s": 9.0,
+"e": 9.4,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "somebody",
+"s": 9.48,
+"e": 9.8,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "else.",
+"s": 9.88,
+"e": 10.52,
+"line": 2,
+"voice": "narrator"
+},
+{
+"w": "Press",
+"s": 10.7,
+"e": 11.02,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "\"Talk",
+"s": 11.26,
+"e": 11.58,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "to",
+"s": 11.62,
+"e": 11.66,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "us",
+"s": 11.74,
+"e": 11.9,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "now\",",
+"s": 11.98,
+"e": 12.62,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "even",
+"s": 12.78,
+"e": 12.94,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "right",
+"s": 13.1,
+"e": 13.26,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "at",
+"s": 13.34,
+"e": 13.42,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "lunchtime.",
+"s": 13.5,
+"e": 14.38,
+"line": 3,
+"voice": "narrator"
+},
+{
+"w": "Matteo's",
+"s": 14.48,
+"e": 15.2,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "AI",
+"s": 15.28,
+"e": 15.6,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "assistant",
+"s": 15.88,
+"e": 16.16,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "answers,",
+"s": 16.32,
+"e": 17.24,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "inside",
+"s": 17.28,
+"e": 17.68,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "your",
+"s": 17.76,
+"e": 17.92,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "web",
+"s": 18.0,
+"e": 18.08,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "browser.",
+"s": 18.16,
+"e": 19.04,
+"line": 4,
+"voice": "narrator"
+},
+{
+"w": "Questions",
+"s": 19.14,
+"e": 19.54,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "about",
+"s": 19.62,
+"e": 19.86,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "trade,",
+"s": 20.02,
+"e": 20.66,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "customers",
+"s": 20.74,
+"e": 21.3,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 21.38,
+"e": 21.54,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "money",
+"s": 21.7,
+"e": 22.02,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "follow,",
+"s": 22.18,
+"e": 22.98,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "then",
+"s": 23.06,
+"e": 23.38,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 23.46,
+"e": 23.54,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "recap.",
+"s": 23.7,
+"e": 24.34,
+"line": 5,
+"voice": "narrator"
+},
+{
+"w": "Forty-eight",
+"s": 24.44,
+"e": 25.0,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "hours,",
+"s": 25.08,
+"e": 25.64,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "tops:",
+"s": 25.84,
+"e": 26.52,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "you're",
+"s": 26.56,
+"e": 26.76,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "judging",
+"s": 26.84,
+"e": 27.08,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "a",
+"s": 27.2,
+"e": 27.32,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "first",
+"s": 27.48,
+"e": 27.64,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "version.",
+"s": 27.72,
+"e": 28.44,
+"line": 6,
+"voice": "narrator"
+},
+{
+"w": "And",
+"s": 28.54,
+"e": 28.7,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "you",
+"s": 28.78,
+"e": 28.86,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "pay",
+"s": 29.02,
+"e": 29.18,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "nothing",
+"s": 29.26,
+"e": 29.74,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "until",
+"s": 29.9,
+"e": 30.06,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "you've",
+"s": 30.14,
+"e": 30.3,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "seen",
+"s": 30.38,
+"e": 30.54,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "it.",
+"s": 30.62,
+"e": 31.18,
+"line": 7,
+"voice": "narrator"
+},
+{
+"w": "Comment",
+"s": 31.28,
+"e": 31.68,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "FIRST,",
+"s": 31.76,
+"e": 32.4,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "and",
+"s": 32.48,
+"e": 32.56,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "we'll",
+"s": 32.64,
+"e": 32.88,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "make",
+"s": 33.0,
+"e": 33.12,
+"line": 8,
+"voice": "narrator"
+},
+{
+"w": "yours.",
+"s": 33.2,
+"e": 34.0,
+"line": 8,
+"voice": "narrator"
+}
+]
+}
