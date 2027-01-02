@@ -1,6 +1,9 @@
 <template>
   <!-- the call: the site on a phone, a finger taps the button (cue tap), the call screen rings, the AI assistant picks
        up (cue pick). optional text.shots [{at,x,y,s}] = hard-cut camera shots (scene seconds). optional text.ask {lines, from, until} = a big question held still over the camera (scene seconds), the phone set lower to make room; cues tick1..tick3 = each tick of the note on its own word, its row lit until the next.
+       optional text.full = the same call told in full-screen views, hard cuts: the button large with a thumb (cue tap), the
+       call inside a browser window (cue call, picks up on pick, asks on ask), the notes list filling the screen (cue list,
+       tick1..tick3), then the assistant reading it back (cue recap).
        prev "pile": pulls back from the zoomed card; next "clock": the avatar ring becomes the dial. -->
   <style>
     @font-face { font-family: "Host Grotesk"; src: url("assets/fonts/host-grotesk.woff2") format("woff2"); font-weight: 400 700; }
@@ -121,7 +124,63 @@
         return `<g transform="translate(${dx.toFixed(1)} ${dy.toFixed(1)})">${o}</g>`;
       }
 
+      // text.full: four full-screen views instead of the phone
+      function full(t) {
+        const C = P.cues, k = I.tick(t) * 7 + 3, o = [];
+        const notes = T.notes || ["Your business", "Your customers", "Your budget"];
+        const box = (x, y, w, h, fill = I.BLACK, c = I.INK) => `<path d="${I.poly(I.jitter(I.rect(x, y, w, h, 5), k + x, 1.6), true)}" fill="${fill}" stroke="${c}" stroke-width="8" stroke-linejoin="round"/>`;
+        const tickmark = (x, y, sz, u) => u > 0 ? `<path d="M${x + sz * 0.18},${y + sz * 0.52} l${sz * 0.24},${sz * 0.26} l${sz * 0.52 * u},${-sz * 0.62 * u}" fill="none" stroke="${I.ULTRA}" stroke-width="${sz * 0.18}" stroke-linecap="round"/>` : "";
+        const wave = (cx, cy, scale) => { const r = I.rng(I.tick(t) * 13 + 5); let w = ""; for (let b = 0; b < 13; b++) { const h = (14 + r() * 100) * scale; w += `<rect x="${cx - 6 * 40 + b * 40 - 10}" y="${cy - h / 2}" width="20" height="${h}" rx="10" fill="${I.INK}"/>`; } return w; };
+        const avatar = (x, y, r) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${I.BLACK}" stroke="${I.INK}" stroke-width="8"/>` + I.mark(x - r * 0.51, y - r * 0.55, r / 95);
+        const window_ = () => box(60, 300, 960, 850) + `<path d="M60,400 H1020" stroke="${I.INK}" stroke-width="6"/>` +
+          [105, 145, 185].map((x) => `<circle cx="${x}" cy="350" r="12" fill="${I.INK}"/>`).join("") + box(240, 322, 700, 58, I.BLACK, I.STEEL) + I.text(270, 364, T.url || "okumaworks.com", 40, I.STEEL);
+        const pop = (at) => { const u = I.prog(t, at, 0.28, "back"); return `translate(540 720) scale(${(0.92 + 0.08 * u).toFixed(3)}) translate(-540 -720)`; };
+        if (t < C.call) {                                  // the button, large, and a thumb on it
+          o.push(`<g transform="${pop(0)}">` + I.mark(430, 230, 2.2) + I.text(540, 500, T.url || "okumaworks.com", 52, I.STEEL, "middle"));
+          const press = t > TAP - 0.02 && t < TAP + 0.25 ? 1 - 0.08 * Math.sin((t - TAP + 0.02) / 0.27 * Math.PI) : 1;
+          for (let j = 0; j < 3; j++) { const u = (t - TAP - j * 0.22) / 0.9; if (u > 0 && u < 1) o.push(`<ellipse cx="540" cy="710" rx="${430 + u * 200}" ry="${130 + u * 160}" fill="none" stroke="${I.INK}" stroke-width="7" opacity="${(1 - u).toFixed(2)}"/>`); }
+          o.push(`<g transform="translate(540 710) scale(${press.toFixed(3)})"><rect x="-440" y="-115" width="880" height="250" rx="36" fill="${I.DEEP}" transform="translate(0 22)"/><rect x="-440" y="-125" width="880" height="250" rx="36" fill="${t >= TAP ? "#5F7BFF" : I.ULTRA}"/>` + I.text(0, 32, T.button || "Talk to us now", 104, I.INK, "middle") + `</g></g>`);
+          const u = I.prog(t, Math.max(0, TAP - 0.6), 0.55, "expo"), d = t > TAP - 0.04 && t < TAP + 0.22 ? 22 : 0, lift = I.prog(t, TAP + 0.6, 0.6, "inout");
+          const tx = 700 + 360 * (1 - u) + 70 * lift - d * 0.5, ty = 790 + 640 * (1 - u) + 90 * lift - d;
+          const th = `M${tx},${ty} L${tx + 130},${ty + 190} L${tx + 330},${ty + 720}`;
+          o.push(`<path d="${th}" fill="none" stroke="${I.INK}" stroke-width="150" stroke-linecap="round" stroke-linejoin="round"/><path d="${th}" fill="none" stroke="${I.BLACK}" stroke-width="132" stroke-linecap="round" stroke-linejoin="round"/>`);
+          o.push(`<path d="M${tx - 26},${ty + 14} q2,-48 44,-34 q30,22 38,50 q-40,28 -82,-16 z" fill="${I.INK}"/>`);
+        } else if (t < C.list) {                           // the call, inside a browser window
+          o.push(`<g transform="${pop(C.call)}">` + window_());
+          (T.caller || ["Matteo's", "AI assistant"]).forEach((l, i) => o.push(I.text(540, 500 + i * 82, l, 78, I.INK, "middle")));
+          if (t < C.pick) for (let j = 0; j < 3; j++) { const ph = ((t - C.call) / 0.9 + j / 3) % 1; o.push(`<circle cx="540" cy="760" r="${120 + ph * 95}" fill="none" stroke="${I.INK}" stroke-width="6" opacity="${((1 - ph) * 0.8).toFixed(2)}"/>`); }
+          o.push(avatar(540, 760, 120));
+          if (t < C.pick) o.push(I.text(540, 1060, T.calling || "Calling", 64, I.STEEL, "middle"));
+          else {
+            const s = I.spring(t - C.pick, 1.6, 6);
+            o.push(`<g transform="translate(540 950) scale(${(0.6 + 0.4 * s).toFixed(3)})"><rect x="-230" y="-55" width="460" height="110" rx="20" fill="${I.ULTRA}"/>` + I.text(0, 20, T.connected || "Connected", 60, I.INK, "middle") + `</g>`, wave(540, 1070, 0.9));
+            if (C.ask != null && t >= C.ask) { const q = I.spring(t - C.ask + 0.04, 1.7, 7); o.push(`<g transform="translate(830 690) scale(${q.toFixed(3)}) rotate(7)"><circle r="110" fill="${I.INK}"/>` + I.text(0, 55, "?", 160, I.BLACK, "middle") + `</g>`); }
+          }
+          o.push(`</g>`);
+        } else if (t < C.recap) {                          // the list fills the screen, one tick per spoken word
+          o.push(`<g transform="${pop(C.list)}">` + box(70, 300, 940, 850, I.INK) + I.text(540, 450, T.notesTitle || "You told us", 112, I.BLACK, "middle") + `<path d="M130,505 H950" stroke="${I.BLACK}" stroke-width="7"/>`);
+          notes.forEach((l, i) => {
+            const own = C["tick" + (i + 1)], next = C["tick" + (i + 2)], y = 580 + i * 190;
+            const lit = t >= own && t < (next ?? own + 0.9);
+            if (lit) o.push(`<rect x="100" y="${y - 30}" width="880" height="160" rx="20" fill="${I.ULTRA}" opacity="0.2"/>`);
+            o.push(`<rect x="130" y="${y}" width="100" height="100" fill="none" stroke="${I.BLACK}" stroke-width="10"/>` + tickmark(130, y, 100, I.prog(t, own, 0.18, "out")) + I.text(270, y + 78, l, 82, lit ? I.DEEP : I.BLACK));
+          });
+          o.push(`</g>`);
+        } else {                                           // and reads back what it heard
+          o.push(`<g transform="${pop(C.recap)}">` + window_() + avatar(220, 530, 90) + wave(650, 530, 1));
+          const s = I.spring(t - C.recap + 0.05, 1.5, 7);
+          o.push(`<g transform="translate(540 870) scale(${(0.7 + 0.3 * s).toFixed(3)}) translate(-540 -870)"><rect x="110" y="660" width="860" height="440" rx="36" fill="${I.ULTRA}"/><path d="M190,662 L215,610 L270,662 Z" fill="${I.ULTRA}"/>` + I.text(160, 750, T.recapTitle || "So, what I heard:", 68, I.INK));
+          notes.forEach((l, i) => { const at = C.recap + 0.15 + i * 0.22; if (t >= at) o.push(I.text(250, 865 + i * 92, l, 70, I.INK) + `<path d="M165,${840 + i * 92} l18,20 l34,-42" fill="none" stroke="${I.INK}" stroke-width="12" stroke-linecap="round"/>`); });
+          o.push(`</g></g>`);
+        }
+        const out = I.prog(t, OUT, 0.42, "in");
+        let h = `<g opacity="${(1 - out).toFixed(3)}" ${out > 0.01 ? `filter="blur(${(out * 12).toFixed(1)}px)"` : ""}>${o.join("")}</g>`;
+        if (DIAL && t > OUT) { const u = I.prog(t, OUT, 0.5, "inout"), r = 90 + 150 * u; h += `<path d="${I.smooth(I.jitter(I.ellipse(220 + 230 * u, 530 - 10 * u, r, r, 24), k + 9, 1.6), true)}" fill="none" stroke="${I.INK}" stroke-width="${7 + 3 * u}"/>`; }
+        svg.innerHTML = h + I.grain(t, "__ID__-grain");
+      }
+
       function draw(t) {
+        if (T.full) return full(t);
         const k = I.tick(t) * 7 + 3, o = [];
         // the pull back: the zoomed card becomes this phone
         const pb = PULL ? I.prog(t, 0, 0.5, "expo") : 1, ps = 2.4 - 1.4 * pb;

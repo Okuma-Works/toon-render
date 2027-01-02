@@ -2,6 +2,9 @@
   <!-- pile-up: things land on the owner one by one (each on its spoken word), the last "bury" item buries him,
        then a first version punches out of the heap (or the heap is swept away) and the card zooms into the next scene.
        items: [{kind: doc|invoice|phone|note|site|stamp, title, tab, lines, fan, bury, y, at}], punch: {at, tag, head, url}, sweep.
+       optional text.lunch = a split opening from frame 0: a pane shattering top left (football coming through), the owner
+       smaller and left of centre eating a roast, fork to mouth; cue bite = the fork goes in and the first phone jumps.
+       Items then take x; a phone takes scale, size (label px before scale) and instant (already there on frame 0).
        optional text.hook [lines] = a card big in the top third from frame 0, until text.hookUntil (scene seconds) -->
   <style>
     @font-face { font-family: "Host Grotesk"; src: url("assets/fonts/host-grotesk.woff2") format("woff2"); font-weight: 400 700; }
@@ -30,6 +33,7 @@
         else if (it.kind === "site") Object.assign(it, { lx: 520, ly: 340, lr: -4 });   // above his head, big enough to read
         else if (it.kind === "stamp") Object.assign(it, { lx: 540, ly: 640, lr: -6 });
         else if (it.kind === "phone") Object.assign(it, { lx: phoneN++ % 2 ? 230 : 850, ly: 470, lr: 0 });
+        if (it.x != null) it.lx = it.x;
         if (it.y != null) it.ly = it.y;                   // optional per item: land lower, e.g. to clear text.hook
         it.next = items[i + 1] ? items[i + 1].at : endAt != null ? endAt : DUR;
       });
@@ -47,7 +51,11 @@
       if (bury) pose.push([bury.at, { y: 1370, lookX: 0, lookY: -0.6, tilt: -2, aL1: 158, aL2: 24, aR1: 146, aR2: -18 }, 0.28, "expo"],
         [bury.at + 0.66, { aL1: 150, aR1: 160, aL2: 34, aR2: -30 }, 0.5, "inout"]);
       if (endAt != null) pose.push([endAt + 0.07, { y: 1250, lookX: 0, lookY: -1.1, tilt: -5, aL1: 14, aL2: 18, aR1: 12, aR2: 22 }, 0.45, "back"]);
-      const owner = I.owner({ seed: 3, blinkSeed: 11, base: { x: 540, y: 1200, s: 1.45, lookY: -1, aL1: 12, aL2: 18, aR1: 10, aR2: 20 }, moods, pose });
+      const LUNCH = (P.text || {}).lunch || null, BITE = (P.cues || {}).bite ?? 1.4;
+      const eater = LUNCH && I.owner({ seed: 3, blinkSeed: 11, base: { x: 360, y: 1200, s: 1.12, lookY: 0.3, aL1: 12, aL2: 18, aR1: 4, aR2: 4 },
+        moods: [[0, "curious"], [BITE, "delighted"], [BITE + 1.1, "curious"], [BITE + 2.4, "delighted"], [BITE + 3.6, "curious"], [BITE + 5.0, "delighted"]],
+        pose: [[BITE - 0.25, { tilt: -5, lookY: 0.6 }, 0.25, "inout"], [BITE + 0.5, { tilt: 5, lookY: 0.1 }, 0.4, "inout"]] });
+      const owner = eater || I.owner({ seed: 3, blinkSeed: 11, base: { x: 540, y: 1200, s: 1.45, lookY: -1, aL1: 12, aL2: 18, aR1: 10, aR2: 20 }, moods, pose });
 
       // loose sheets: a fan from each doc, a burst under the bury item
       const R = I.rng(42), sheets = [];
@@ -99,6 +107,69 @@
         return [it.lx, it.ly, it.lr, t - it.at < 0.25 ? 1 - 0.08 * Math.exp(-(t - it.at) * 12) : 1];
       }
 
+      // the split opening (text.lunch): her pane breaking, his plate and fork
+      const line = (pts, w = 7, c = I.INK, fill = "none") => `<path d="${pts}" fill="${fill}" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+      function pane(t) {
+        const k = I.tick(t) * 7 + 61, R2 = I.rng(17), cx = 250, cy = 575;
+        let o = line(I.poly(I.jitter(I.rect(70, 430, 360, 290, 4), k, 1.6), true), 14, I.INK, "#141A33");
+        o += line(I.poly(I.jitter(I.line(70, 575, 430, 575, 4), k + 1, 1.2), false), 6, I.STEEL);
+        o += line(I.poly(I.jitter(I.line(250, 430, 250, 720, 4), k + 2, 1.2), false), 6, I.STEEL);
+        const hole = [];
+        for (let i = 0; i < 16; i++) { const a = i / 16 * 6.283, r = i % 2 ? 62 : 112; hole.push([cx + Math.cos(a) * r, cy + Math.sin(a) * r]); }
+        o += line(I.poly(I.jitter(hole, k + 3, 2), true), 7, I.INK, "#0B0C0F");
+        for (let i = 0; i < 9; i++) { const a = i / 9 * 6.283 + 0.3;
+          o += line(I.poly(I.jitter([[cx + Math.cos(a) * 100, cy + Math.sin(a) * 100], [cx + Math.cos(a + 0.12) * 140, cy + Math.sin(a + 0.12) * 125], [cx + Math.cos(a) * 178, cy + Math.sin(a) * 143]], k + i, 2), false), 5); }
+        // shards, already flying on frame 0, then falling
+        const d = t + 0.16;
+        for (let i = 0; i < 14; i++) {
+          const a = R2() * 6.283, v = 150 + R2() * 190, sz = 20 + R2() * 30, u = Math.min(d, 1.5);
+          const x = cx + Math.cos(a) * (70 + v * u * 0.7), y = cy + Math.sin(a) * (60 + v * u * 0.45) + 150 * u * u;
+          if (d > 2.6) continue;
+          o += `<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${(a * 57 + d * 140).toFixed(1)})" opacity="${I.clamp01((2.6 - d) / 0.6).toFixed(2)}">` +
+            line(`M0,${-sz} L${sz * 0.55},${sz * 0.5} L${-sz * 0.4},${sz * 0.3} Z`, 4, I.INK, "#A7ABB3") + `</g>`;
+        }
+        return o;
+      }
+      function football(t) {                             // through the hole and on toward the viewer, then it drops
+        const u = I.eases.out(I.clamp01((t + 0.2) / 1.5)), fall = I.eases.in(I.clamp01((t - 2.2) / 0.5));
+        if (fall >= 1) return "";
+        const x = 262 - 120 * u, y = 570 - 35 * u + 900 * fall, r = 54 + 34 * u;
+        let o = `<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)})">`;
+        for (let i = -1; i <= 1; i++) o += line(`M${r * 0.9},${i * 34 - 8} l${(70 * (1 - u * 0.5)).toFixed(1)},${i * 12 - 6}`, 7, I.STEEL);
+        o += `<g transform="rotate(${(t * 210).toFixed(1)})"><circle r="${r.toFixed(1)}" fill="${I.INK}" stroke="${I.BLACK}" stroke-width="5"/>`;
+        const pent = (px, py, pr) => { const q = []; for (let i = 0; i < 5; i++) q.push([px + Math.cos(i * 1.2566 - 1.57) * pr, py + Math.sin(i * 1.2566 - 1.57) * pr]); return `<path d="${I.poly(q, true)}" fill="${I.BLACK}"/>`; };
+        o += pent(0, 0, r * 0.34);
+        for (let i = 0; i < 5; i++) { const a = i * 1.2566 + 1.57, px = Math.cos(a) * r * 0.76, py = Math.sin(a) * r * 0.76;
+          o += pent(px, py, r * 0.2) + line(`M${Math.cos(a) * r * 0.32},${Math.sin(a) * r * 0.32} L${px * 0.82},${py * 0.82}`, 4, I.BLACK); }
+        return o + `</g></g>`;
+      }
+      function plate(t) {
+        const k = I.tick(t) * 5 + 33;
+        let o = line(I.smooth(I.jitter(I.ellipse(330, 1158, 215, 50, 18), k, 1.5), true), 7, I.BLACK, I.INK);
+        o += line(I.smooth(I.jitter(I.ellipse(330, 1154, 168, 35, 16), k + 1, 1.2), true), 4, "#A7ABB3");
+        // the joint of roast, two potatoes, greens
+        o += line(I.smooth(I.jitter(I.ellipse(262, 1120, 92, 52, 14), k + 2, 2), true), 7, I.BLACK, "#A4623A");
+        o += line("M232,1094 q18,26 4,56 M268,1084 q20,30 4,68", 5, "#5E3320");
+        o += line("M345,1112 L392,1090", 20, I.BLACK) + line("M345,1112 L392,1090", 11, I.INK);
+        for (const [x, y, r] of [[372, 1142, 34], [432, 1150, 30]]) o += line(I.smooth(I.jitter(I.ellipse(x, y, r, r * 0.8, 10), k + x, 1.5), true), 6, I.BLACK, "#E3B04B");
+        for (let j = 0; j < 3; j++) { const ph = (t * 0.55 + j / 3) % 1, x = 225 + j * 55, y = 1060 - ph * 70;
+          o += `<g opacity="${(Math.sin(ph * Math.PI) * 0.8).toFixed(2)}">` + line(`M${x},${y} q-18,-18 0,-36 t0,-36`, 6, "#A7ABB3") + `</g>`; }
+        return o;
+      }
+      function fork(t) {                                 // on its way up at frame 0, in at `bite`, back to the plate, and again
+        const keys = [[0, 0.62], [BITE - 0.5, 0.74], [BITE, 1], [BITE + 0.35, 1], [BITE + 0.9, 0], [BITE + 1.9, 0], [BITE + 2.5, 1], [BITE + 2.8, 1], [BITE + 3.4, 0], [BITE + 4.4, 0], [BITE + 5.0, 1], [BITE + 5.3, 1], [BITE + 5.9, 0]];
+        let u = keys[keys.length - 1][1];
+        for (let i = 1; i < keys.length; i++) if (t < keys[i][0]) { const [a, va] = keys[i - 1], [b, vb] = keys[i]; u = va + (vb - va) * I.eases.inout(I.clamp01((t - a) / (b - a))); break; }
+        const tip = [452 - 82 * u, 1118 - 232 * u], hand = [tip[0] + 104, tip[1] + 62], sh = [500, 1012], el = [590 - 10 * u, 1160 - 20 * u];
+        let o = line(I.poly([sh, el, hand], false), 52) + line(I.poly([sh, el, hand], false), 37, I.BLACK);
+        o += line(`M${hand[0] + 12},${hand[1] + 7} L${tip[0] + 30},${tip[1] + 18}`, 15, I.BLACK) + line(`M${hand[0] + 12},${hand[1] + 7} L${tip[0] + 30},${tip[1] + 18}`, 8);
+        for (const d of [-13, 0, 13]) o += line(`M${tip[0] + 30},${tip[1] + 18} L${tip[0] + d * 0.5},${tip[1] - d * 0.85}`, 6);
+        const eaten = (t > BITE && t < BITE + 1.9) || (t > BITE + 2.5 && t < BITE + 4.4) || t > BITE + 5.0;
+        if (!eaten) o += `<circle cx="${tip[0].toFixed(1)}" cy="${tip[1].toFixed(1)}" r="24" fill="#E3B04B" stroke="${I.BLACK}" stroke-width="5"/>`;
+        o += `<circle cx="${hand[0].toFixed(1)}" cy="${hand[1].toFixed(1)}" r="27" fill="${I.BLACK}" stroke="${I.INK}" stroke-width="7"/>`;
+        return o;
+      }
+
       function draw(t) {
         const o = [];
         let cx = 0, cy = 0;
@@ -106,6 +177,7 @@
         if (endAt != null) { const k = I.shake(t, endAt, 8); cx += k[0]; cy += k[1]; }
         const z = zoomAt != null ? I.clamp01((t - zoomAt) / 0.52) : 0, zi = I.eases.in(z);
         o.push(`<g transform="translate(${cx.toFixed(1)} ${cy.toFixed(1)})" opacity="${(1 - zi).toFixed(3)}" ${zi > 0.01 ? `filter="blur(${(zi * 14).toFixed(1)}px)"` : ""}>`);
+        if (LUNCH) o.push(pane(t));
         o.push(owner(t));
         for (const sh of sheets) {
           const d = t - sh.t0;
@@ -121,13 +193,18 @@
         const front = [];
         items.forEach((it, i) => {
           if (it.kind === "phone") {                      // springs in from the side, buzzes until the next hit knocks it off
-            if (t < it.at - 0.17) return;
-            const sIn = I.spring(t - it.at + 0.17, 1.5, 6), x0 = it.lx > 540 ? 1300 : -220, side = it.lx > 540 ? 1 : -1;
+            if (t < it.at - 0.17 && !it.instant) return;
+            const sIn = it.instant ? 1 : I.spring(t - it.at + 0.17, 1.5, 6), x0 = it.lx > 540 ? 1300 : -220, side = it.lx > 540 ? 1 : -1;
             let x = x0 + (it.lx - x0) * sIn, y = it.ly, r = 12 * side * (1 - sIn);
             const on = t > it.at && t < it.next - 0.04 && ((t - it.at) % 0.62) < 0.42;
             if (on) { x += 9 * Math.sin(t * 22 * 6.283); r += 2.5 * Math.sin(t * 19 * 6.283); }
             if (t > it.next + 0.02) { const u = I.eases.in(I.clamp01((t - it.next - 0.02) / 0.45)); if (u >= 1) return; x += 300 * side * u; y += 1400 * u; r += 80 * side * u; }
-            front.push(I.phone(t, x, y, r, on ? 1 : 0, it.lines || ["Incoming", "call"]));
+            const L = it.lines || ["Incoming", "call"];
+            if (it.scale == null && it.size == null) { front.push(I.phone(t, x, y, r, on ? 1 : 0, L)); return; }
+            const sc = it.scale || 1, size = it.size || 36;
+            if (LUNCH && i === 0) { const h = t - BITE; if (h > 0 && h < 0.5) { y -= 28 * Math.sin(h / 0.5 * Math.PI); r += 9 * Math.sin(h * 25) * (1 - h / 0.5); } }
+            front.push(`<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${sc})">` + I.phone(t, 0, 0, r, on ? 1 : 0, []) +
+              `<g transform="rotate(${r.toFixed(2)})">` + L.map((l, j) => I.text(0, -125 + j * size * 1.08, l, size, I.INK, "middle")).join("") + `</g></g>`);
             return;
           }
           const p = itemPos(t, it, i);
@@ -145,7 +222,9 @@
           else o.push(`<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${r.toFixed(2)}) scale(${sq.toFixed(3)})">${paperItem(t, it)}</g>`);
         });
         o.push(I.desk(t));
+        if (LUNCH) { const g = t < (endAt ?? DUR) - 0.05; if (g) o.push(plate(t), fork(t)); }
         o.push(front.join(""));
+        if (LUNCH) o.push(football(t));
         o.push(`</g>`);
         if (punch && t > punch.at - 0.15) {
           const sp = I.spring(t - punch.at + 0.15, 1.4, 5.5);
